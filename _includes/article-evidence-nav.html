@@ -3,3 +3,5 @@
   <a href="{% if page.lang == 'es' %}{{ '/es/metodo/' | relative_url }}{% elsif page.lang == 'en' %}{{ '/en/method/' | relative_url }}{% else %}{{ '/metodo/' | relative_url }}{% endif %}">{% if page.lang == 'es' %}Cómo verificamos{% elsif page.lang == 'en' %}How we check{% else %}Come verifichiamo{% endif %}</a>
   <a href="#feedback-title">{% if page.lang == 'es' %}Comunicar un error{% elsif page.lang == 'en' %}Report an error{% else %}Segnala un errore{% endif %}</a>
 </nav>
+
+{% include editorial-updates.html %}

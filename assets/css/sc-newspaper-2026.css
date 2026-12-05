@@ -357,3 +357,8 @@ body.sc-newspaper {background:#fff;color:#111;font-family:var(--sc-body);overflo
 .sc-newspaper .corrections-register li{padding-block:14px;border-bottom:1px solid #d5d5d5}
 @media(max-width:640px){.sc-newspaper .newspaper-topics a{font-size:14px}.sc-newspaper .site-meta{align-items:flex-start;flex-wrap:wrap}.sc-newspaper .nsp-sectionbar{flex-wrap:wrap;gap:12px}.sc-newspaper .archive-filter{padding:18px}}
 @media print{.sc-newspaper .archive-filter,.sc-newspaper .article-evidence-nav{display:none!important}}
+
+.sc-newspaper .editorial-update{margin-top:22px;border:1px solid #d5d5d5;border-left:4px solid #a51224;padding:18px 20px;background:#f8f8f9;max-width:76ch}
+.sc-newspaper .article .editorial-update h2{font:700 18px/1.4 var(--sc-ui)!important;margin:0 0 8px;color:#111}
+.sc-newspaper .editorial-update p{font:400 16px/1.65 var(--sc-ui);margin:0;color:#222}
+.sc-newspaper .editorial-update time{font-weight:700}
