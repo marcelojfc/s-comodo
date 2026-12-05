@@ -31,3 +31,6 @@ defaults:
       author: "Redazione S-COMODO"
       lang: it
       ai_assisted: true
+
+# Keep existing public discussion threads across the host migration.
+comment_origin: "https://manzo8b.github.io"

@@ -21,7 +21,7 @@ layout: default
   <a href="https://github.com/marcelojfc/s-comodo/issues/new?template={% if page.lang == 'en' %}correction-en.yml{% else %}rettifica.yml{% endif %}" target="_blank" rel="noopener noreferrer">{% if page.lang == 'en' %}Report an error ↗{% else %}Segnala un errore ↗{% endif %}</a>
   <p><a href="{% if page.lang == 'en' %}{{ '/en/corrections/' | relative_url }}{% else %}{{ '/rettifiche/' | relative_url }}{% endif %}">{% if page.lang == 'en' %}Our corrections policy{% else %}Consulta la politica delle rettifiche{% endif %}</a></p>
 </section>
-<section class="comments reader-comments" id="commenti" aria-labelledby="comments-heading" data-hcb-comments data-comment-lang="{{ page.lang | default: site.lang }}" data-comment-page="{{ page.url | absolute_url }}">
+<section class="comments reader-comments" id="commenti" aria-labelledby="comments-heading" data-hcb-comments data-comment-lang="{{ page.lang | default: site.lang }}" data-comment-page="{{ site.comment_origin }}{{ site.baseurl }}{{ page.url }}">
   <h2 id="comments-heading">{% if page.lang == 'en' %}The conversation continues{% else %}La discussione continua{% endif %}</h2>
   <p>{% if page.lang == 'en' %}What do you think? No account is required. Comments usually appear immediately, subject to the provider’s spam filters.{% else %}Qual è la tua opinione? Puoi commentare senza creare un account. I messaggi sono normalmente visibili subito, salvo i controlli antispam del servizio.{% endif %}</p>
   <div class="comment-privacy-prompt" id="comment-privacy-prompt">
