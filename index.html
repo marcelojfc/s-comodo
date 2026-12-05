@@ -18,12 +18,12 @@ permalink: /
       <p class="nsp-eyebrow">IN PRIMO PIANO / {{ lead_post.rubrica | escape }} {% if lead_post.formato %} · {% include format-label.html value=lead_post.formato lang=lead_post.lang %}{% endif %}</p>
       <h1><a href="{{ lead_post.url | relative_url }}">{{ lead_post.title | escape }}</a></h1>
       <p class="nsp-hero__standfirst">{{ lead_post.subtitle | default: lead_post.description | escape }}</p>
-      <a class="nsp-hero__link" href="{{ lead_post.url | relative_url }}">LEGGI L’ARTICOLO <span aria-hidden="true">→</span></a>
+      <a class="nsp-hero__link" href="{{ lead_post.url | relative_url }}">LEGGI L’ARTICOLO </a>
       <p class="nsp-hero__meta">{% assign lead_author = lead_post.author | default: site.author_label %}{% if lead_author == 'Redazione S-COMODO' %}Redazione S-COMODO{% else %}{{ lead_author | escape }}{% endif %} · {{ lead_post.date | date: '%d.%m.%Y' }}</p>
     </div>
     {% assign hero_cover = lead_post.cover_image | default: lead_post.image %}
     {% if hero_cover %}
-    <aside class="nsp-hero__aside nsp-hero__aside--cover" aria-label="Fotografia di copertina">
+    <aside class="nsp-hero__aside nsp-hero__aside--cover" aria-label="Immagine di copertina">
       <a class="nsp-hero__photo" href="{{ lead_post.url | relative_url }}" aria-label="Leggi: {{ lead_post.title | escape }}"><img src="{{ hero_cover | relative_url }}" alt="{{ lead_post.cover_image_alt | default: lead_post.image_alt | default: '' | escape }}" width="1280" height="720" fetchpriority="high"></a>
       <p class="nsp-hero__photo-caption">{{ lead_post.cover_image_caption | default: lead_post.image_caption | default: "Illustrazione editoriale, non fotografia documentale." | escape }}</p>
     </aside>
@@ -37,7 +37,7 @@ permalink: /
   </section>
   {% endif %}
   <section aria-labelledby="nsp-latest">
-    <div class="nsp-sectionbar"><h2 id="nsp-latest">Le storie</h2><a href="{{ '/archivio/' | relative_url }}">TUTTO L’ARCHIVIO →</a></div>
+    <div class="nsp-sectionbar"><h2 id="nsp-latest">Le storie</h2><a href="{{ '/archivio/' | relative_url }}">TUTTO L’ARCHIVIO</a></div>
     <div class="nsp-triple">
       {% assign card_count = 0 %}
       {% for post in published_posts %}
@@ -60,13 +60,13 @@ permalink: /
     </div>
   </section>
   <section class="nsp-methods" aria-label="Tre modi di raccontare">
-    <div class="nsp-method"><span>01 / dossier</span><h3>Verifica</h3><p>Controlliamo affermazioni, atti e documenti. Distinguiamo ciò che è provato da ciò che resta aperto.</p></div>
-    <div class="nsp-method"><span>02 / saggio</span><h3>Opinione</h3><p>Argomentiamo una tesi, presentiamo le obiezioni migliori e separiamo fatti e interpretazioni.</p></div>
-    <div class="nsp-method"><span>03 / contesto</span><h3>Analisi</h3><p>Spieghiamo temi complessi con parole comprensibili, esempi e fonti verificabili.</p></div>
+    <div class="nsp-method"><span>dossier</span><h3>Verifica</h3><p>Controlliamo affermazioni, atti e documenti. Distinguiamo ciò che è provato da ciò che resta aperto.</p></div>
+    <div class="nsp-method"><span>saggio</span><h3>Opinione</h3><p>Argomentiamo una tesi, presentiamo le obiezioni migliori e separiamo fatti e interpretazioni.</p></div>
+    <div class="nsp-method"><span>contesto</span><h3>Analisi</h3><p>Spieghiamo temi complessi con parole comprensibili, esempi e fonti verificabili.</p></div>
   </section>
   <div class="nsp-columns{% if published_posts.size <= 7 %} nsp-columns--topics-only{% endif %}">
     {% if published_posts.size > 7 %}<section aria-labelledby="nsp-more">
-      <div class="nsp-sectionbar"><h2 id="nsp-more">Da leggere</h2><a href="{{ '/archivio/' | relative_url }}">TUTTO L’ARCHIVIO →</a></div>
+      <div class="nsp-sectionbar"><h2 id="nsp-more">Da leggere</h2><a href="{{ '/archivio/' | relative_url }}">TUTTO L’ARCHIVIO</a></div>
       <ol class="nsp-latest">
       {% assign other_count = 0 %}
       {% for post in published_posts %}
@@ -83,10 +83,10 @@ permalink: /
       <div class="nsp-sectionbar"><h2 id="nsp-topics">Esplora le rubriche</h2></div>
       <ul class="nsp-topics">
         {% for topic in site.data.topics %}
-          <li><a href="{{ '/temi/' | relative_url }}#{{ topic.id | escape }}">{{ topic.label_it | escape }}<span aria-hidden="true">→</span></a></li>
+          <li><a href="{{ '/temi/' | relative_url }}#{{ topic.id | escape }}">{{ topic.label_it | escape }}</a></li>
         {% endfor %}
       </ul>
     </aside>
   </div>
-  <section class="nsp-cta" aria-label="IL METODO"><div><h2>I fatti prima delle conclusioni</h2><p>Ogni articolo riporta le fonti in fondo alla pagina. Le correzioni sono pubbliche e le questioni aperte non diventano certezze.</p></div><a href="{{ '/metodo/' | relative_url }}">IL NOSTRO METODO →</a></section>
+  <section class="nsp-cta" aria-label="IL METODO"><div><h2>I fatti prima delle conclusioni</h2><p>Ogni articolo riporta le fonti in fondo alla pagina. Le correzioni sono pubbliche e le questioni aperte non diventano certezze.</p></div><a href="{{ '/metodo/' | relative_url }}">IL NOSTRO METODO</a></section>
 </div>

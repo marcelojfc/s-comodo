@@ -16,6 +16,7 @@ comments_endpoint: ""
 exclude:
   - README.md
   - docs
+  - editorial
   - Gemfile
   - Gemfile.lock
   - vendor

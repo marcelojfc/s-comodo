@@ -14,7 +14,7 @@ Un errore va corretto anche quando non cambia la tesi di un articolo. La presenz
 
 Indica **l'articolo**, il **passaggio preciso** e, se possibile, un documento o un collegamento che permetta di controllare la contestazione.
 
-[**Apri una segnalazione di rettifica su GitHub ↗**](https://github.com/manzo8b/s-comodo/issues/new?template=rettifica.yml)
+[**Apri una segnalazione di rettifica su GitHub ↗**](https://github.com/marcelojfc/s-comodo/issues/new?template=rettifica.yml)
 
 Le segnalazioni si aprono su GitHub Issues: serve un account GitHub e quanto scrivi è **pubblico**. Non inserire dati personali o informazioni riservate. Il modulo è destinato a errori fattuali e bibliografici, non è un sistema di commenti agli articoli.
 
@@ -32,7 +32,13 @@ Se un'affermazione centrale non è più sostenuta dalle fonti disponibili, possi
 
 ## Registro pubblico
 
-Alla data del 25 ottobre 2026 **non risultano rettifiche sostanziali registrate in questa pagina**. Le correzioni future saranno riportate in coda agli articoli interessati.
+Il registro riunisce le correzioni sostanziali annotate negli articoli di questa edizione. La data di pubblicazione resta distinta dalla data della correzione.
+
+{% include corrections-register.html %}
+
+### Manutenzione del sito · 5 dicembre 2026
+
+Aggiornati i collegamenti per le segnalazioni al repository attuale, reso diretto l’accesso alle fonti e uniformati gli strumenti di lettura delle tre edizioni. Si tratta di interventi tecnici e di presentazione, non di rettifiche fattuali.
 
 Per conoscere i criteri di verifica leggi [Metodo e fonti]({{ '/metodo/' | relative_url }}).
 

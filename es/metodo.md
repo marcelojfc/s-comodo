@@ -30,4 +30,6 @@ Explicamos los tecnicismos en su primera aparición, con ejemplos comprensibles 
 No imponemos analogías históricas ni un calendario fijo. La IA puede ayudar en fases preliminares, pero no sustituye fuentes originales ni revisión humana. Las correcciones importantes se publican mediante nuestro [procedimiento de rectificaciones]({{ '/es/rectificaciones/' | relative_url }}).
 
 [Uso de IA]({{ '/es/uso-de-ia/' | relative_url }}) · [Contacto](mailto:marcelo2020.it@gmail.com)
+
+Un enlace que funciona no basta: el documento debe respaldar la afirmación correspondiente. Distinguimos el período de los datos y las previsiones. Los controles técnicos de páginas y referencias no certifican, por sí solos, la exactitud factual de un artículo.
 </div>

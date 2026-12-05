@@ -1,0 +1,10 @@
+{% assign correction_count = 0 %}
+{% assign correction_lang = page.lang | default: site.lang %}
+<ul class="corrections-register">
+{% assign correction_posts = site.posts | where: 'lang', correction_lang | where: 'editorial_status', 'pubblicato' %}
+{% for article in correction_posts %}{% for entry in article.corrections %}
+  {% assign correction_count = correction_count | plus: 1 %}
+  <li><time>{{ entry.date | escape }}</time> · <a href="{{ article.url | relative_url }}#corrections-heading">{{ article.title | escape }}</a><p>{{ entry.note | escape }}</p></li>
+{% endfor %}{% endfor %}
+</ul>
+{% if correction_count == 0 %}<p>{% if correction_lang == 'es' %}Todavía no hay rectificaciones sustanciales registradas en los artículos de esta edición. Las nuevas entradas se mostrarán aquí y en el artículo correspondiente.{% elsif correction_lang == 'en' %}No substantial corrections have been logged in this edition’s articles yet. New entries will appear here and in the relevant article.{% else %}Non sono ancora registrate rettifiche sostanziali negli articoli di questa edizione. Le nuove voci compariranno qui e nell’articolo interessato.{% endif %}</p>{% endif %}

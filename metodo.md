@@ -38,5 +38,7 @@ La scelta dei temi non dipende da una frequenza di pubblicazione. Non esiste l'o
 
 L'IA può assistere alcune fasi di lavoro; **non è una fonte primaria e non approva gli articoli**. La responsabilità dell'ultima verifica e della pubblicazione resta umana. Correggiamo gli errori sostanziali lasciando traccia nella pagina e nella [politica delle rettifiche]({{ '/rettifiche/' | relative_url }}).
 
-Hai individuato un problema? [Segnala una rettifica](https://github.com/manzo8b/s-comodo/issues/new?template=rettifica.yml).
+Hai individuato un problema? [Segnala una rettifica](https://github.com/marcelojfc/s-comodo/issues/new?template=rettifica.yml).
+
+Un collegamento funzionante non basta: il documento deve sostenere il passaggio a cui è associato. Indichiamo il periodo dei dati e distinguiamo un risultato osservato da una previsione. I controlli tecnici su pagine e rimandi non certificano, da soli, la veridicità di un articolo.
 </div>

@@ -1,0 +1,42 @@
+name: Editorial integrity and reading QA
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    timeout-minutes: 18
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - run: python3 scripts/check_publication.py
+      - run: bundle exec jekyll build --trace
+        env:
+          JEKYLL_ENV: production
+      - run: python3 scripts/seo-contract.py
+      - run: python3 scripts/check-taxonomy.py
+      - run: python3 scripts/editorial-contract.py
+      - run: |
+          python3 -m pip install playwright==1.55.0
+          python3 -m playwright install --with-deps chromium
+      - name: Check reading layouts and three-language archive search
+        run: |
+          mkdir -p .preview
+          ln -s "$GITHUB_WORKSPACE/_site" .preview/s-comodo
+          python3 -m http.server 8765 --bind 127.0.0.1 --directory .preview &
+          python3 scripts/quality-browser.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: scomodo-editorial-preview
+          path: |
+            _site
+            docs/editorial-contract-report.json
+            quality-browser-report.json
+          retention-days: 7

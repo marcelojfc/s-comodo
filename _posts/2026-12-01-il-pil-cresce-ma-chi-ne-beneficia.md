@@ -20,6 +20,10 @@ cover_image_caption: "Infografica editoriale provvisoria; fonti Commissione euro
 image: "/assets/images/covers/sc-inchiesta-democrazia-spagna-02-provvisoria.svg"
 image_alt: "Confronto economico Spagna e Italia."
 corrections: []
+last_modified_at: 2026-12-05
+corrections:
+  - date: "2026-12-05"
+    note: "Precisato che i tassi di crescita del PIL 2026–2028 sono previsioni della Commissione europea del 17 novembre 2026, non risultati consuntivi. I valori della tabella restano invariati."
 reviewed: true
 editorial_status: pubblicato
 date: "2026-12-01 21:00:00 +0100"
@@ -106,7 +110,7 @@ Dall'altra vengono sottolineati i problemi irrisolti della società spagnola e i
 
 Ma possiamo davvero stabilire quale modello politico sia migliore attraverso una selezione di percentuali?
 
-Cominciamo riconoscendo un fatto: l'economia spagnola presenta un maggiore dinamismo rispetto a quella italiana.
+Le previsioni della Commissione europea del 17 novembre 2026 indicano per la Spagna una crescita del PIL reale più elevata di quella italiana nel periodo 2026–2028.
 
 | Crescita del PIL reale | Spagna | Italia |
 |---|---:|---:|
@@ -116,7 +120,7 @@ Cominciamo riconoscendo un fatto: l'economia spagnola presenta un maggiore dinam
 
 *Fonte: Commissione europea, previsioni economiche del 17 novembre 2026. [2](#fonte-2) [3](#fonte-3)*
 
-Negare questi risultati per ragioni di appartenenza politica sarebbe intellettualmente scorretto. Trasformarli automaticamente nella dimostrazione della superiorità di un'intera ideologia sarebbe altrettanto scorretto.
+Questi valori sono **previsioni, non dati consuntivi**: descrivono lo scenario atteso dalla Commissione alla data indicata e possono essere rivisti. Non dimostrano, da soli, la superiorità di un'intera ideologia.
 
 **Crescere di più non significa necessariamente essere più ricchi**
 

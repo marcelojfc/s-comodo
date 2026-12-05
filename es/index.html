@@ -18,7 +18,7 @@ permalink: /es/
       <p class="nsp-eyebrow">EN PORTADA / {{ lead_post.rubrica | escape }} {% if lead_post.formato %} · {% include format-label.html value=lead_post.formato lang=lead_post.lang %}{% endif %}</p>
       <h1><a href="{{ lead_post.url | relative_url }}">{{ lead_post.title | escape }}</a></h1>
       <p class="nsp-hero__standfirst">{{ lead_post.subtitle | default: lead_post.description | escape }}</p>
-      <a class="nsp-hero__link" href="{{ lead_post.url | relative_url }}">LEER EL ARTÍCULO <span aria-hidden="true">→</span></a>
+      <a class="nsp-hero__link" href="{{ lead_post.url | relative_url }}">LEER EL ARTÍCULO </a>
       <p class="nsp-hero__meta">{% assign lead_author = lead_post.author | default: site.author_label %}{% if lead_author == 'Redazione S-COMODO' %}Redacción S-COMODO{% else %}{{ lead_author | escape }}{% endif %} · {{ lead_post.date | date: '%d.%m.%Y' }}</p>
     </div>
     {% assign hero_cover = lead_post.cover_image | default: lead_post.image %}
@@ -37,7 +37,7 @@ permalink: /es/
   </section>
   {% endif %}
   <section aria-labelledby="nsp-latest">
-    <div class="nsp-sectionbar"><h2 id="nsp-latest">En esta edición</h2><a href="{{ '/es/archivo/' | relative_url }}">TODO EL ARCHIVO →</a></div>
+    <div class="nsp-sectionbar"><h2 id="nsp-latest">En esta edición</h2><a href="{{ '/es/archivo/' | relative_url }}">TODO EL ARCHIVO</a></div>
     <div class="nsp-triple">
       {% assign card_count = 0 %}
       {% for post in published_posts %}
@@ -60,13 +60,13 @@ permalink: /es/
     </div>
   </section>
   <section class="nsp-methods" aria-label="Tres maneras de investigar">
-    <div class="nsp-method"><span>01 / dossier</span><h3>Verificación</h3><p>Contrastamos afirmaciones y documentos, sin confundir los hechos probados con lo que sigue abierto.</p></div>
+    <div class="nsp-method"><span>dossier</span><h3>Verificación</h3><p>Contrastamos afirmaciones y documentos, sin confundir los hechos probados con lo que sigue abierto.</p></div>
     <div class="nsp-method"><span>02 / ensayo</span><h3>Opinión</h3><p>Defendemos una tesis, examinamos sus objeciones y distinguimos evidencia de interpretación.</p></div>
     <div class="nsp-method"><span>03 / contexto</span><h3>Análisis</h3><p>Explicamos cuestiones complejas con ejemplos y fuentes al alcance de cualquier lector.</p></div>
   </section>
   <div class="nsp-columns{% if published_posts.size <= 7 %} nsp-columns--topics-only{% endif %}">
     {% if published_posts.size > 7 %}<section aria-labelledby="nsp-more">
-      <div class="nsp-sectionbar"><h2 id="nsp-more">Para seguir leyendo</h2><a href="{{ '/es/archivo/' | relative_url }}">TODO EL ARCHIVO →</a></div>
+      <div class="nsp-sectionbar"><h2 id="nsp-more">Para seguir leyendo</h2><a href="{{ '/es/archivo/' | relative_url }}">TODO EL ARCHIVO</a></div>
       <ol class="nsp-latest">
       {% assign other_count = 0 %}
       {% for post in published_posts %}
@@ -83,10 +83,10 @@ permalink: /es/
       <div class="nsp-sectionbar"><h2 id="nsp-topics">Explorar secciones</h2></div>
       <ul class="nsp-topics">
         {% for topic in site.data.topics %}
-          <li><a href="{{ '/es/temas/' | relative_url }}#{{ topic.id | escape }}">{{ topic.label_es | escape }}<span aria-hidden="true">→</span></a></li>
+          <li><a href="{{ '/es/temas/' | relative_url }}#{{ topic.id | escape }}">{{ topic.label_es | escape }}</a></li>
         {% endfor %}
       </ul>
     </aside>
   </div>
-  <section class="nsp-cta" aria-label="NUESTRO MÉTODO"><div><h2>Los hechos antes que las conclusiones</h2><p>Las fuentes aparecen al final de cada artículo. Hacemos públicas las correcciones y señalamos las incertidumbres.</p></div><a href="{{ '/es/metodo/' | relative_url }}">NUESTRO MÉTODO →</a></section>
+  <section class="nsp-cta" aria-label="NUESTRO MÉTODO"><div><h2>Los hechos antes que las conclusiones</h2><p>Las fuentes aparecen al final de cada artículo. Hacemos públicas las correcciones y señalamos las incertidumbres.</p></div><a href="{{ '/es/metodo/' | relative_url }}">NUESTRO MÉTODO</a></section>
 </div>

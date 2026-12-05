@@ -5,7 +5,8 @@ lang: es
 description: "Artículos publicados en español por S-COMODO."
 permalink: /es/archivo/
 ---
-<div class="page-body"><p class="section-tag">S-COMODO · ARTÍCULOS</p><h1>Archivo</h1><p>Ensayos y reportajes en español, del más reciente al más antiguo.</p><div class="list-articles">
-{% assign spanish_posts = site.posts | where: 'lang', 'es' | where: 'editorial_status', 'pubblicato' %}{% for p in spanish_posts %}
-<article class="article-teaser"><p class="card-meta">{{ p.date | date: '%d/%m/%Y' }} · <a href="{{ '/es/temas/' | relative_url }}#{{ p.topic_id | escape }}">{{ p.rubrica | escape }}</a> · {% include format-label.html value=p.formato lang=p.lang %}</p>
-<h2><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h2><p>{{ p.subtitle | escape }}</p></article>{% endfor %}</div></div>
+<div class="page-body archive-page">
+<h1>Archivo</h1>
+<p>Artículos, análisis y opiniones en español, del más reciente al más antiguo. Busca por título o tema.</p>
+{% include archive-list.html %}
+</div>

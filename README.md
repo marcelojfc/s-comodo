@@ -3,9 +3,9 @@ Giornale digitale indipendente di Marcelo Fernandez.
 
 **S-COMODO è un giornale digitale indipendente**, con articoli italiani e contenuti in altre lingue, riferimenti alle fonti e dichiarazioni sull'uso dell'IA. L'elenco dei contenuti effettivamente disponibili è quello pubblicato sul sito; le prime note storiche SC001/SC002 non rappresentano più l'intero catalogo.
 
-**[Leggi gli articoli](https://manzo8b.github.io/s-comodo/)** · [Metodo editoriale](https://manzo8b.github.io/s-comodo/metodo/) · [Segnala un problema](https://github.com/manzo8b/s-comodo/issues)
+**[Leggi gli articoli](https://marcelojfc.github.io/s-comodo/)** · [Metodo editoriale](https://marcelojfc.github.io/s-comodo/metodo/) · [Segnala un problema](https://github.com/marcelojfc/s-comodo/issues)
 
-Sito pubblico: https://manzo8b.github.io/s-comodo/
+Sito pubblico: https://marcelojfc.github.io/s-comodo/
 
 L'italiano è la lingua principale. Articoli con firma *Redazione S-COMODO* e supporto dichiarato dell'intelligenza artificiale.
 

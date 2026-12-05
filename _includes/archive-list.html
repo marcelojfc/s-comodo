@@ -1,0 +1,18 @@
+{% assign archive_lang = page.lang | default: site.lang %}
+{% assign archive_posts = site.posts | where: 'editorial_status', 'pubblicato' | where: 'lang', archive_lang %}
+{% if archive_lang == 'es' %}{% assign archive_label = 'Buscar un artículo' %}{% assign archive_reset = 'Borrar búsqueda' %}{% assign archive_results = 'Artículos encontrados' %}{% elsif archive_lang == 'en' %}{% assign archive_label = 'Find an article' %}{% assign archive_reset = 'Clear search' %}{% assign archive_results = 'Articles found' %}{% else %}{% assign archive_label = 'Cerca un articolo' %}{% assign archive_reset = 'Cancella ricerca' %}{% assign archive_results = 'Articoli trovati' %}{% endif %}
+<div class="archive-filter" data-archive-filter hidden>
+  <label for="archive-query">{{ archive_label }}</label>
+  <div class="archive-filter__controls"><input class="search-box" id="archive-query" type="search" aria-controls="archive-list" autocomplete="off"><button type="button" data-clear-search>{{ archive_reset }}</button></div>
+  <p role="status" aria-live="polite" data-search-results data-result-label="{{ archive_results }}">{{ archive_results }}: {{ archive_posts.size }}</p>
+</div>
+<div class="list-articles" id="archive-list">
+{% for p in archive_posts %}
+  <article class="article-teaser" data-search="{{ p.title | append: ' ' | append: p.subtitle | append: ' ' | append: p.description | append: ' ' | append: p.rubrica | escape }}">
+    <p class="card-meta"><time datetime="{{ p.date | date: '%Y-%m-%d' }}">{{ p.date | date: '%d/%m/%Y' }}</time> · {% include format-label.html value=p.formato lang=p.lang %}</p>
+    <h2><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h2>
+    <p>{{ p.subtitle | default: p.description | escape }}</p>
+  </article>
+{% endfor %}
+</div>
+<script src="{{ '/assets/js/archive-search.js' | relative_url }}" defer></script>
