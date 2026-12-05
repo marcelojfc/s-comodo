@@ -21,7 +21,7 @@ class Page(HTMLParser):
         if tag == 'a' and a.get('href'): self.hrefs.append(a['href'])
         if tag == 'article' and 'article' in classes: self.article = True
         if 'site-masthead' in classes: self.site = True
-        if tag == 'li' and a.get('id', '').startswith(('fonte-', 'src', 'sc019-src-')): self.sources += 1
+        if tag == 'li' and a.get('id', '').startswith(('fonte-', 'src', 'sc019-src-', 'ref')): self.sources += 1
 
 pages = {}
 for path in ROOT.rglob('*.html'):
