@@ -4,7 +4,7 @@
    Do not add additional colour accents or introduce cream backgrounds.
 */
 :root {--sc-paper:#fff;--sc-ink:#111;--sc-red:#a51224;--sc-line:#191919;--sc-quiet:#4b4b4b;--sc-serif:Didot,"Bodoni MT","Times New Roman",Georgia,serif;--sc-body:Georgia,"Times New Roman",serif;--sc-ui:Arial,Helvetica,sans-serif}
-html {background:#fff;scroll-behavior:smooth}
+html {background:#fff;scroll-behavior:auto}
 body.sc-newspaper {background:#fff;color:#111;font-family:var(--sc-body);overflow-x:clip}
 .sc-newspaper main, .sc-newspaper .container{min-width:0}
 .sc-newspaper .container{width:min(calc(100% - 48px),1240px);margin-inline:auto}
