@@ -362,3 +362,7 @@ body.sc-newspaper {background:#fff;color:#111;font-family:var(--sc-body);overflo
 .sc-newspaper .article .editorial-update h2{font:700 18px/1.4 var(--sc-ui)!important;margin:0 0 8px;color:#111}
 .sc-newspaper .editorial-update p{font:400 16px/1.65 var(--sc-ui);margin:0;color:#222}
 .sc-newspaper .editorial-update time{font-weight:700}
+
+/* Accessible bibliography hit areas and profile labels, found by the page audit. */
+.sc-newspaper .sc018 .citation{display:inline-flex;align-items:center;justify-content:center;box-sizing:border-box;min-width:24px;min-height:24px;padding:2px 3px;margin-inline:2px;font-size:14px;line-height:1.3;vertical-align:baseline}
+.sc-newspaper .sc019 .sc019-profile-no{color:#435866}

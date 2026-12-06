@@ -13,7 +13,7 @@ formato: "dossier"
 format: "Dossier di verifica"
 reading_minutes: 15
 ai_assisted: true
-ai_disclosure: "Ricerca, scrittura e revisione assistite da IA. Pubblicazione autorizzata dalla direzione editoriale. La copertina statistica è provvisoria: la copertina originale è stata recuperata ma il suo trasferimento non è riuscito."
+ai_disclosure: "Ricerca, scrittura e revisione assistite da IA. Pubblicazione autorizzata dalla direzione editoriale. L’infografica riassume i dati delle fonti citate e non è una fotografia documentale."
 cover_image: "/assets/images/covers/sc-inchiesta-democrazia-spagna-02-provvisoria.svg"
 cover_image_alt: "Confronto grafico del PIL previsto per il 2026 e dei salari reali rispetto al 2021, Spagna e Italia."
 cover_image_caption: "Infografica editoriale provvisoria; fonti Commissione europea e OCSE."

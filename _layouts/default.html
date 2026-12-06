@@ -48,7 +48,7 @@
 {% if page.article_id == 'SC020' %}
 <link rel="stylesheet" href="{{ '/assets/css/sc020-ozempic.css' | relative_url }}?v=20261113">
 {% endif %}
-<link rel="stylesheet" href="{{ '/assets/css/sc-newspaper-2026.css' | relative_url }}?v=20261125-quality-cd">
+<link rel="stylesheet" href="{{ '/assets/css/sc-newspaper-2026.css' | relative_url }}?v=editorial-audit-2">
 {% if page.article_id %}{% assign seo_editions = site.posts | where: 'article_id', page.article_id | where: 'editorial_status', 'pubblicato' %}{% if seo_editions.size > 1 %}{% for edition in seo_editions %}<link rel="alternate" hreflang="{{ edition.lang | escape }}" href="{{ edition.url | absolute_url }}">{% endfor %}{% endif %}{% elsif page.url == '/' or page.url == '/es/' or page.url == '/en/' %}<link rel="alternate" hreflang="it" href="{{ '/' | absolute_url }}"><link rel="alternate" hreflang="es" href="{{ '/es/' | absolute_url }}"><link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}"><link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">{% endif %}
 {% include structured-data.html %}
 </head>
@@ -96,6 +96,6 @@
 <div class="footer-disclosure"><p>Articoli e illustrazioni possono essere elaborati con intelligenza artificiale. Ogni pubblicazione richiede revisione e approvazione umana.</p><div class="footer-links"><a href="{{ '/uso-ia/' | relative_url }}">Uso dell'IA</a><a href="{{ '/politica-commenti/' | relative_url }}">Commenti</a><a href="{{ '/rettifiche/' | relative_url }}">Rettifiche</a><a href="{{ '/privacy/' | relative_url }}">Privacy</a></div></div>
 {% endif %}
 <div class="sc-footer-contact"><a href="mailto:marcelo2020.it@gmail.com">{% if is_spanish %}Contacto editorial{% elsif is_english %}Editorial contact{% else %}Contatti editoriali{% endif %}</a></div>
-<div class="manzo-footer-credit"><a href="https://marcelojfc.github.io/manzo-ai/" target="_blank" rel="noopener noreferrer" aria-label="MANZO AI — {% if is_spanish %}ecosistema creativo y digital{% elsif is_english %}creative and digital ecosystem{% else %}ecosistema creativo e digitale{% endif %}"><img src="{{ '/assets/images/manzo-ai-mark.svg' | relative_url }}" width="34" height="33" alt="" aria-hidden="true" loading="lazy"><span>{% if is_spanish %}Proyecto independiente · Ecosistema MANZO AI{% elsif is_english %}Independent project · MANZO AI ecosystem{% else %}Progetto indipendente · Ecosistema MANZO AI{% endif %}</span></a></div>
+<div class="manzo-footer-credit"><a href="https://marcelojfc.github.io/manzo-ai/" target="_blank" rel="noopener noreferrer"><img src="{{ '/assets/images/manzo-ai-mark.svg' | relative_url }}" width="34" height="33" alt="" aria-hidden="true" loading="lazy"><span>{% if is_spanish %}Proyecto independiente · Ecosistema MANZO AI{% elsif is_english %}Independent project · MANZO AI ecosystem{% else %}Progetto indipendente · Ecosistema MANZO AI{% endif %}</span></a></div>
 </div></footer>
 </body></html>
