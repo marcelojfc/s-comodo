@@ -1,0 +1,86 @@
+name: Live verification — La povertà non ha più un partito
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/poverta-live-qa.yml'
+      - '_posts/2026-12-06-la-poverta-non-ha-piu-un-partito.md'
+      - '_posts/2026-12-06-la-pobreza-ya-no-tiene-partido.md'
+      - 'assets/images/covers/sc-poverta-voto-2026.webp'
+      - 'assets/images/povertavoto/**'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  verify-live:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - name: Check both published editions and assets
+        run: |
+          python3 - <<'PY'
+          from urllib.request import Request, urlopen
+          from urllib.parse import urljoin, urlsplit
+          from html.parser import HTMLParser
+          from pathlib import Path
+          from hashlib import sha256
+          import time
+          base = 'https://marcelojfc.github.io/s-comodo'
+          routes = {'it':'/la-poverta-non-ha-piu-un-partito/', 'es':'/es/la-pobreza-ya-no-tiene-partido/'}
+          class Page(HTMLParser):
+              def __init__(self):
+                  super().__init__()
+                  self.lang = ''
+                  self.canonical = ''
+                  self.alternates = {}
+                  self.hrefs = set()
+                  self.images = set()
+                  self.ogimage = ''
+              def handle_starttag(self, tag, attrs):
+                  a = dict(attrs)
+                  if tag == 'html': self.lang = a.get('lang', '')
+                  if tag == 'link' and a.get('rel') == 'canonical': self.canonical = a.get('href','')
+                  if tag == 'link' and a.get('hreflang'): self.alternates[a['hreflang']] = a.get('href','')
+                  if tag == 'a' and a.get('href'): self.hrefs.add(a['href'])
+                  if tag == 'img' and a.get('src'): self.images.add(a['src'])
+                  if tag == 'meta' and a.get('property') == 'og:image': self.ogimage = a.get('content','')
+          def get(url):
+              with urlopen(Request(url, headers={'User-Agent':'S-COMODO-Live-QA/1.0','Cache-Control':'no-cache'}), timeout=12) as response:
+                  assert response.status == 200, (url, response.status)
+                  return response.read()
+          def parsed(url):
+              d=Page(); d.feed(get(url).decode('utf-8')); return d
+          def asset(path):
+              remote = get(base + '/' + path)
+              assert sha256(remote).digest() == sha256(Path(path).read_bytes()).digest(), ('asset checksum mismatch',path)
+          def verify():
+              sitemap = get(base + '/sitemap.xml').decode('utf-8')
+              cover='assets/images/covers/sc-poverta-voto-2026.webp'
+              asset(cover)
+              for lang,route in routes.items():
+                  url=base+route
+                  page=parsed(url)
+                  assert page.lang == lang and page.canonical == url, (lang,'language/canonical')
+                  assert all(page.alternates.get(l) == base+r for l,r in routes.items()), (lang,'hreflang')
+                  assert page.ogimage == base+'/'+cover, (lang,'social cover')
+                  assert url in sitemap, (lang,'sitemap')
+                  imgs = {urljoin(url,s) for s in page.images}
+                  assert base+'/'+cover in imgs, (lang,'cover')
+                  for n in ('fisco','operai','partecipazione','poverta'):
+                      path=f'assets/images/povertavoto/{n}-{lang}.svg'
+                      assert base+'/'+path in imgs, (lang,'missing figure',path)
+                      asset(path)
+                  for landing in (('/','/archivio/') if lang=='it' else ('/es/','/es/archivo/')):
+                      doc=parsed(base+landing)
+                      assert url in {urljoin(base+landing,h) for h in doc.hrefs}, (lang,'missing listing',landing)
+                  print('LIVE PASS',url, 'canonical, hreflang, cover, 4 figures, home, archive, sitemap')
+          for attempt in range(5):
+              try:
+                  verify()
+                  break
+              except Exception as exc:
+                  if attempt == 4: raise
+                  print('Retry',attempt+1,repr(exc),flush=True)
+                  time.sleep(8)
+          PY
