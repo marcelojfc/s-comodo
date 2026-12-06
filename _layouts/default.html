@@ -48,7 +48,7 @@
 {% if page.article_id == 'SC020' %}
 <link rel="stylesheet" href="{{ '/assets/css/sc020-ozempic.css' | relative_url }}?v=20261113">
 {% endif %}
-<link rel="stylesheet" href="{{ '/assets/css/sc-newspaper-2026.css' | relative_url }}?v=20261125-quality-cd">
+<link rel="stylesheet" href="{{ '/assets/css/sc-newspaper-2026.css' | relative_url }}?v=editorial-audit-2">
 {% if page.article_id %}{% assign seo_editions = site.posts | where: 'article_id', page.article_id | where: 'editorial_status', 'pubblicato' %}{% if seo_editions.size > 1 %}{% for edition in seo_editions %}<link rel="alternate" hreflang="{{ edition.lang | escape }}" href="{{ edition.url | absolute_url }}">{% endfor %}{% endif %}{% elsif page.url == '/' or page.url == '/es/' or page.url == '/en/' %}<link rel="alternate" hreflang="it" href="{{ '/' | absolute_url }}"><link rel="alternate" hreflang="es" href="{{ '/es/' | absolute_url }}"><link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}"><link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">{% endif %}
 {% include structured-data.html %}
 </head>
