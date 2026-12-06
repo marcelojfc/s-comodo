@@ -30,4 +30,6 @@ Technical terms are explained on first use so that readers with different backgr
 Historical comparisons are optional; there is no fixed publication schedule. AI may assist preliminary work but is not a substitute for original evidence or human editorial approval. Substantive errors are documented through our [corrections policy]({{ '/en/corrections/' | relative_url }}).
 
 [AI use]({{ '/en/ai-use/' | relative_url }}) · [Contact](mailto:marcelo2020.it@gmail.com)
+
+A working link is not enough: the document must support the associated claim. Data periods and forecasts must remain distinct. Technical checks of pages and references do not, on their own, establish an article’s factual accuracy.
 </div>

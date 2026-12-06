@@ -56,6 +56,24 @@ with sync_playwright() as p:
             if not data["coverLoaded"]:errors.append("cover failed to load")
             rows.append({"route":route,"width":width,"metrics":data,"issues":errors})
             page.close()
+        for route in ('/archivio/', '/es/archivo/', '/en/archive/'):
+            page=ctx.new_page()
+            page.goto(BASE+route, wait_until='load')
+            search=page.locator('#archive-query')
+            assert search.is_visible(), (route, 'search not available')
+            total=page.locator('#archive-list .article-teaser:visible').count()
+            assert total>0, (route, 'empty archive')
+            search.fill('ueno')
+            matches=page.locator('#archive-list .article-teaser:visible')
+            assert 0<matches.count()<total, (route, 'search does not filter')
+            assert all('ueno' in text.lower() for text in matches.all_text_contents()), route
+            search.fill('zzzz-no-such-story-zzzz')
+            assert page.locator('#archive-list .article-teaser:visible').count()==0, route
+            assert page.locator('[data-search-results]').inner_text().endswith(': 0'), route
+            page.locator('[data-clear-search]').click()
+            assert page.locator('#archive-list .article-teaser:visible').count()==total, route
+            assert not page.evaluate('document.documentElement.scrollWidth>innerWidth+2'), route
+            page.close()
         ctx.close()
     browser.close()
 report={"scope":"Local Chromium smoke tests, not Lighthouse or WCAG certification","pages":len(routes),"checks":len(rows),"clean":sum(not row["issues"] for row in rows),"results":rows}

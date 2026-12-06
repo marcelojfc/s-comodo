@@ -5,31 +5,7 @@ description: "Esplora gli articoli di S-COMODO nelle sette categorie editoriali.
 permalink: /archivio/
 ---
 <div class="page-body archive-page">
-  <p class="section-tag">S-COMODO · ARTICOLI</p>
-  <h1>Archivio</h1>
-  <p>Storie, analisi e dossier, dal più recente. Puoi cercare per titolo, argomento o parola chiave.</p>
-  <p class="archive-topics"><span>Esplora i temi:</span>
-    {% for topic in site.data.topics %}<a href="{{ '/temi/' | relative_url }}#{{ topic.id | escape }}">{{ topic.label_it | escape }}</a>{% endfor %}
-  </p>
-  <label for="query" class="lead-label">Cerca un articolo</label>
-  <input class="search-box" id="query" type="search" placeholder="Cerca titolo, tema o parola...">
-  <div class="list-articles" id="archive-list">
-    {% assign recent_posts = site.posts | where: 'editorial_status', 'pubblicato' | where: 'lang', 'it' %}
-    {% for p in recent_posts %}
-      <article class="article-teaser" data-search="{{ p.title | append: ' ' | append: p.subtitle | append: ' ' | append: p.rubrica | append: ' ' | append: p.editorial_focus | append: ' ' | append: p.format | downcase | escape }}">
-        <p class="card-meta">{{ p.date | date: '%d/%m/%Y' }} · {{ p.lang | upcase }} · <a class="category-link" href="{{ '/temi/' | relative_url }}#{{ p.topic_id | escape }}">{{ p.rubrica | escape }}</a> · {% include format-label.html value=p.formato lang=p.lang %}</p>
-        <h2><a href="{{ p.url | relative_url }}">{{ p.title | escape }}</a></h2>
-        <p>{{ p.subtitle | escape }}</p>
-      </article>
-    {% endfor %}
-  </div>
-  {% if recent_posts.size == 0 %}<p class="empty-state">Nessun articolo pubblicato.</p>{% endif %}
+<h1>Archivio</h1>
+<p>Storie, analisi e dossier, dal più recente. Cerca per titolo, argomento o parola chiave.</p>
+{% include archive-list.html %}
 </div>
-<script>
-document.getElementById('query').addEventListener('input',function(){
-  let q=this.value.toLocaleLowerCase('it').trim();
-  document.querySelectorAll('#archive-list [data-search]').forEach(function(el){
-    el.hidden=!el.dataset.search.includes(q);
-  });
-});
-</script>

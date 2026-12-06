@@ -1,0 +1,6 @@
+{% if page.editorial_updates and page.editorial_updates.size > 0 %}
+<section class="editorial-update" aria-labelledby="editorial-update-title">
+  <h2 id="editorial-update-title">{% if page.lang == 'es' %}Actualización editorial{% elsif page.lang == 'en' %}Editorial update{% else %}Aggiornamento editoriale{% endif %}</h2>
+  {% for entry in page.editorial_updates %}<p><time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%d/%m/%Y' }}</time> · {{ entry.note | escape }} <a href="{{ entry.url | escape }}">{% if page.lang == 'es' %}Documento del Senado{% elsif page.lang == 'en' %}Senate record{% else %}Documento del Senato{% endif %}</a></p>{% endfor %}
+</section>
+{% endif %}
