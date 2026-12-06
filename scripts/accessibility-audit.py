@@ -29,3 +29,6 @@ Path("quality-reports/axe.json").write_text(json.dumps(report,ensure_ascii=False
 print(json.dumps({k:v for k,v in report.items() if k!="results"}))
 for r in rows:
     if r["violations"]: print(r["route"],[(v["id"],v["impact"],len(v["nodes"])) for v in r["violations"]])
+
+# A generated report alone must not turn a detected violation into a green check.
+raise SystemExit(any(row["violations"] for row in rows))
