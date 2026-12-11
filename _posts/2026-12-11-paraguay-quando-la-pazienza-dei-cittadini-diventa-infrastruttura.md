@@ -21,7 +21,7 @@ image: "/assets/images/paraguay-2026/copertina.webp"
 image_alt: "Diga illuminata e città al buio: illustrazione simbolica."
 corrections: []
 reviewed: true
-editorial_status: "pubblicato"
+editorial_status: pubblicato
 date: "2026-12-11 00:00:00 +0100"
 sources:
   - author: "ABC Color"
