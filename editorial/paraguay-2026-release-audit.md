@@ -1,0 +1,8 @@
+# S-COMODO — Paraguay 1992–2026 — audit di rilascio
+Data: 11 dicembre 2026. Autorizzazione autoriale esplicita: entrambe le edizioni.
+Skill: S-COMODO Editorial Intelligence 1.0.0, ricaricata.
+G0 scope: IT/ES, Analisi. G1: fonti pregresse T06 e nuova verifica OCSE, legge 1264 art. 4, ABC Color, Última Hora, FEEI e siti istituzionali; verifica puntuale PISA 24/10/24 e OCSE 69/65/74. Correzione del precedente grafico 64→65. G2: parità di contenuto; nessuna imputazione causale; ammissione dei progressi di accesso; divario pubblico-privato attribuito al MEC come riferito dalla stampa, non classifica per istituto. G3: verifica strutturale dei metadati e dei sei grafici per lingua; build remoto da verificare. G4: approvazione umana ricevuta in chat.
+AH-01/02/03: fonti identificate; nuova scheda OCSE e legge consultate integralmente nei passaggi pertinenti; cronache MEC lette; altre fonti ricostruite da T06, non tutte riaperte in questa sessione.
+AH-04/05: cronologia assoluta; 290.000 clienti non persone; PISA livello 2; 60/53/43 punti non percentuali; confronto FMI storico.
+AH-06: testi normativi consultati, nessuna attribuzione giuridica di colpa. AH-07/08/09/13: controevidenze, non equivalenza dei temporali, accesso scolastico ampliato, causalità non accertata. AH-10: copertina IA dichiarata; grafici documentali. AH-11: dichiarazioni attribuite e nessun movente imputato. AH-12: fonti linkate; validazione tecnica remota pendente. AH-14: parità dei numeri e delle citazioni; testo approvato con precisazioni documentali. Nessuna revisione specialistica indipendente.
+Limiti: assenza di serie omogenea pubblico/privato 1998–2026; inventario mezzi, efficacia evacuazioni, causalità, risultati individuali degli istituti non dimostrati; non affermati.
