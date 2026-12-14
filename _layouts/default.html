@@ -1,6 +1,7 @@
 <!doctype html>
 {% assign is_english = false %}{% if page.lang == 'en' %}{% assign is_english = true %}{% endif %}
 {% assign is_spanish = false %}{% if page.lang == 'es' %}{% assign is_spanish = true %}{% endif %}
+{% include language-editions.html %}
 <html lang="{{ page.lang | default: site.lang }}">
 <head>
 <meta charset="utf-8">
@@ -49,7 +50,7 @@
 <link rel="stylesheet" href="{{ '/assets/css/sc020-ozempic.css' | relative_url }}?v=20261113">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/sc-newspaper-2026.css' | relative_url }}?v=editorial-audit-2">
-{% if page.article_id %}{% assign seo_editions = site.posts | where: 'article_id', page.article_id | where: 'editorial_status', 'pubblicato' %}{% if seo_editions.size > 1 %}{% for edition in seo_editions %}<link rel="alternate" hreflang="{{ edition.lang | escape }}" href="{{ edition.url | absolute_url }}">{% endfor %}{% endif %}{% elsif page.url == '/' or page.url == '/es/' or page.url == '/en/' %}<link rel="alternate" hreflang="it" href="{{ '/' | absolute_url }}"><link rel="alternate" hreflang="es" href="{{ '/es/' | absolute_url }}"><link rel="alternate" hreflang="en" href="{{ '/en/' | absolute_url }}"><link rel="alternate" hreflang="x-default" href="{{ '/' | absolute_url }}">{% endif %}
+{% include language-head.html %}
 {% include structured-data.html %}
 </head>
 <body class="sc-newspaper">
@@ -80,8 +81,7 @@
 {% else %}
 <a href="{{ '/' | relative_url }}">Home</a><a href="{{ '/archivio/' | relative_url }}">Archivio</a><a href="{{ '/temi/' | relative_url }}">Temi</a><a href="{{ '/metodo/' | relative_url }}">Metodo e fonti</a><a href="{{ '/chi-siamo/' | relative_url }}">Chi siamo</a>
 {% endif %}</div>
-{% if page.article_id %}{% assign related_editions = site.posts | where: 'article_id', page.article_id | where: 'editorial_status', 'pubblicato' %}{% endif %}
-<span class="language-note">{% assign edition_lang = page.lang | default: site.lang %}{% assign edition_codes = 'it,es,en' | split: ',' %}{% for code in edition_codes %}{% unless forloop.first %} · {% endunless %}{% if code == edition_lang %}<strong aria-current="true">{{ code | upcase }}</strong>{% else %}{% assign translated = related_editions | where: 'lang', code | first %}{% if code == 'it' %}{% assign home_url = '/' %}{% assign language_name = 'Italiano' %}{% elsif code == 'es' %}{% assign home_url = '/es/' %}{% assign language_name = 'Español' %}{% else %}{% assign home_url = '/en/' %}{% assign language_name = 'English' %}{% endif %}<a href="{{ translated.url | default: home_url | relative_url }}" lang="{{ code }}"{% if translated %} hreflang="{{ code }}"{% else %} title="{% if edition_lang == 'es' %}Ir a la edición{% elsif edition_lang == 'en' %}Go to edition{% else %}Vai all’edizione{% endif %}"{% endif %}>{{ language_name }}</a>{% endif %}{% endfor %}</span>
+{% include language-switcher.html %}
 </nav></div></header>
 <main id="contenuto" class="container" tabindex="-1">{{ content }}</main>
 <footer class="site-footer"><div class="container footer-grid">

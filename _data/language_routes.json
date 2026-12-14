@@ -1,0 +1,47 @@
+[
+  {
+    "it": "/",
+    "es": "/es/",
+    "en": "/en/"
+  },
+  {
+    "it": "/archivio/",
+    "es": "/es/archivo/",
+    "en": "/en/archive/"
+  },
+  {
+    "it": "/temi/",
+    "es": "/es/temas/",
+    "en": "/en/topics/"
+  },
+  {
+    "it": "/metodo/",
+    "es": "/es/metodo/",
+    "en": "/en/method/"
+  },
+  {
+    "it": "/chi-siamo/",
+    "es": "/es/sobre-nosotros/",
+    "en": "/en/about/"
+  },
+  {
+    "it": "/uso-ia/",
+    "es": "/es/uso-de-ia/",
+    "en": "/en/ai-use/"
+  },
+  {
+    "it": "/politica-commenti/",
+    "es": "/es/comentarios/",
+    "en": "/en/comments/"
+  },
+  {
+    "it": "/rettifiche/",
+    "es": "/es/rectificaciones/",
+    "en": "/en/corrections/"
+  },
+  {
+    "it": "/privacy/",
+    "es": "/es/privacidad/",
+    "en": "/en/privacy/"
+  }
+]

@@ -20,6 +20,8 @@ jobs:
       - name: Verify approved publication files
         run: python3 scripts/check_publication.py
       - name: International editorial gate
+        env:
+          SCOMODO_INVENTORY_REPORT: quality-reports/editorial-inventory.json
         run: ruby scripts/trilingual-contract.rb
       - name: Build Jekyll
         env:

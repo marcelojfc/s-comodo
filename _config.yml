@@ -21,6 +21,9 @@ exclude:
   - Gemfile.lock
   - vendor
   - scripts
+  - quality-reports
+  - review-private
+  - bozze
   - .github
   - .gitignore
 defaults:
