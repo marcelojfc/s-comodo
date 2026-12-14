@@ -35,11 +35,12 @@ jobs:
           set -euo pipefail
           for p in _site/index.html _site/es/index.html _site/en/index.html; do
             test -s "$p"
-            grep -q editorial-colors.css "$p"
+            grep -q home-bundle.css "$p"
             grep -q 'mailto:marcelo2020.it@gmail.com' "$p"
             grep -q 'manzo-footer-credit' "$p"
           done
           test -s _site/assets/css/editorial-colors.css
+          python3 scripts/check-home-assets.py
           test -s _site/assets/images/manzo-ai-mark.svg
       - name: WCAG AA color semantics and layout-safety check
         run: |
