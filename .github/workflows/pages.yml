@@ -19,6 +19,8 @@ jobs:
           bundler-cache: true
       - name: Verify approved publication files
         run: python3 scripts/check_publication.py
+      - name: International editorial gate
+        run: ruby scripts/trilingual-contract.rb
       - name: Build Jekyll
         env:
           JEKYLL_ENV: production
