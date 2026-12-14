@@ -16,6 +16,10 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
       - run: python3 scripts/check_publication.py
+      - name: Generate approved editorial inventory
+        env:
+          SCOMODO_INVENTORY_REPORT: quality-reports/editorial-inventory.json
+        run: ruby scripts/trilingual-contract.rb
       - run: bundle exec jekyll build --trace
         env:
           JEKYLL_ENV: production

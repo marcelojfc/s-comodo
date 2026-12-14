@@ -42,6 +42,7 @@ jobs:
       - name: Existing publication and SEO checks
         run: |
           python3 scripts/check_publication.py
+          SCOMODO_INVENTORY_REPORT=quality-reports/editorial-inventory.json ruby scripts/trilingual-contract.rb
           python3 scripts/seo-contract.py
           python3 scripts/check-taxonomy.py
       - uses: actions/setup-python@v5
