@@ -34,4 +34,14 @@ class ContractTest < Minitest::Test
   def test_duplicate_exception
     assert_includes evaluate(@groups,@base,@debt+['OLD:en'])[1], 'duplicate exception'
   end
+  def test_history_cannot_be_rewritten
+    assert_includes history_errors({'articles'=>{}}, @debt, @base, @debt), 'historical baseline modified'
+  end
+  def test_paid_down_debt_cannot_return
+    assert_includes history_errors(@base, @debt, @base, ['OLD:es']), 'translation debt reintroduced: OLD:en'
+  end
+  def test_initial_migration_and_reduction_allowed
+    assert_empty history_errors(@base, @debt, nil, nil)
+    assert_empty history_errors(@base, ['OLD:es'], @base, @debt)
+  end
 end

@@ -19,6 +19,8 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
@@ -30,6 +32,7 @@ jobs:
       - name: Generate editorial inventory and enforce multilingual contract
         env:
           SCOMODO_INVENTORY_REPORT: quality-reports/editorial-inventory.json
+          SCOMODO_BASE_SHA: ${{ github.event.pull_request.base.sha }}
         run: ruby scripts/trilingual-contract.rb
       - uses: actions/upload-artifact@v4
         if: always()

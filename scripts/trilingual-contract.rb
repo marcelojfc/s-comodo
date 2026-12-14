@@ -4,6 +4,7 @@ require 'json'
 require 'yaml'
 require 'date'
 require 'fileutils'
+require 'open3'
 LANGS = %w[it es en].freeze
 ROOT = File.expand_path('..', __dir__)
 BASE = File.join(ROOT, 'editorial', 'international-2')
@@ -33,6 +34,23 @@ def evaluate(groups, baseline, exceptions)
   (missing - exceptions).each { |x| errors << "unapproved missing language: #{x}" }
   (exceptions - missing).each { |x| errors << "stale exception (remove after approved translation): #{x}" }
   [missing, errors]
+end
+# A PR may only shrink the approved debt and must not rewrite history.
+def history_errors(baseline, exceptions, old_baseline, old_exceptions)
+  return [] if old_baseline.nil? && old_exceptions.nil?
+  return ['incomplete historical registry'] if old_baseline.nil? || old_exceptions.nil?
+  errors = []
+  errors << 'historical baseline modified' unless baseline == old_baseline
+  (exceptions - old_exceptions).each { |x| errors << "translation debt reintroduced: #{x}" }
+  errors
+end
+def git_json_at(ref, path)
+  raise 'invalid base SHA' unless ref.match?(/\A[0-9a-f]{40}\z/)
+  _out, _err, status = Open3.capture3('git', '-C', ROOT, 'cat-file', '-e', "#{ref}:#{path}")
+  return nil unless status.success?
+  out, err, status = Open3.capture3('git', '-C', ROOT, 'show', "#{ref}:#{path}")
+  raise "cannot read historical registry: #{err}" unless status.success?
+  JSON.parse(out)
 end
 def main
   baseline = read_json(File.join(BASE, 'baseline.json'))
@@ -68,6 +86,12 @@ def main
   end
   missing, gate_errors = evaluate(groups, baseline, exceptions)
   errors.concat(gate_errors)
+  if ENV['SCOMODO_BASE_SHA'] && !ENV['SCOMODO_BASE_SHA'].empty?
+    ref = ENV.fetch('SCOMODO_BASE_SHA')
+    old_baseline = git_json_at(ref, 'editorial/international-2/baseline.json')
+    old_debt = git_json_at(ref, 'editorial/international-2/translation-debt.json')
+    errors.concat(history_errors(baseline, exceptions, old_baseline, old_debt&.fetch('missing')))
+  end
   total = groups.values.sum(&:length)
   report = {'baseline_commit'=>baseline['baseline_commit'], 'articles'=>groups.size, 'editions'=>total,
             'target_editions'=>groups.size*3, 'missing_count'=>missing.size,
