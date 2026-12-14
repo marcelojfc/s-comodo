@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Generate smaller responsive WebP covers, without modifying original editorial art."""
 from pathlib import Path
-import hashlib, json, shutil
+import hashlib, json, shutil, re
 import yaml
 from PIL import Image, ImageOps
 
@@ -18,7 +18,10 @@ for post in sorted((ROOT / '_posts').rglob('*')):
     text = post.read_text(encoding='utf-8-sig')
     if not text.startswith('---\n'):
         continue
-    fields = yaml.safe_load(text.split('---', 2)[1])
+    match = re.match(r'\A---[ \t]*\r?\n(.*?)\r?\n---[ \t]*(?:\r?\n|\Z)', text, re.S)
+    if not match:
+        raise ValueError(f'Missing complete front matter: {post}')
+    fields = yaml.safe_load(match[1])
     if not isinstance(fields, dict) or fields.get('editorial_status') != 'pubblicato' or fields.get('reviewed') is not True:
         continue
     path = fields.get('cover_image') or fields.get('image')
