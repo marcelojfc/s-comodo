@@ -52,7 +52,8 @@ jobs:
         if: always()
         run: |
           python -m pip install playwright
-          python -m playwright install --with-deps chromium
+          python -m playwright install chromium
+          python -c 'from playwright.sync_api import sync_playwright; p=sync_playwright().start(); b=p.chromium.launch(); b.close(); p.stop()'
       - name: Mobile and desktop QA
         if: always()
         run: python scripts/qa_dossier_03.py

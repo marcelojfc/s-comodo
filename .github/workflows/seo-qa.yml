@@ -10,11 +10,7 @@ on:
       - "scripts/seo-contract.py"
       - ".github/workflows/seo-qa.yml"
   pull_request:
-    paths:
-      - '_layouts/default.html'
-      - 'sitemap.xml'
-      - '.github/workflows/pages.yml'
-      - '.github/workflows/seo-qa.yml'
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
@@ -23,12 +19,27 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
       - uses: ruby/setup-ruby@v1
         with:
           ruby-version: '3.3'
           bundler-cache: true
       - name: Editorial publication gate
         run: python3 scripts/check_publication.py
+      - name: Test progressive multilingual contract
+        run: ruby scripts/test-trilingual-contract.rb
+      - name: Generate editorial inventory and enforce multilingual contract
+        env:
+          SCOMODO_INVENTORY_REPORT: quality-reports/editorial-inventory.json
+          SCOMODO_BASE_SHA: ${{ github.event.pull_request.base.sha }}
+        run: ruby scripts/trilingual-contract.rb
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: international-editorial-inventory
+          path: quality-reports/editorial-inventory.json
+          if-no-files-found: warn
       - name: Build Jekyll production site
         env:
           JEKYLL_ENV: production

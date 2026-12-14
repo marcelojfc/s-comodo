@@ -1,0 +1,127 @@
+{
+  "schema": 1,
+  "baseline_commit": "1788d72db31eca1a9ebec99bd0cbfddd9349ea9b",
+  "baseline_date": "2026-12-14",
+  "languages": [
+    "it",
+    "es",
+    "en"
+  ],
+  "articles": {
+    "SC-2026-12-06-POVERTA-VOTO": {
+      "es": "_posts/2026-12-06-la-pobreza-ya-no-tiene-partido.md",
+      "it": "_posts/2026-12-06-la-poverta-non-ha-piu-un-partito.md"
+    },
+    "SC-AGENTI-SANDBOX-2026": {
+      "it": "_posts/2026-11-26-quando-intelligenza-artificiale-comincia-ad-agire.md"
+    },
+    "SC-AI-MEDICINA-2026": {
+      "it": "_posts/2026-11-25-intelligenza-artificiale-e-medicina.md"
+    },
+    "SC-ARITMETICA-COLPE-2026": {
+      "it": "_posts/2026-11-23-chi-ha-rovinato-italia-aritmetica-delle-colpe.md"
+    },
+    "SC-GENTILE-2026": {
+      "it": "_posts/2026-11-18-giovanni-gentile-filosofo-fascismo-memoria-pubblica.md"
+    },
+    "SC-GRANDI-INCHIESTE-01-D01": {
+      "it": "_posts/2026-12-01-perche-la-spagna-ha-votato-per-cambiare.md",
+      "es": "_posts/2026-12-01-por-que-espana-voto-por-el-cambio.md"
+    },
+    "SC-GRANDI-INCHIESTE-01-D02": {
+      "it": "_posts/2026-12-01-il-pil-cresce-ma-chi-ne-beneficia.md"
+    },
+    "SC-GRANDI-INCHIESTE-01-D03": {
+      "it": "_posts/2026-12-01-chi-ci-ha-veramente-dato-i-nostri-diritti.md",
+      "es": "_posts/2026-12-01-quien-nos-dio-realmente-nuestros-derechos.md"
+    },
+    "SC-IA-GIORNALISMO-2026": {
+      "it": "_posts/2026-11-27-chi-ci-raccontera-il-mondo.md"
+    },
+    "SC-IA-LAVORO-2026": {
+      "it": "_posts/2026-11-26-intelligenza-artificiale-lavoro-tempo.md"
+    },
+    "SC-PARAGUAY-2026-PATIENCE": {
+      "es": "_posts/2026-12-11-paraguay-cuando-la-paciencia-de-la-gente-se-convierte-en-infraestructura.md",
+      "it": "_posts/2026-12-11-paraguay-quando-la-pazienza-dei-cittadini-diventa-infrastruttura.md"
+    },
+    "SC-PATRIMONIALE-2026": {
+      "it": "_posts/2026-11-22-patrimoniale-ed-eredita.md",
+      "es": "_posts/2026-11-22-patrimonio-herencias-capital-libertad-es.md"
+    },
+    "SC-REPORT-UOVA-2026": {
+      "it": "_posts/2026-11-17-report-uova-fact-check.md"
+    },
+    "SC-SPAGNA-2026": {
+      "it": "_posts/2026-11-16-la-democrazia-non-ha-padroni.html"
+    },
+    "SC001": {
+      "it": "_posts/2026-10-24-la-democrazia-non-e-il-diritto-di-zittire-gli-altri.md"
+    },
+    "SC002": {
+      "it": "_posts/2026-10-24-la-citta-dietro-il-compensato.md"
+    },
+    "SC003": {
+      "it": "_posts/2026-10-25-i-diritti-non-hanno-una-tessera-di-partito.md"
+    },
+    "SC004": {
+      "it": "_posts/2026-10-25-paraguay-il-paese-che-non-si-racconta-in-una-sola-lingua.md"
+    },
+    "SC005": {
+      "en": "_posts/2026-10-25-the-lost-art-of-belonging.md"
+    },
+    "SC006": {
+      "it": "_posts/2026-10-27-il-cloud-non-e-senza-peso-data-center-paraguay.md"
+    },
+    "SC007": {
+      "it": "_posts/2026-10-28-se-non-sei-daccordo-sei-fascista.md"
+    },
+    "SC008": {
+      "es": "_posts/2026-10-28-cuando-discrepar-te-convierte-en-fascista.md"
+    },
+    "SC009": {
+      "es": "_posts/2026-10-28-el-chavo-del-8-el-idioma-de-una-infancia-compartida.md"
+    },
+    "SC010": {
+      "es": "_posts/2026-10-28-la-infancia-que-cabia-en-una-calle.md",
+      "it": "_posts/2026-10-28-linfanzia-che-stava-in-una-strada-paraguay-anni-ottanta.md"
+    },
+    "SC011": {
+      "it": "_posts/2026-10-28-brasile-2026-urne-giudice-legittimita.md"
+    },
+    "SC012": {
+      "it": "_posts/2026-10-31-le-parole-prima-dei-fatti.md"
+    },
+    "SC013": {
+      "it": "_posts/2026-11-01-cuba-il-prezzo-della-rivoluzione.md"
+    },
+    "SC014": {
+      "it": "_posts/2026-11-01-paraguay-la-storia-troppo-grande.md"
+    },
+    "SC015": {
+      "it": "_posts/2026-11-03-il-cervello-non-basta.md"
+    },
+    "SC016": {
+      "it": "_posts/2026-11-05-uomini-quando-avete-smesso-di-prendervi-cura-di-voi.md"
+    },
+    "SC017": {
+      "it": "_posts/2026-11-05-ueno-bank-anatomia-crisi.html",
+      "es": "_posts/2026-11-05-ueno-bank-anatomia-crisis-es.html",
+      "en": "_posts/2026-11-05-ueno-bank-anatomy-crisis-en.html"
+    },
+    "SC018": {
+      "it": "_posts/2026-11-06-ueno-bank-audit-macro-it.html",
+      "es": "_posts/2026-11-06-ueno-bank-auditoria-macro-es.html",
+      "en": "_posts/2026-11-06-ueno-bank-macro-audit-en.html"
+    },
+    "SC019": {
+      "it": "_posts/2026-11-06-midterm-usa-progressismo-it.html"
+    },
+    "SC020": {
+      "it": "_posts/2026-11-13-ozempic-scienza-fame-liberta-scelta.html"
+    },
+    "SC021": {
+      "it": "_posts/2026-11-16-se-malika-dimentica-di-essere-malika.html"
+    }
+  }
+}
