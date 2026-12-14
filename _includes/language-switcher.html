@@ -1,0 +1,5 @@
+<span class="language-note">{% for code in edition_codes %}{% unless forloop.first %} · {% endunless %}{% if code == edition_lang %}<strong aria-current="true">{{ code | upcase }}</strong>{% else %}
+{% include language-link-target.html code=code %}
+{% case code %}{% when 'it' %}{% assign home_url = '/' %}{% assign language_name = 'Italiano' %}{% when 'es' %}{% assign home_url = '/es/' %}{% assign language_name = 'Español' %}{% when 'en' %}{% assign home_url = '/en/' %}{% assign language_name = 'English' %}{% endcase %}
+<a href="{{ edition_target | default: home_url | relative_url }}" lang="{{ code }}"{% if edition_target %} hreflang="{{ code }}"{% else %} title="{% case edition_lang %}{% when 'es' %}Versión equivalente no disponible; ir al inicio{% when 'en' %}Equivalent page unavailable; go to home{% else %}Versione equivalente non disponibile; vai alla home{% endcase %}"{% endif %}>{{ language_name }}{% unless edition_target %} <span lang="{{ edition_lang }}">{% case edition_lang %}{% when 'es' %}(inicio){% when 'en' %}(home){% else %}(home){% endcase %}</span>{% endunless %}</a>
+{% endif %}{% endfor %}</span>

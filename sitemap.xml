@@ -4,6 +4,7 @@ permalink: /sitemap.xml
 ---
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+{% unless site.prelaunch %}
 {% for item in site.pages %}
 {% assign last_char = item.url | slice: -1, 1 %}
 {% if last_char == '/' and item.seo_noindex != true %}
@@ -13,11 +14,12 @@ permalink: /sitemap.xml
 {% endif %}
 {% endfor %}
 {% for post in site.posts %}
-{% if post.reviewed == true and post.seo_noindex != true %}{% if post.editorial_status == 'pubblicato' or post.editorial_status == 'published' %}
+{% if post.reviewed == true and post.seo_noindex != true and post.published != false %}{% if post.editorial_status == 'pubblicato' %}
   <url>
     <loc>{{ post.url | absolute_url | xml_escape }}</loc>
     <lastmod>{{ post.last_modified_at | default: post.date | date_to_xmlschema }}</lastmod>
   </url>
 {% endif %}{% endif %}
 {% endfor %}
+{% endunless %}
 </urlset>

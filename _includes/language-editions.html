@@ -1,0 +1,18 @@
+{% assign edition_lang = page.lang | default: site.lang %}
+{% assign edition_codes = 'it,es,en' | split: ',' %}
+{% assign edition_it = nil %}{% assign edition_es = nil %}{% assign edition_en = nil %}
+{% if page.article_id %}
+  {% assign candidates = site.posts | where: 'article_id', page.article_id | where: 'editorial_status', 'pubblicato' | where: 'reviewed', true %}
+  {% for candidate in candidates %}
+    {% unless candidate.seo_noindex == true or candidate.published == false %}
+      {% case candidate.lang %}{% when 'it' %}{% assign edition_it = candidate.url %}{% when 'es' %}{% assign edition_es = candidate.url %}{% when 'en' %}{% assign edition_en = candidate.url %}{% endcase %}
+    {% endunless %}
+  {% endfor %}
+{% else %}
+  {% for group in site.data.language_routes %}
+    {% if group[edition_lang] == page.url %}
+      {% assign edition_it = group.it %}{% assign edition_es = group.es %}{% assign edition_en = group.en %}
+      {% break %}
+    {% endif %}
+  {% endfor %}
+{% endif %}

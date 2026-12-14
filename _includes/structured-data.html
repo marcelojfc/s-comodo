@@ -6,6 +6,7 @@
 <script type="application/ld+json">{
  "@context":"https://schema.org","@type":"Article",
  "headline":{{ page.title | jsonify }},
+ "identifier":{{ page.article_id | jsonify }},
  "description":{{ seo_description | jsonify }},
  "inLanguage":{{ page.lang | default: site.lang | jsonify }},
  "mainEntityOfPage":{"@type":"WebPage","@id":{{ canonical_url | jsonify }}},

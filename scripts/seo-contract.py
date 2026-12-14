@@ -68,5 +68,39 @@ for url,d in docs.items():
             errors.append(url+": non-reciprocal hreflang "+lang)
     if d.alternates and d.alternates.get(d.lang)!=url:
         errors.append(url+": missing self hreflang")
-print(json.dumps({"urls":len(urls),"articles":len(articles),"errors":errors},ensure_ascii=False,indent=2))
+# Cross-check against the editorial inventory, not merely reciprocal links.
+inventory=json.loads(Path("quality-reports/editorial-inventory.json").read_text(encoding="utf-8"))["inventory"]
+actual={}
+for url in sorted(articles):
+    d=docs[url]
+    a=next((x for x in d.schemas if x.get("@type")=="Article"),{})
+    key=(a.get("identifier"),d.lang)
+    if key in actual: errors.append("duplicate built edition "+str(key))
+    actual[key]=url
+expected={(id,lang) for id,g in inventory.items() for lang in g}
+if set(actual)!=expected:
+    errors.append("built inventory mismatch: missing "+str(sorted(expected-set(actual)))+" unexpected "+str(sorted(set(actual)-expected,key=str)))
+for id,group in inventory.items():
+    expected_links={lang:actual[(id,lang)] for lang in group if (id,lang) in actual}
+    for lang,url in expected_links.items():
+        d=docs[url]
+        permalink=group[lang].get("permalink")
+        if permalink and url!=ORIGIN.rstrip("/")+permalink: errors.append(url+": inventory permalink mismatch")
+        if d.alternates!=expected_links: errors.append(url+": incomplete or incorrect article hreflang cluster")
+        if d.schemas and not any(a.get("identifier")==id for a in d.schemas): errors.append(url+": article identifier mismatch")
+routes=json.loads(Path("_data/language_routes.json").read_text(encoding="utf-8"))
+for group in routes:
+    cluster={lang:ORIGIN.rstrip("/")+route for lang,route in group.items()}
+    for lang,url in cluster.items():
+        wanted=dict(cluster)
+        if group["it"]=="/": wanted["x-default"]=cluster["it"]
+        d=docs.get(url)
+        if not d or d.lang!=lang or d.alternates!=wanted: errors.append(url+": invalid institutional hreflang cluster")
+for url,d in docs.items():
+    locales={"it":"it_IT","es":"es_ES","en":"en_GB"}
+    wanted=sorted(locales[lang] for lang in d.alternates if lang in locales and lang!=d.lang)
+    if sorted(d.meta.get("og:locale:alternate",[]))!=wanted: errors.append(url+": og:locale:alternate mismatch")
+for forbidden in ("quality-reports","review-private","bozze","_drafts"):
+    if (ROOT/forbidden).exists(): errors.append("non-public folder in output: "+forbidden)
+print(json.dumps({"urls":len(urls),"articles":len(articles),"expected_editions":len(expected),"institutional_groups":len(routes),"errors":errors},ensure_ascii=False,indent=2))
 raise SystemExit(bool(errors))

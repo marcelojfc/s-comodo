@@ -5,6 +5,10 @@ on:
     paths:
       - "_layouts/**"
       - "_includes/**"
+      - "_data/**"
+      - "_config.yml"
+      - "editorial/international-2/**"
+      - "scripts/trilingual-contract.rb"
       - "_posts/**"
       - "sitemap.xml"
       - "scripts/seo-contract.py"
