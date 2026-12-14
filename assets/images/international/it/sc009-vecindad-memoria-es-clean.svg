@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">La lingua di un’infanzia condivisa</title><desc id="d">Cortile immaginario di una vecindad latinoamericana con porte colorate, stenditoio, tavoli e piante. Non è un fotogramma e non riproduce il set della serie.</desc>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#d9e7e2"/><stop offset="1" stop-color="#f9e8c9"/></linearGradient><linearGradient id="floor" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#e6c59d"/><stop offset="1" stop-color="#b28565"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#sky)"/><path d="M0 100H315V630H0Z" fill="#d58e73"/><path d="M310 143h341v487H310Z" fill="#f1dbb7"/><path d="M645 91h337v539H645Z" fill="#8fb2ab"/><path d="M978 162h321v468H978Z" fill="#d2a076"/><path d="M1293 122h307v508h-307Z" fill="#dfc29d"/>
+<path d="M0 570q800-89 1600 0v330H0Z" fill="url(#floor)"/>
+<g fill="#eff2e6" stroke="#726c5e" stroke-width="9"><path d="M59 292V171h194v121Z"/><path d="M373 296V182h206v114Z"/><path d="M728 287V159h175v128Z"/><path d="M1045 301V190h177v111Z"/><path d="M1352 302V181h193v121Z"/></g>
+<g stroke="#706956" stroke-width="8"><path d="M156 169v124M55 226h201M476 180v117M368 238h214M815 155v135M726 224h181M1130 187v118M1041 247h185M1447 178v129M1349 239h201"/></g>
+<g stroke="#e5c8a7" stroke-width="10"><path d="M110 613V388q0-61 76-61t77 61v225Z" fill="#805447"/><path d="M438 612V384q0-59 71-59t72 59v228Z" fill="#79917d"/><path d="M746 614V345q0-88 84-88t84 88v269Z" fill="#745b4c"/><path d="M1075 615V382q0-64 78-64t76 64v233Z" fill="#9c6951"/><path d="M1386 612V380q0-66 74-66t76 66v232Z" fill="#728f7c"/></g>
+<path d="M25 79q450 133 946 39t598-11" stroke="#8e725b" stroke-width="5" fill="none"/><path d="M248 139l97 25-16 89-80-13Z" fill="#d7a2a0"/><path d="M602 164l109-16-5 99-96 7Z" fill="#f5efdf"/><path d="M1053 146l86-10 10 84-92 13Z" fill="#62969b"/><path d="M1317 141l93 21-12 78-88-23Z" fill="#b37768"/>
+<ellipse cx="804" cy="716" rx="305" ry="62" fill="#ad8667" opacity=".26"/><ellipse cx="805" cy="689" rx="232" ry="54" fill="#b47853" stroke="#784e35" stroke-width="7"/><path d="M756 735l-25 117h48l17-113M837 741l25 113h46l-29-127" fill="#8f5c3d"/>
+<g><rect x="53" y="633" width="102" height="85" rx="3" fill="#b77861"/><path d="M105 637q-19-71 19-122" stroke="#648768" stroke-width="11" fill="none"/><circle cx="106" cy="547" r="35" fill="#7c9e74"/><circle cx="129" cy="573" r="29" fill="#749b72"/></g>
+<g><rect x="1419" y="633" width="104" height="85" rx="3" fill="#b97e66"/><path d="M1474 637q27-71-6-123" stroke="#648768" stroke-width="11" fill="none"/><circle cx="1454" cy="549" r="34" fill="#6e9470"/><circle cx="1491" cy="569" r="29" fill="#7b9e77"/></g>
+
+</svg>

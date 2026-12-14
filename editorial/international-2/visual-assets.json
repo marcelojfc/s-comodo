@@ -1,0 +1,174 @@
+{
+  "base": "ec41e11436877290578fff034671f0ea6f71f103",
+  "variants": [
+    {
+      "source": "assets/images/covers/sc003-diritti-senza-tessera-clean.svg",
+      "source_blob": "447c7f2dde1a4e84b8f62f9ebf7e973c2d22949d",
+      "lang": "en",
+      "path": "assets/images/international/en/sc003-diritti-senza-tessera-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc003-diritti-senza-tessera-clean.svg",
+      "source_blob": "447c7f2dde1a4e84b8f62f9ebf7e973c2d22949d",
+      "lang": "es",
+      "path": "assets/images/international/es/sc003-diritti-senza-tessera-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc005-the-lost-art-of-belonging-clean.svg",
+      "source_blob": "62c487950ae9bfff72e30d50b61678af07622f85",
+      "lang": "it",
+      "path": "assets/images/international/it/sc005-the-lost-art-of-belonging-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc005-the-lost-art-of-belonging-clean.svg",
+      "source_blob": "62c487950ae9bfff72e30d50b61678af07622f85",
+      "lang": "es",
+      "path": "assets/images/international/es/sc005-the-lost-art-of-belonging-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc006-cloud-data-center-paraguay-clean.svg",
+      "source_blob": "b731ed7455c7871612c1a24aca39385338e3a2b3",
+      "lang": "es",
+      "path": "assets/images/international/es/sc006-cloud-data-center-paraguay-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc007-parole-e-dissenso-clean.svg",
+      "source_blob": "c3e97925359dcfd7cde25fa6db4f07ce46034c40",
+      "lang": "en",
+      "path": "assets/images/international/en/sc007-parole-e-dissenso-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc007-parole-e-dissenso-clean.svg",
+      "source_blob": "c3e97925359dcfd7cde25fa6db4f07ce46034c40",
+      "lang": "es",
+      "path": "assets/images/international/es/sc007-parole-e-dissenso-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc008-debate-es-clean.svg",
+      "source_blob": "80ca82aca7b22d2c424e96aebeff24a6d83a131b",
+      "lang": "it",
+      "path": "assets/images/international/it/sc008-debate-es-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc008-debate-es-clean.svg",
+      "source_blob": "80ca82aca7b22d2c424e96aebeff24a6d83a131b",
+      "lang": "en",
+      "path": "assets/images/international/en/sc008-debate-es-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc009-vecindad-memoria-es-clean.svg",
+      "source_blob": "fbbef7cd07c0bb21832186b320cd074bc28f48b6",
+      "lang": "it",
+      "path": "assets/images/international/it/sc009-vecindad-memoria-es-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc009-vecindad-memoria-es-clean.svg",
+      "source_blob": "fbbef7cd07c0bb21832186b320cd074bc28f48b6",
+      "lang": "en",
+      "path": "assets/images/international/en/sc009-vecindad-memoria-es-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc010-infanzia-paraguay-it-clean.svg",
+      "source_blob": "468cba5c7065e74dcf1ada9a319759d69e14489c",
+      "lang": "en",
+      "path": "assets/images/international/en/sc010-infanzia-paraguay-it-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc011-brasile-voto-e-giustizia-clean.svg",
+      "source_blob": "c18f32f03d3755763fcd2cbf2ee19c0c11d45c67",
+      "lang": "en",
+      "path": "assets/images/international/en/sc011-brasile-voto-e-giustizia-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc011-brasile-voto-e-giustizia-clean.svg",
+      "source_blob": "c18f32f03d3755763fcd2cbf2ee19c0c11d45c67",
+      "lang": "es",
+      "path": "assets/images/international/es/sc011-brasile-voto-e-giustizia-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc013-cuba-dossier-cover-clean.svg",
+      "source_blob": "a55d242bfec75e6ed9908d4b15a3217b8fd1f3e3",
+      "lang": "en",
+      "path": "assets/images/international/en/sc013-cuba-dossier-cover-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc013-cuba-dossier-cover-clean.svg",
+      "source_blob": "a55d242bfec75e6ed9908d4b15a3217b8fd1f3e3",
+      "lang": "es",
+      "path": "assets/images/international/es/sc013-cuba-dossier-cover-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc015-copertina-il-dubbio-clean.svg",
+      "source_blob": "b488fd4d06ef2f7cf1e1b3749d1d3a6380f4d203",
+      "lang": "en",
+      "path": "assets/images/international/en/sc015-copertina-il-dubbio-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc015-copertina-il-dubbio-clean.svg",
+      "source_blob": "b488fd4d06ef2f7cf1e1b3749d1d3a6380f4d203",
+      "lang": "es",
+      "path": "assets/images/international/es/sc015-copertina-il-dubbio-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc019-midterm-progresso-cover-clean.svg",
+      "source_blob": "05641cd6b072e9c7e236edf78583d7bbd6c15381",
+      "lang": "en",
+      "path": "assets/images/international/en/sc019-midterm-progresso-cover-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc019-midterm-progresso-cover-clean.svg",
+      "source_blob": "05641cd6b072e9c7e236edf78583d7bbd6c15381",
+      "lang": "es",
+      "path": "assets/images/international/es/sc019-midterm-progresso-cover-clean.svg",
+      "mode": "metadata-only"
+    },
+    {
+      "source": "assets/images/covers/sc-inchiesta-democrazia-spagna-02-provvisoria.svg",
+      "source_blob": "530f86daed8ecbd539234a9ede10f39d6598e283",
+      "lang": "en",
+      "path": "assets/images/international/en/sc-inchiesta-democrazia-spagna-02-provvisoria.svg",
+      "mode": "visible-labels"
+    },
+    {
+      "source": "assets/images/covers/sc-inchiesta-democrazia-spagna-02-provvisoria.svg",
+      "source_blob": "530f86daed8ecbd539234a9ede10f39d6598e283",
+      "lang": "es",
+      "path": "assets/images/international/es/sc-inchiesta-democrazia-spagna-02-provvisoria.svg",
+      "mode": "visible-labels"
+    },
+    {
+      "source": "assets/images/sc012-anatomia.svg",
+      "source_blob": "a4e6deb5b718df4a676c1a36fab186012b74ec82",
+      "lang": "en",
+      "path": "assets/images/international/en/sc012-anatomia.svg",
+      "mode": "visible-labels"
+    },
+    {
+      "source": "assets/images/sc012-anatomia.svg",
+      "source_blob": "a4e6deb5b718df4a676c1a36fab186012b74ec82",
+      "lang": "es",
+      "path": "assets/images/international/es/sc012-anatomia.svg",
+      "mode": "visible-labels"
+    }
+  ],
+  "scope": "Localized derivatives only; originals unchanged. No translation approval implied."
+}
