@@ -1,0 +1,1 @@
+{% capture responsive_srcset %}{% include home-cover-srcset.html cover=include.cover %}{% endcapture %}{% if responsive_srcset != '' %} srcset="{{ responsive_srcset | escape }}" sizes="{% if include.hero %}(max-width: 760px) calc(100vw - 48px), (max-width: 1280px) 43vw, 540px{% else %}(max-width: 760px) calc(100vw - 48px), (max-width: 1280px) 31vw, 400px{% endif %}"{% endif %}

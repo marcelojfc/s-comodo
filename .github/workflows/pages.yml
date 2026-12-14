@@ -10,6 +10,7 @@ permissions:
   contents: read
 jobs:
   build:
+    if: github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
@@ -23,6 +24,7 @@ jobs:
         env:
           SCOMODO_INVENTORY_REPORT: quality-reports/editorial-inventory.json
         run: ruby scripts/trilingual-contract.rb
+      - uses: ./.github/actions/prepare-home-covers
       - name: Build Jekyll
         env:
           JEKYLL_ENV: production

@@ -1,0 +1,2 @@
+{% capture responsive_srcset %}{% include home-cover-srcset.html cover=include.cover %}{% endcapture %}
+<link rel="preload" as="image" href="{{ include.cover | relative_url }}"{% if responsive_srcset != '' %} imagesrcset="{{ responsive_srcset | escape }}" imagesizes="(max-width: 760px) calc(100vw - 48px), (max-width: 1280px) 43vw, 540px"{% endif %} fetchpriority="high">

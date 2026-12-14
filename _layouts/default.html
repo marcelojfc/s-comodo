@@ -30,6 +30,16 @@
 <meta name="theme-color" content="#ffffff">
 <meta name="description" content="{{ seo_description | escape }}">
 <title>{% if page.title and page.title != 'Home' %}{{ page.title | escape }} | {% endif %}{{ site.title }}</title>
+{% assign is_home = false %}{% if page.url == '/' or page.url == '/es/' or page.url == '/en/' %}{% assign is_home = true %}{% endif %}
+<link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/scomodo-favicon.svg' | relative_url }}">
+{% if is_home %}
+{% assign home_lead = site.posts | where: 'editorial_status', 'pubblicato' | where: 'lang', edition_lang | first %}
+{% assign home_cover = home_lead.cover_image | default: home_lead.image %}
+{% if home_cover %}
+{% include home-cover-preload.html cover=home_cover %}
+{% endif %}
+<link rel="stylesheet" href="{{ '/assets/css/home-bundle.css' | relative_url }}?v=20261214">
+{% else %}
 <link rel="stylesheet" href="{{ '/assets/css/main.css' | relative_url }}">
 {% if page.article_id == 'SC019' %}
 <link rel="stylesheet" href="{{ '/assets/css/sc019-midterm.css' | relative_url }}?v=20261106">
@@ -43,13 +53,14 @@
 
 <link rel="stylesheet" href="{{ '/assets/css/editorial-colors.css' | relative_url }}">
 <link rel="stylesheet" href="{{ '/assets/css/newspaper.css' | relative_url }}">
-<link rel="icon" type="image/svg+xml" href="{{ '/assets/brand/scomodo-favicon.svg' | relative_url }}">
+
 <link rel="stylesheet" href="{{ '/assets/css/reading-edition.css' | relative_url }}?v=20261125-home-grid">
-<script src="{{ '/assets/js/reading-edition.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
+{% if is_article %}<script src="{{ '/assets/js/reading-edition.js' | relative_url }}?v=20261214" defer></script>{% endif %}
 {% if page.article_id == 'SC020' %}
 <link rel="stylesheet" href="{{ '/assets/css/sc020-ozempic.css' | relative_url }}?v=20261113">
 {% endif %}
 <link rel="stylesheet" href="{{ '/assets/css/sc-newspaper-2026.css' | relative_url }}?v=editorial-audit-2">
+{% endif %}
 {% include language-head.html %}
 {% include structured-data.html %}
 </head>

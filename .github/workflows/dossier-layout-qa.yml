@@ -35,6 +35,7 @@ jobs:
           ruby-version: '3.3'
           bundler-cache: true
       - run: python3 scripts/check_covers.py
+      - uses: ./.github/actions/prepare-home-covers
       - run: bundle exec jekyll build --trace
       - run: python3 scripts/audit-built-articles.py
       - run: python3 scripts/check-taxonomy.py

@@ -11,6 +11,8 @@ on:
       - 'en/**'
       - 'es/**'
       - 'scripts/accessibility-audit.py'
+      - 'scripts/prepare-home-covers.py'
+      - '.github/actions/prepare-home-covers/**'
       - '.github/workflows/release-quality.yml'
   pull_request:
     branches: [main]
@@ -30,6 +32,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: '22'
+      - uses: ./.github/actions/prepare-home-covers
       - run: bundle exec jekyll build --trace
       - run: |
           python3 -m pip install playwright==1.55.0

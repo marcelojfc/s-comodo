@@ -37,7 +37,9 @@ with sync_playwright() as p:
         assert page.locator(".nsp-card h3 a").count() >= 3, "Secondary links missing"
         link = page.locator(".site-navigation .site-links a").first
         assert link.is_visible()
-        assert page.locator("link[href*='editorial-colors.css']").count() == 1
+        assert page.locator("link[href*='home-bundle.css']").count() == 1
+        assert page.locator("link[rel='stylesheet']").count() == 1
+        assert page.locator("link[href*='editorial-colors.css']").count() == 0
         assert not errors, errors
 
         mobile = browser.new_page(viewport={"width": 390, "height": 844}, is_mobile=True, has_touch=True)

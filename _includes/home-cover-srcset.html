@@ -1,0 +1,4 @@
+{%- assign cover_variants = site.data.home_covers[include.cover] -%}
+{%- if cover_variants -%}
+{%- for variant in cover_variants -%}{{ variant.path | relative_url }} {{ variant.width }}w{% unless forloop.last %}, {% endunless %}{%- endfor -%}
+{%- endif -%}
