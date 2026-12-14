@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Il dibattito e le parole</title><desc id="d">Due tribune e grandi nuvole di dialogo astratte; illustrazione concettuale, senza persone reali.</desc>
+<defs><linearGradient id="paper"><stop stop-color="#f2e8d7"/><stop offset="1" stop-color="#d2c7b4"/></linearGradient><linearGradient id="red"><stop stop-color="#cd3b48"/><stop offset="1" stop-color="#881c31"/></linearGradient><linearGradient id="ink"><stop stop-color="#3c4b4a"/><stop offset="1" stop-color="#15272d"/></linearGradient></defs>
+<rect width="1600" height="900" fill="url(#paper)"/><path d="M0 0h750l-90 900H0z" fill="#eee2d1"/><path d="M870 0h730v900H945z" fill="#ddd4c6"/>
+<path d="M135 105Q135 50 207 50H605Q691 50 691 124V290Q691 351 616 351H490L447 410L431 351H209Q135 351 135 279Z" fill="url(#red)"/><path d="M194 145h425M194 199h331M194 257h377" stroke="#f8ece1" stroke-width="20" stroke-linecap="round"/>
+<path d="M911 102Q911 44 978 44h385Q1444 44 1444 122v155Q1444 337 1369 337h-180l-42 64-20-64H984Q911 337 911 271Z" fill="url(#ink)"/><path d="M974 143h407M974 199h335M974 254h368" stroke="#f8ece1" stroke-width="20" stroke-linecap="round"/>
+<g transform="translate(160 394)"><path d="M80 190l350-54v81L80 272Z" fill="#6c645f" stroke="#273536" stroke-width="8"/><path d="M149 258l221-36-20 350H190Z" fill="url(#ink)"/><path d="M268 150Q214 42 300 42Q385 42 351 151" fill="none" stroke="#2d3b3b" stroke-width="23"/><rect x="352" y="68" width="96" height="68" rx="24" fill="#27393e" stroke="#87958d" stroke-width="6"/><path d="M450 101l106 10" stroke="#ae2d39" stroke-width="8"/></g>
+<g transform="translate(1440 394) scale(-1 1)"><path d="M80 190l350-54v81L80 272Z" fill="#6c645f" stroke="#273536" stroke-width="8"/><path d="M149 258l221-36-20 350H190Z" fill="url(#ink)"/><path d="M268 150Q214 42 300 42Q385 42 351 151" fill="none" stroke="#2d3b3b" stroke-width="23"/><rect x="352" y="68" width="96" height="68" rx="24" fill="#27393e" stroke="#87958d" stroke-width="6"/><path d="M450 101l106 10" stroke="#ae2d39" stroke-width="8"/></g>
+<path d="M693 511Q758 473 801 518T904 512" fill="none" stroke="#b02d3c" stroke-width="8"/><circle cx="802" cy="512" r="18" fill="#c13b48"/>
+
+</svg>

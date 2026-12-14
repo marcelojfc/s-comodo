@@ -1,0 +1,22 @@
+name: International visual asset QA
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - 'assets/images/international/**'
+      - 'editorial/international-2/visual-assets.json'
+      - 'scripts/check-international-svg*.py'
+      - '.github/workflows/international-visual-qa.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  visual:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/check-international-svg.py
+      - run: |
+          python3 -m pip install playwright==1.55.0
+          python3 -m playwright install chromium
+      - run: python3 scripts/check-international-svg-browser.py
