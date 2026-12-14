@@ -1,0 +1,9 @@
+name: Prepare responsive home covers
+description: Generate deterministic build-only responsive cover images
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      run: |
+        python3 -m pip install --disable-pip-version-check Pillow==11.3.0 PyYAML==6.0.2
+        python3 scripts/prepare-home-covers.py

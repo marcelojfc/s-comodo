@@ -24,6 +24,7 @@ jobs:
           bundler-cache: true
       - name: Existing publication policy
         run: python3 scripts/check_publication.py
+      - uses: ./.github/actions/prepare-home-covers
       - name: Build IT, ES and EN static website
         run: bundle exec jekyll build --trace
         env:

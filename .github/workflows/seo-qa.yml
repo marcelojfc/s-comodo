@@ -6,6 +6,12 @@ on:
       - "_layouts/**"
       - "_includes/**"
       - "_data/**"
+      - "assets/css/**"
+      - "scripts/prepare-home-covers.py"
+      - ".github/actions/prepare-home-covers/**"
+      - "index.html"
+      - "es/index.html"
+      - "en/index.html"
       - "_config.yml"
       - "editorial/international-2/**"
       - "scripts/trilingual-contract.rb"
@@ -44,6 +50,7 @@ jobs:
           name: international-editorial-inventory
           path: quality-reports/editorial-inventory.json
           if-no-files-found: warn
+      - uses: ./.github/actions/prepare-home-covers
       - name: Build Jekyll production site
         env:
           JEKYLL_ENV: production
