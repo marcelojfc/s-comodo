@@ -20,7 +20,7 @@ on:
       - "scripts/seo-contract.py"
       - "scripts/check-editorial-authority.py"
       - "scripts/prepare-editorial-authority.py"
-      - "editorial-index.json"
+      - "catalogo-editoriale.json"
       - ".github/workflows/seo-qa.yml"
   pull_request:
     branches: [main]
