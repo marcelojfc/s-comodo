@@ -1,0 +1,13 @@
+# T05 — Second release cohort: SC010
+2026-12-15. User's previously granted publication authorization applies. The English candidate has been compared with the complete Spanish original and Italian parallel edition. Eight sections, introductory passage and memory note preserved. No new autobiographical claims. Original source date 2026-10-28; English edition date 2026-12-15.
+
+## Evidence and limitations
+- Source 1 original stamp catalog URL not accessible; alternate indexed record (8) confirms 2010 presentation and traditional games including marbles, tops and kites. Narrowed the wording to the catalog evidence. No claim to reopening the full catalog.
+- Source 2 INAN, 30 March 2021: article read; supports chipa apo on Holy Wednesday and traditional oven.
+- Source 3 ABC Color, 7 April 2014: article read; refers to González Torres 1980 pp.344–348; supports restrictions during Holy Week.
+- Source 4 ABC Color, 23 December 2023: article read; specific family recollections of the pesebre, coconut blossom, food, clericó and grandparents. Not a representative historical survey.
+- Source 5 original Spanish OECD chapter unavailable; indexed English chapter (9) confirms authoritarian period, end February 1989 and democratic transition; no full report review claimed.
+- Source 6 journal landing unavailable; reproduced abstract (10) directly read, supports instrumental use of education and restrictions on dissent. Full article not reread.
+- Source 7 museum archive reproduction read; documents violations against children and adolescents, including exile. Personal experiences not independently authenticated and remain explicitly attributed to the curator's previously published memory.
+- AH01–02 source identity and support checked within described scope, AH03 no new direct attributed quotations, AH04 historical chronology, AH05 quantities of flour and age preserved as memories not population data, AH06 no legal analysis, AH07 no causal inference, AH08 explicit limits on generalization, AH09 rejects nostalgia and whitewashing, AH10 previously checked localized symbolic SVG, AH11 no new named family details or allegations, AH12 original links retained and 3 supplementary records added, AH13 alternate interpretations preserved, AH14 second AI-assisted comparison; independent human linguistic review not performed.
+- G0 scope SC010 only; G1 contextual evidence review with access limits disclosed; G2 linguistic review assisted by AI; G3 prior isolated build and required branch CI; G4 authorization already granted. Release only after successful technical CI. Does not approve remaining 57 candidates.
