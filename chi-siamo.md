@@ -7,7 +7,7 @@ permalink: /chi-siamo/
 <div class="page-body" markdown="1">
 <p class="page-eyebrow">S-COMODO / IDENTITÀ EDITORIALE</p>
 
-# Chi siamo
+# Chi siamo {#s-comodo}
 
 **S-COMODO è un progetto editoriale indipendente, curato da Marcelo Fernandez.** Raccontiamo temi che meritano di essere verificati, spiegati o discussi, attraverso fonti riconoscibili e una scrittura accessibile.
 
@@ -25,7 +25,7 @@ Vogliamo che una persona giovane, una pensionata e un professionista possano leg
 
 Ogni pezzo appartiene a una rubrica tematica, indipendentemente dal suo formato.
 
-## Chi firma
+## Chi firma {#curatore}
 
 La firma **Redazione S-COMODO** identifica la voce del progetto, **non** una squadra di giornalisti o una redazione separata. La scelta degli argomenti e l'approvazione finale spettano al curatore.
 

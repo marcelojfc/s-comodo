@@ -32,4 +32,7 @@ No imponemos analogías históricas ni un calendario fijo. La IA puede ayudar en
 [Uso de IA]({{ '/es/uso-de-ia/' | relative_url }}) · [Contacto](mailto:marcelo2020.it@gmail.com)
 
 Un enlace que funciona no basta: el documento debe respaldar la afirmación correspondiente. Distinguimos el período de los datos y las previsiones. Los controles técnicos de páginas y referencias no certifican, por sí solos, la exactitud factual de un artículo.
+## Cómo citar S-COMODO
+
+Cada edición ofrece un enlace permanente, el identificador, el idioma, la fecha y enlaces a la bibliografía. El [índice editorial legible por máquinas (JSON)]({{ '/editorial-index.json' | relative_url }}) incluye únicamente ediciones publicadas e indexables. No sustituye a las fuentes originales ni certifica los hechos.
 </div>

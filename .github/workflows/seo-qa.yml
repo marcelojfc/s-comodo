@@ -18,6 +18,9 @@ on:
       - "_posts/**"
       - "sitemap.xml"
       - "scripts/seo-contract.py"
+      - "scripts/check-editorial-authority.py"
+      - "scripts/prepare-editorial-authority.py"
+      - "editorial-index.json"
       - ".github/workflows/seo-qa.yml"
   pull_request:
     branches: [main]
@@ -56,6 +59,12 @@ jobs:
           JEKYLL_ENV: production
         run: bundle exec jekyll build --trace
       - run: python3 scripts/seo-contract.py
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: editorial-authority-report
+          path: quality-reports/editorial-authority.json
+          if-no-files-found: warn
       - name: Validate generated SEO
         run: |
           python3 - <<'PY'

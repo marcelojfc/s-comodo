@@ -1,0 +1,30 @@
+---
+layout: null
+permalink: /editorial-index.json
+---
+{
+ "schema_version": 1,
+ "publisher": "S-COMODO",
+ "scope": "Approved, indexable editions only. Bibliographic links are not a certification of factual accuracy.",
+ "languages": ["it", "es", "en"],
+ "editions": [
+ {% assign comma = false %}
+ {% unless site.prelaunch %}{% assign approved = site.posts | where: 'editorial_status', 'pubblicato' | where: 'reviewed', true %}
+ {% for post in approved %}{% unless post.seo_noindex == true or post.published == false %}
+ {% assign group = site.data.editorial_sources[post.article_id] %}{% assign record = group[post.lang] %}
+ {% if comma %},{% endif %}{
+ "article_id": {{ post.article_id | jsonify }},
+ "lang": {{ post.lang | jsonify }},
+ "title": {{ post.title | jsonify }},
+ "url": {{ post.url | absolute_url | jsonify }},
+ "description": {{ post.description | default: post.subtitle | strip_html | normalize_whitespace | jsonify }},
+ "date_published": {{ post.date | date_to_xmlschema | jsonify }},
+ "date_modified": {% if post.last_modified_at %}{{ post.last_modified_at | date_to_xmlschema | jsonify }}{% else %}null{% endif %},
+ "topic_id": {{ post.topic_id | jsonify }},
+ "format": {{ post.formato | jsonify }},
+ "bibliography_url": {{ post.url | absolute_url | append: '#' | append: record.source_anchor | jsonify }},
+ "distinct_reference_links": {{ record.urls.size | default: 0 }}
+ }{% assign comma = true %}
+ {% endunless %}{% endfor %}{% endunless %}
+ ]
+}

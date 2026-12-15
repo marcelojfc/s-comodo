@@ -32,4 +32,7 @@ Historical comparisons are optional; there is no fixed publication schedule. AI 
 [AI use]({{ '/en/ai-use/' | relative_url }}) · [Contact](mailto:marcelo2020.it@gmail.com)
 
 A working link is not enough: the document must support the associated claim. Data periods and forecasts must remain distinct. Technical checks of pages and references do not, on their own, establish an article’s factual accuracy.
+## How to cite S-COMODO
+
+Each edition provides a permanent link, article identifier, language, date and bibliography links. The [machine-readable editorial index (JSON)]({{ '/editorial-index.json' | relative_url }}) contains published, indexable editions only. It is not a substitute for original sources or a factual certification.
 </div>

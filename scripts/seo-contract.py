@@ -103,4 +103,6 @@ for url,d in docs.items():
 for forbidden in ("quality-reports","review-private","bozze","_drafts"):
     if (ROOT/forbidden).exists(): errors.append("non-public folder in output: "+forbidden)
 print(json.dumps({"urls":len(urls),"articles":len(articles),"expected_editions":len(expected),"institutional_groups":len(routes),"errors":errors},ensure_ascii=False,indent=2))
-raise SystemExit(bool(errors))
+if errors: raise SystemExit(1)
+import subprocess,sys
+subprocess.run([sys.executable,"scripts/check-editorial-authority.py"],check=True)

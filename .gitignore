@@ -11,3 +11,5 @@ docs/SC0*
 # Generated responsive image derivatives (build only)
 /assets/generated/home-covers/
 /_data/home_covers.json
+
+/_data/editorial_sources.json

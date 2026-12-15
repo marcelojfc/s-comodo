@@ -1,0 +1,11 @@
+{% assign authority_about = '/chi-siamo/' | absolute_url %}
+{% assign authority_publisher = authority_about | append: '#s-comodo' %}
+{% assign authority_editor = authority_about | append: '#curatore' %}
+{% assign authority_website = '/' | absolute_url | append: '#website' %}
+{% case page.lang %}
+{% when 'es' %}{% assign authority_local_about = '/es/sobre-nosotros/' | absolute_url %}{% assign authority_signature = 'Redacción S-COMODO' %}
+{% when 'en' %}{% assign authority_local_about = '/en/about/' | absolute_url %}{% assign authority_signature = 'S-COMODO editorial team' %}
+{% else %}{% assign authority_local_about = '/chi-siamo/' | absolute_url %}{% assign authority_signature = 'Redazione S-COMODO' %}
+{% endcase %}
+{% assign authority_personal = false %}
+{% if page.author == site.owner or page.author == 'Marcelo Fernandez · S-COMODO' %}{% assign authority_personal = true %}{% assign authority_signature = site.owner %}{% endif %}

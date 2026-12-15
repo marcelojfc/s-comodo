@@ -7,7 +7,7 @@ permalink: /en/about/
 ---
 <div class="page-body" markdown="1">
 
-# About S-COMODO
+# About S-COMODO {#s-comodo}
 
 **S-COMODO is an independent editorial project curated by Marcelo Fernandez.** We examine public-interest questions through verifiable sources and clear writing, without demanding that readers adopt a particular position.
 
@@ -21,7 +21,7 @@ We publish when a story deserves attention, **not according to a fixed weekly sc
 
 Each story has a subject area. A format label is added only after editorial classification.
 
-## Editorial responsibility
+## Editorial responsibility {#curatore}
 
 Articles signed **Redazione S-COMODO** represent the editorial voice of the project; they do not imply a separate staff of journalists. The curator retains final responsibility for publication.
 
