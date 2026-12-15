@@ -18,7 +18,10 @@ ai_disclosure: "This essay was prepared with AI assistance, fact-checked against
 reading_minutes: 9
 image: /assets/images/sc005-the-lost-art-of-belonging.svg
 image_alt: "Conceptual editorial illustration of a shared neighbourhood table linking London coffeehouses, an Italian espresso cup and Paraguayan tereré, with silhouettes suggesting community."
-corrections: []
+last_modified_at: 2026-12-15
+corrections:
+  - date: "15 December 2026"
+    note: "Added an accessible supplementary UNESCO reference and a direct citation to the main Pew report for the sample. Clarified the scope of the WHO report summary; no change to the essay’s thesis or figures."
 sources:
   - author: "Colleen McClain, Jeffrey Gottfried, Eugenie Park, Michelle Faverio, Olivia Sidoti and Monica Anderson"
     title: "Online Community and Connection in America"
@@ -76,6 +79,13 @@ sources:
     url: https://www.who.int/publications/i/item/978240112360
     accessed: "25 October 2026"
     kind: institutional-report
+  - author: "UNESCO"
+    title: "El Tereré es Patrimonio Cultural de la Humanidad"
+    publisher: "UNESCO"
+    date: "22 December 2020; updated 20 April 2023"
+    url: https://www.unesco.org/es/articles/el-terere-es-patrimonio-cultural-de-la-humanidad
+    accessed: "15 December 2026"
+    kind: supplementary-institutional-record
 cover_image: /assets/images/covers/sc005-the-lost-art-of-belonging-clean.svg
 cover_image_caption: "Original S-COMODO editorial illustration; not a documentary photograph."
 formato: saggio
@@ -97,7 +107,7 @@ Perhaps our question should not be whether the internet has replaced the places 
 
 ## Connected, but how close?
 
-The Pew-Knight Initiative surveyed 9,750 adults in the United States between 26 May and 1 June 2026. Its nationally representative findings describe US adults, not humanity as a whole; they record reported experiences and opinions, not a causal explanation of loneliness. [2](#fonte-2)
+The Pew-Knight Initiative surveyed 9,750 adults in the United States between 26 May and 1 June 2026. Its nationally representative findings describe US adults, not humanity as a whole; they record reported experiences and opinions, not a causal explanation of loneliness. [1](#fonte-1) [2](#fonte-2)
 
 Among Americans who belong to online communities, roughly seven in ten say these spaces add value to their lives. About six in ten say their most-visited community offers something they could only find online. These are not small benefits, especially for people separated by distance or united by interests that may be rare where they live. [1](#fonte-1)
 
@@ -131,7 +141,7 @@ Here is the difficulty hidden inside nostalgia: **a place can create belonging f
 
 In Paraguay, *tereré* begins from a different history. It is not an Italian espresso served cold, nor a picturesque prop in a story about modern cafés. It is a cultural practice rooted in Paraguayan and Guaraní knowledge, with its own preparation, vocabulary, objects and ways of sharing.
 
-In 2020, UNESCO inscribed the practices and traditional knowledge associated with tereré within the culture of *pohã ñana* on its Representative List of the Intangible Cultural Heritage of Humanity. Its description connects the practice to family transmission, the use and knowledge of herbs, and occasions for inclusion, friendship, dialogue, respect and solidarity. [6](#fonte-6)
+In 2020, UNESCO inscribed the practices and traditional knowledge associated with tereré within the culture of *pohã ñana* on its Representative List of the Intangible Cultural Heritage of Humanity. Its description connects the practice to family transmission, the use and knowledge of herbs, and occasions for inclusion, friendship, dialogue, respect and solidarity. [6](#fonte-6) [9](#fonte-9)
 
 It would be a mistake to claim that everyone in Paraguay prepares or experiences tereré in the same way. And a ritual is not, strictly speaking, a physical *third place*: the gathering can happen in a home, at work or outdoors. Yet the distinction is illuminating. **Sometimes people create a sense of place around a repeated gesture, not the other way round.**
 
@@ -151,7 +161,7 @@ And the feeling of welcome matters as much as the architecture. Is there somewhe
 
 ## Not an argument against screens
 
-The World Health Organization's 2025 Commission on Social Connection report describes loneliness and social isolation as significant concerns for health and society. It does not establish that any single technological development, or the closure of a particular kind of café, caused those problems. [8](#fonte-8)
+The World Health Organization's 2025 Commission on Social Connection report describes loneliness and social isolation as significant concerns for health and society. The official overview of the report does not justify attributing those problems to any single technological development or the closure of a particular kind of café. [8](#fonte-8)
 
 Likewise, Pew's 2026 survey should not be made to say that digital relationships are inevitably superficial. Its findings include real benefits and meaningful closeness alongside weaker ties and doubts about online connection. These experiences can coexist. [1](#fonte-1)
 
