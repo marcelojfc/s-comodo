@@ -1,0 +1,33 @@
+name: Offline release toolchain
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/offline-release-toolchain.yml'
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: ruby/setup-ruby@v1
+        with:
+          ruby-version: '3.3'
+          bundler-cache: true
+      - name: Export public source and installed Jekyll dependencies
+        run: |
+          set -euo pipefail
+          mkdir -p "$RUNNER_TEMP/offline"
+          git archive --format=tar HEAD | gzip > "$RUNNER_TEMP/offline/public-source.tar.gz"
+          tar -czf "$RUNNER_TEMP/offline/ruby-gems.tar.gz" vendor/bundle
+          cp Gemfile.lock "$RUNNER_TEMP/offline/Gemfile.lock"
+          ruby -v > "$RUNNER_TEMP/offline/runtime.txt"
+          git rev-parse HEAD >> "$RUNNER_TEMP/offline/runtime.txt"
+          du -h "$RUNNER_TEMP/offline/"*
+      - uses: actions/upload-artifact@v4
+        with:
+          name: offline-release-toolchain
+          path: ${{ runner.temp }}/offline/
+          retention-days: 1
