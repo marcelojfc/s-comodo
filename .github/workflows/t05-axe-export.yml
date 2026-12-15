@@ -1,0 +1,22 @@
+name: T05 offline accessibility dependency
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/t05-axe-export.yml'
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm install --prefix "$RUNNER_TEMP/qa" --no-audit --no-fund axe-core@4.14.1
+      - uses: actions/upload-artifact@v4
+        with:
+          name: axe-offline
+          path: ${{ runner.temp }}/qa/node_modules/axe-core/axe.min.js
+          retention-days: 1
