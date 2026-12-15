@@ -7,7 +7,7 @@ permalink: /es/sobre-nosotros/
 ---
 <div class="page-body" markdown="1">
 
-# Quiénes somos
+# Quiénes somos {#s-comodo}
 
 **S-COMODO es un proyecto editorial independiente dirigido por Marcelo Fernandez.** Investigamos, explicamos y debatimos asuntos de interés público con fuentes identificables y un lenguaje que pueda entender cualquier lector.
 
@@ -21,7 +21,7 @@ No publicamos con una frecuencia obligatoria. Tampoco exigimos paralelismos hist
 
 Los artículos indican su sección temática y, cuando ya se ha establecido editorialmente, su formato.
 
-## Responsabilidad editorial
+## Responsabilidad editorial {#curatore}
 
 La firma **Redacción S-COMODO** identifica la voz del proyecto, no una redacción profesional independiente ni un equipo separado. La selección de temas y aprobación final corresponden al responsable editorial.
 

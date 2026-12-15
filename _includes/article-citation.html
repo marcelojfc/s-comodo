@@ -1,0 +1,11 @@
+{% include editorial-identity.html %}
+{% assign source_group = site.data.editorial_sources[page.article_id] %}
+{% assign source_record = source_group[page.lang] %}
+{% unless page.seo_noindex or site.prelaunch %}
+<aside class="article-citation" aria-labelledby="article-citation-title">
+<h2 id="article-citation-title">{% case page.lang %}{% when 'es' %}Cómo citar este artículo{% when 'en' %}How to cite this article{% else %}Come citare questo articolo{% endcase %}</h2>
+<p>{{ authority_signature | escape }}. <cite>{{ page.title | escape }}</cite>. S-COMODO, <time datetime="{{ page.date | date: '%Y-%m-%d' }}">{{ page.date | date: '%Y-%m-%d' }}</time>. <span lang="{{ page.lang }}">{{ page.article_id | escape }} · {{ page.lang | upcase }}</span>.</p>
+{% if page.last_modified_at %}<p>{% case page.lang %}{% when 'es' %}Actualizado{% when 'en' %}Updated{% else %}Aggiornato{% endcase %}: <time datetime="{{ page.last_modified_at | date: '%Y-%m-%d' }}">{{ page.last_modified_at | date: '%Y-%m-%d' }}</time>.</p>{% endif %}
+<p><a href="{{ page.url | absolute_url | escape }}">{% case page.lang %}{% when 'es' %}Enlace permanente{% when 'en' %}Permanent link{% else %}Link permanente{% endcase %}</a> · <a href="#{{ page.sources_anchor | default: 'fonti' | escape }}">{% case page.lang %}{% when 'es' %}Bibliografía{% when 'en' %}References{% else %}Bibliografia{% endcase %}{% if source_record.urls %} ({{ source_record.urls.size }} {% case page.lang %}{% when 'es' %}enlaces distintos{% when 'en' %}distinct links{% else %}link distinti{% endcase %}){% endif %}</a> · <a href="{{ authority_local_about | append: '#curatore' | escape }}">{% case page.lang %}{% when 'es' %}Responsabilidad editorial{% when 'en' %}Editorial responsibility{% else %}Responsabilità editoriale{% endcase %}</a></p>
+</aside>
+{% endunless %}

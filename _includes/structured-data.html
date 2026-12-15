@@ -1,10 +1,12 @@
+{% include editorial-identity.html %}
 {% assign canonical_url = page.url | absolute_url %}
 {% assign publisher_url = '/' | absolute_url %}
-{% assign author_name = page.author | default: site.author_label %}
-{% if author_name == site.author_label %}{% if is_spanish %}{% assign author_name = 'Redacción S-COMODO' %}{% elsif is_english %}{% assign author_name = 'S-COMODO editorial team' %}{% endif %}{% endif %}
 {% if is_article %}
+{% assign source_group = site.data.editorial_sources[page.article_id] %}
+{% assign source_record = source_group[page.lang] %}
 <script type="application/ld+json">{
  "@context":"https://schema.org","@type":"Article",
+ "@id":{{ canonical_url | append: '#article' | jsonify }},
  "headline":{{ page.title | jsonify }},
  "identifier":{{ page.article_id | jsonify }},
  "description":{{ seo_description | jsonify }},
@@ -15,12 +17,22 @@
  {% if page.last_modified_at %}"dateModified":{{ page.last_modified_at | date_to_xmlschema | jsonify }},{% endif %}
  {% if social_cover %}"image":{{ social_cover | absolute_url | jsonify }},{% endif %}
  "articleSection":{{ page.rubrica | default: '' | jsonify }},
- "author":{"@type":"{% if page.author == site.owner %}Person{% else %}Organization{% endif %}","name":{{ author_name | jsonify }}},
- "publisher":{"@type":"Organization","name":"S-COMODO","url":{{ publisher_url | jsonify }}}
+ {% if page.source_lang and page.source_lang != page.lang %}{% include language-link-target.html code=page.source_lang %}{% if edition_target %}"translationOfWork":{"@type":"Article","@id":{{ edition_target | absolute_url | append: '#article' | jsonify }},"url":{{ edition_target | absolute_url | jsonify }}},{% endif %}{% endif %}
+ {% if source_record.urls %}"citation":{{ source_record.urls | jsonify }},{% endif %}
+ "author":{% if authority_personal %}{"@type":"Person","@id":{{ authority_editor | jsonify }},"name":{{ site.owner | jsonify }},"url":{{ authority_local_about | append: '#curatore' | jsonify }}}{% else %}{"@type":"Organization","@id":{{ authority_publisher | jsonify }},"name":"S-COMODO","alternateName":{{ authority_signature | jsonify }},"url":{{ authority_local_about | jsonify }}}{% endif %},
+ "editor":{"@type":"Person","@id":{{ authority_editor | jsonify }},"name":{{ site.owner | jsonify }},"url":{{ authority_local_about | append: '#curatore' | jsonify }}},
+ "publisher":{"@type":"Organization","@id":{{ authority_publisher | jsonify }},"name":"S-COMODO","url":{{ publisher_url | jsonify }}},
+ "isPartOf":{"@type":"WebSite","@id":{{ authority_website | jsonify }}}
 }</script>
 {% elsif page.url == '/' or page.url == '/es/' or page.url == '/en/' %}
 <script type="application/ld+json">{
- "@context":"https://schema.org","@type":"WebSite","name":"S-COMODO","url":{{ canonical_url | jsonify }},"inLanguage":{{ page.lang | default: site.lang | jsonify }},
- "publisher":{"@type":"Organization","name":"S-COMODO","url":{{ publisher_url | jsonify }}}
+ "@context":"https://schema.org","@type":"WebSite","@id":{{ authority_website | jsonify }},"name":"S-COMODO","url":{{ publisher_url | jsonify }},"inLanguage":["it","es","en"],
+ "publisher":{"@type":"Organization","@id":{{ authority_publisher | jsonify }},"name":"S-COMODO","url":{{ publisher_url | jsonify }}}
+}</script>
+{% elsif page.url == '/chi-siamo/' or page.url == '/es/sobre-nosotros/' or page.url == '/en/about/' %}
+<script type="application/ld+json">{
+ "@context":"https://schema.org","@type":"AboutPage","@id":{{ canonical_url | jsonify }},"url":{{ canonical_url | jsonify }},"inLanguage":{{ page.lang | default: site.lang | jsonify }},
+ "mainEntity":{"@type":"Organization","@id":{{ authority_publisher | jsonify }},"name":"S-COMODO","url":{{ publisher_url | jsonify }},"alternateName":["Redazione S-COMODO","Redacción S-COMODO","S-COMODO editorial team"]},
+ "about":{"@type":"Person","@id":{{ authority_editor | jsonify }},"name":{{ site.owner | jsonify }},"url":{{ authority_local_about | append: '#curatore' | jsonify }}}
 }</script>
 {% endif %}

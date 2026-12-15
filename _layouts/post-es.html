@@ -14,6 +14,7 @@ layout: default
 <nav class="reading-index" aria-label="{% if page.lang == 'es' %}Índice del artículo{% elsif page.lang == 'en' %}Article contents{% else %}Indice dell’articolo{% endif %}" hidden></nav>
 <div class="article-body">{{ content }}</div>
 {% include article-translation-links.html %}
+{% include article-citation.html %}
 {% include article-actions.html %}
 {% if page.sources %}<section class="sources" id="fonti" aria-label="Fuentes y referencias"><h2>Fuentes y referencias</h2><ol>{% for s in page.sources %}<li id="fonte-{{ forloop.index }}">{{ s.author | escape }}, <em>{{ s.title | escape }}</em>{% if s.publisher %}, {{ s.publisher | escape }}{% endif %}{% if s.date %}, {{ s.date | escape }}{% endif %}.{% if s.accessed %} Consultado el {{ s.accessed | escape }}.{% endif %} {% if s.url %}<a href="{{ s.url | escape }}" rel="noopener noreferrer" target="_blank">Consultar la fuente ↗</a>{% endif %}</li>{% endfor %}</ol></section>{% endif %}
 <section class="ai-notice"><h2>Transparencia editorial</h2><p>{{ page.ai_disclosure | default: 'Texto preparado con asistencia de IA y aprobado mediante revisión editorial humana.' }}</p></section>

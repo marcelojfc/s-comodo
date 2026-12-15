@@ -41,4 +41,7 @@ L'IA può assistere alcune fasi di lavoro; **non è una fonte primaria e non app
 Hai individuato un problema? [Segnala una rettifica](https://github.com/marcelojfc/s-comodo/issues/new?template=rettifica.yml).
 
 Un collegamento funzionante non basta: il documento deve sostenere il passaggio a cui è associato. Indichiamo il periodo dei dati e distinguiamo un risultato osservato da una previsione. I controlli tecnici su pagine e rimandi non certificano, da soli, la veridicità di un articolo.
+## Come citare S-COMODO
+
+Ogni edizione offre un riferimento permanente, l'identificatore dell'articolo, la lingua, la data e i rimandi alla bibliografia. L'[indice editoriale leggibile dalle macchine (JSON)]({{ '/editorial-index.json' | relative_url }}) contiene solo edizioni pubblicate e indicizzabili. Non sostituisce le fonti originali né certifica le affermazioni.
 </div>
