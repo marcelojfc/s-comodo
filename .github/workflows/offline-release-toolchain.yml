@@ -1,0 +1,20 @@
+name: T04 offline source export
+on:
+  pull_request:
+    branches: [main]
+    paths:
+      - '.github/workflows/offline-release-toolchain.yml'
+permissions:
+  contents: read
+jobs:
+  export:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - run: git archive --format=tar HEAD | gzip > "$RUNNER_TEMP/t04-public-source.tar.gz"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: t04-public-source
+          path: ${{ runner.temp }}/t04-public-source.tar.gz
+          retention-days: 1
