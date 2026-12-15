@@ -168,6 +168,34 @@
       "lang": "es",
       "path": "assets/images/international/es/sc012-anatomia.svg",
       "mode": "visible-labels"
+    },
+    {
+      "source": "assets/images/sc012-treni.svg",
+      "source_blob": "58d296b43dbdd1566ab1d7a15604effdb1a29e1e",
+      "lang": "en",
+      "path": "assets/images/international/en/sc012-treni.svg",
+      "mode": "visible-labels"
+    },
+    {
+      "source": "assets/images/sc012-treni.svg",
+      "source_blob": "58d296b43dbdd1566ab1d7a15604effdb1a29e1e",
+      "lang": "es",
+      "path": "assets/images/international/es/sc012-treni.svg",
+      "mode": "visible-labels"
+    },
+    {
+      "source": "assets/images/sc012-reuters.svg",
+      "source_blob": "0b0f12d0abead7eb4b9c62323b6468eb4f02d48e",
+      "lang": "en",
+      "path": "assets/images/international/en/sc012-reuters.svg",
+      "mode": "visible-labels"
+    },
+    {
+      "source": "assets/images/sc012-reuters.svg",
+      "source_blob": "0b0f12d0abead7eb4b9c62323b6468eb4f02d48e",
+      "lang": "es",
+      "path": "assets/images/international/es/sc012-reuters.svg",
+      "mode": "visible-labels"
     }
   ],
   "scope": "Localized derivatives only; originals unchanged. No translation approval implied."
