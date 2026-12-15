@@ -19,7 +19,7 @@ format: "Ensayo"
 formato: "saggio"
 reviewed: true
 published: true
-editorial_status: "pubblicato"
+editorial_status: pubblicato
 ai_assisted: true
 ai_disclosure: "Traducción asistida por IA de la edición inglesa del 25 de octubre de 2026, publicada el 15 de diciembre de 2026 con autorización del responsable editorial y una segunda revisión documental y lingüística asistida por IA. El informe principal de Pew, las fuentes institucionales y los resúmenes académicos respaldan los pasajes citados. No se han vuelto a examinar el anexo metodológico de Pew ni los textos completos de los dos estudios; no se acredita una revisión lingüística humana independiente."
 reading_minutes: 10
