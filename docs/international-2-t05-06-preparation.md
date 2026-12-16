@@ -1,0 +1,30 @@
+# T05.06 — SC007 and SC015 preparation checkpoint
+
+Date: 16 December 2026. Base: 85d44d8a041f874868ea21c86178e1746dc6c807.
+Status: DRAFT / NOT RELEASED. Do not merge this preparation branch as a release. Four candidates remain outside _posts, published:false and reviewed:false. The Italian originals and translation-debt.json remain unchanged. No independent human review is attested.
+
+## Deliverables
+- editorial/international-2/drafts/SC007.en.md and SC007.es.md — 11 level-two headings each, 5 final review questions, 19 original bibliography URLs and 23 inline citation occurrences per edition.
+- editorial/international-2/drafts/SC015.en.md and SC015.es.md — 11 level-two headings each (including intro and conclusion), 11 original bibliography URLs and 13 inline citation occurrences per edition, localized lab markup.
+- assets/js/sc015-lab-en.js and sc015-lab-es.js — same scoring weights, thresholds and interaction engine as Italian original; new localized connected 11 × 10 crossword layouts. EN: 45 active cells, 8 crossings; ES: 45 active cells, 7 crossings. Both: 8 connected words, no letter conflicts, 8 quiz questions × 3 choices, every integer score 0–16 attainable. Static source check found no network API calls in either script. Real browser execution and accessibility not tested.
+
+## Source evidence checked during this session
+SC007: historical and institutional records from [Treccani](https://www.treccani.it/enciclopedia/marcia-su-roma_%28Dizionario-di-Storia%29/), [Constituent Assembly](https://costituente.camera.it/), [XII provision](https://www.senato.it/istituzione/la-costituzione/disposizioni-transitorie-e-finali/xii), [Scelba Law](https://www.normattiva.it/atto/caricaDettaglioAtto?atto.codiceRedazionale=052U0645&atto.dataPubblicazioneGazzetta=1952-06-23&tipoDettaglio=vigente), [judgment 1/1957](https://www.cortecostituzionale.it/scheda-pronuncia/1957/1), Senate Articles 2, 3, 4, 21, 48, 49. [Eco](https://www.nybooks.com/articles/1995/06/22/ur-fascism/), [Griffin](https://doi.org/10.5117/FASC2026.1.002.GRI) (publisher confirms 22 October 2026 and full subtitle), [Forlenza](https://doi.org/10.1017/mit.2026.10175) (publisher confirms 26 October 2026), [Gentile interview reprint](https://alleanzacattolica.org/non-sono-fascisti-sono-selvaggi-usata-per-tutto-la-parola-fascismo-non-significa-piu-nulla-chiacchierata-con-lo-storico-emilio-gentile/) (14 October 2021 reprint, 13 October original attribution), [D'Amore et al.](https://doi.org/10.1037/pspi0000454), [Wang](https://doi.org/10.1111/soc4.70063), [Muis et al.](https://doi.org/10.1080/13510347.2025.2548904), [Council of Europe](https://www.coe.int/it/web/echr-toolkit/la-liberte-de-reunion-et-dassociation). Historical reference date anchored to original edition, not translation date. Constitutional translated quotation marked as translation. No equivalence between dissent and historical fascism; no universal frequency claim about Italy. SC008 remains a distinct article ID.
+
+SC015: [Stanovich et al.](https://doi.org/10.1177/0963721413480174), [Grossmann et al.](https://doi.org/10.1080/1047840X.2020.1750917) (preprint record), [Rozenblit and Keil](https://doi.org/10.1207/S15516709COG2605_1), [Leary et al.](https://doi.org/10.1177/0146167217697695), [Pennycook and Rand](https://doi.org/10.1016/j.cognition.2018.06.011), [Pennycook et al.](https://doi.org/10.1038/s41586-021-03344-2), [Kruger and Dunning](https://doi.org/10.1037/0022-3514.77.6.1121), [Gignac and Zajenkowski](https://doi.org/10.1016/j.intell.2020.101449), [Dunkel et al.](https://doi.org/10.1016/j.intell.2022.101717), [Grossmann et al.](https://doi.org/10.1016/j.copsyc.2019.07.010), [Grossmann and Weststrate](https://doi.org/10.1146/annurev-psych-020226-034154) (PubMed date 17 August 2026). Original study, methodological critique and small effect replication kept together. Non-diagnostic game disclaimer retained. No claim that all full texts or underlying datasets were read.
+
+## Executed structural checks
+All four candidates matched the source blob, exact ordered original bibliography URL list, exact ordered inline citation sequence and number of level-two headings. No four-digit historical/publication year from the original body is missing. All four localized cover files exist. Both SC015 candidates preserve the original HTML IDs and reference the localized script. No candidate marked reviewed or published. These are structural checks, not independent linguistic certification.
+SC007 EN blob a4196bd045b4386e4d20259c29e821373e2c6b56; ES 7a26ff25a7b2463c6621f570026bfd83ce662d10.
+SC015 EN blob ead0d7aac08aab478f47c5e6ae252fc7f1d333a4; ES 1a28e6f256da832c5c99d8f6675f2b8d9ce146f9.
+
+## Gate disposition
+AH01–05: preliminary source identity, citation order, dates and scoped evidence checked; full claim-by-claim comparative review pending.
+AH06: legal texts and court judgment checked; no specialist legal review.
+AH07–09: draft preserves counterarguments, uncertainty and illustrative status; independent editorial comparison pending.
+AH10: assets exist, localized quiz/crossword static validation passed; rendered layout, functional browser and accessibility validation pending.
+AH11–13: original limitation statements retained, no new allegations intended; full independent audit pending.
+AH14: independent second comparison not performed.
+G0 scope established; G1 source retrieval/partial evidence review; G2 candidate production complete; G3 BLOCKED (browser, full comparative review, final SEO/GEO and CI); G4 NOT ATTESTED for the four final editions.
+Do not decrease translation debt before approved editions enter _posts and publication succeeds. Current: 58/105 public editions, 47 missing, 9/35 fully trilingual. Target after release: 62/105, 43 missing, 11/35 fully trilingual.
+Open inherited items: independent human review, four raster covers, SC012 original workbook, independent public URL checks. T02 archive located in conversation history but not retrieved from Library; new candidates reconstructed from repository originals.
