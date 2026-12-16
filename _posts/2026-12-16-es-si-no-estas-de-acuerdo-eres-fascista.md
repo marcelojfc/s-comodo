@@ -1,5 +1,5 @@
 ---
-layout: post
+layout: post-es
 article_id: SC007
 lang: es
 source_lang: it

@@ -10,3 +10,6 @@ Separate review of prepared candidates against the source text and key evidence:
 
 ## Interactive fixes and required gates
 Both localized crossword grids checked for bounds, connectedness, crossing agreement and absence of unlisted contiguous multi-letter runs. Revealing solutions now disables checking until reset (localized scripts only). Added Chromium tests at 390 and 1440 widths for 8 quiz score boundary values, quiz reset/focus, eight clues, 45 inputs, error feedback, full solution, reveal/reset and script errors. Tests MUST pass on this candidate; no execution result is claimed here. Standard production build, multilingual inventory, SEO/GEO technical metadata, accessibility and reading QA must also pass before merging. Existing outstanding four raster covers, missing SC012 Excel workbook and human review remain outside this release.
+
+## First candidate CI correction
+Run 49781115236 failed taxonomy on both ES articles: the generic `post` layout linked to the Italian topics route. Both ES front matters now use the established `post-es` layout, matching the prior release. No change to source body, permalink, article ID or debt. Re-run all gates on the new head; the earlier candidate is not eligible for merge.
