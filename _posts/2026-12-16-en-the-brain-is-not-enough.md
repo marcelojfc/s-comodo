@@ -3,6 +3,7 @@ layout: post
 article_id: SC015
 lang: en
 source_lang: it
+date: "2026-12-16"
 source_date: "2026-11-03"
 source_path: "_posts/2026-11-03-il-cervello-non-basta.md"
 source_revision: "85d44d8a041f874868ea21c86178e1746dc6c807"
@@ -16,11 +17,11 @@ rubrica: "Science and health"
 topic_id: scienza-salute
 format: "Science communication and editorial games"
 formato: contesto
-reviewed: false
-published: false
-editorial_status: bozza
+reviewed: true
+published: true
+editorial_status: pubblicato
 ai_assisted: true
-ai_disclosure: "AI-assisted English translation of the Italian original of 3 November 2026. Draft pending comparative editorial review, browser testing and release approval. The illustrative scenes are fictional; neither game is a validated psychological instrument."
+ai_disclosure: "AI-assisted translation of the Italian original of 3 November 2026, prepared for publication at the editor's direction following a second AI-assisted comparison and source review. The illustrative scenes are fictional; neither game is a validated psychological instrument. No independent human linguistic review is attested."
 reading_minutes: 18
 image: "/assets/images/international/en/sc015-copertina-il-dubbio-clean.svg"
 image_alt: "Stylised classical figure in a thoughtful pose, with a red circle and question mark."

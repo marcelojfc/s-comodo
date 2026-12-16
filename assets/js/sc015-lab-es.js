@@ -268,6 +268,6 @@ root.querySelector("#sc015-check-crossword").addEventListener("click",()=>{
  for(const [k,n]of nodes){const value=n.input.value.toUpperCase();if(value)filled++;if(value===entries.get(k))correct++;n.cell.classList.toggle("error",Boolean(value&&value!==entries.get(k)))}
  live.textContent=correct===nodes.size?"¡Enhorabuena! Crucigrama completado correctamente.":correct+" letras correctas de "+nodes.size+". Casillas rellenadas: "+filled+". Las letras incorrectas están resaltadas.";
 });
-root.querySelector("#sc015-clear-crossword").addEventListener("click",()=>{for(const n of nodes.values()){n.input.value="";n.cell.classList.remove("error")}live.textContent="Cuadrícula reiniciada.";if(active)nodes.get(active.cells[0]).input.focus()});
-root.querySelector("#sc015-reveal-crossword").addEventListener("click",()=>{for(const [k,n]of nodes){n.input.value=entries.get(k);n.cell.classList.remove("error")}live.textContent="Soluciones mostradas. Para comprobar otro intento propio, reinicia la cuadrícula."});
+root.querySelector("#sc015-clear-crossword").addEventListener("click",()=>{root.querySelector("#sc015-check-crossword").disabled=false;for(const n of nodes.values()){n.input.value="";n.cell.classList.remove("error")}live.textContent="Cuadrícula reiniciada.";if(active)nodes.get(active.cells[0]).input.focus()});
+root.querySelector("#sc015-reveal-crossword").addEventListener("click",()=>{root.querySelector("#sc015-check-crossword").disabled=true;for(const [k,n]of nodes){n.input.value=entries.get(k);n.cell.classList.remove("error")}live.textContent="Soluciones mostradas. Para comprobar otro intento propio, reinicia la cuadrícula."});
 })();

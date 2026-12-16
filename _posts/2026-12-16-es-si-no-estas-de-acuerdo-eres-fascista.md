@@ -3,6 +3,7 @@ layout: post
 article_id: SC007
 lang: es
 source_lang: it
+date: "2026-12-16"
 source_date: "2026-10-28"
 source_path: "_posts/2026-10-28-se-non-sei-daccordo-sei-fascista.md"
 source_revision: "85d44d8a041f874868ea21c86178e1746dc6c807"
@@ -16,11 +17,11 @@ rubrica: "Política y democracia"
 topic_id: democrazia-diritti
 format: Dossier
 formato: dossier
-reviewed: false
-published: false
-editorial_status: bozza
+reviewed: true
+published: true
+editorial_status: pubblicato
 ai_assisted: true
-ai_disclosure: "Traducción al español asistida por IA de la edición italiana del 28 de octubre de 2026, pendiente de revisión editorial comparativa y aprobación. Las experiencias personales no son observaciones estadísticas; la portada es conceptual. El análisis constitucional no constituye asesoramiento jurídico individual."
+ai_disclosure: "Traducción al español asistida por IA de la edición italiana del 28 de octubre de 2026, preparada para su publicación por indicación editorial tras una segunda comparación asistida por IA y una revisión de fuentes. Las experiencias personales no son observaciones estadísticas; la portada es conceptual. El análisis constitucional no constituye asesoramiento jurídico individual. No se acredita una revisión lingüística humana independiente."
 reading_minutes: 19
 image: "/assets/images/international/es/sc007-parole-e-dissenso-clean.svg"
 image_alt: "Ilustración conceptual: dos micrófonos enfrentados, bocadillos de diálogo y una línea fina de conversación; no representa una manifestación real."
