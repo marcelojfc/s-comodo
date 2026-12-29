@@ -12,11 +12,12 @@ topic_id: democrazia-diritti
 formato: contesto
 format: Documentary analysis
 date: 2026-12-29 00:00:00 +0100
+last_modified_at: 2026-12-29 16:40:00 +0100
 reading_minutes: 8
 editorial_status: pubblicato
 reviewed: true
 ai_assisted: true
-ai_disclosure: Topic chosen by Marcelo Fernandez. Source research, writing, illustration and translation produced with the support of artificial intelligence, with human review and approval before publication. Information current as of 11 am on 29 December 2026, Italian time.
+ai_disclosure: Topic chosen by Marcelo Fernandez. Source research, writing, illustration and translation produced with the support of artificial intelligence, with human review and approval before publication. Information current as of 4:40 pm on 29 December 2026, Italian time.
 cover_image: /assets/images/covers/sc-cuba-paradosso-2026.webp
 cover_image_alt: 'Three windows on the same wall: one with a red flag, one with a megaphone, one with its shutters closed'
 cover_image_caption: 'Original S-COMODO illustration: three ways of looking out on the same event. It is not a documentary photograph.'
@@ -108,6 +109,11 @@ sources:
   date: 28.12.2026
   accessed: 29 December 2026
   url: https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know
+- author: HuffPost UK
+  title: Ed Miliband Says UK Cannot Support Trump Military Action Against Cuba
+  date: 29.12.2026
+  accessed: 29 December 2026
+  url: https://www.huffingtonpost.co.uk/entry/ed-miliband-trump-cuba-military_uk_6b336fe1e4b08ac84096416d
 - author: Yahoo News
   title: 'Majority of Americans Disapprove of Cuba Strikes: Poll'
   date: 28.12.2026
@@ -138,6 +144,11 @@ sources:
   date: 28.12.2026
   accessed: 29 December 2026
   url: https://www.democrata.es/it/internazionale/cuba-arresta-uno-dei-suoi-principali-oppositori-dopo-aver-messo-in-discussione-che-l-attacco-di-trump-porti-la-democrazia/
+- author: Eunews
+  title: Kallas does not condemn the US attack on Cuba and “urges all parties to exercise maximum restraint, avoid further military action”
+  date: 29.12.2026
+  accessed: 29 December 2026
+  url: https://www.eunews.it/en/2026/12/29/kallas-does-not-condemn-the-us-attack-on-cuba-and-urges-all-parties-to-exercise-maximum-restraint-avoid-further-military-action/
 - author: La Silla Rota
   title: Opositor cubano Manuel Cuesta Morúa, detenido tras operativo militar de EU
   date: 28.12.2026
@@ -153,6 +164,12 @@ sources:
   date: 28.12.2026
   accessed: 29 December 2026
   url: https://www.cubanet.org/cuba-al-menos-cuatro-detenidos-el-dia-del-ataque-de-ee-uu-a-una-instalacion-militar/
+- author: AFP
+  title: 'Cuba: Detenido el dirigente opositor Manuel Cuesta Morúa'
+  publisher: Yahoo Noticias
+  date: 29.12.2026
+  accessed: 29 December 2026
+  url: https://es-us.noticias.yahoo.com/cuba-detenido-dirigente-opositor-manuel-121149240.html
 - author: The Times of Israel
   title: Trump says no more attacks on Cuba planned
   publisher: Liveblog
@@ -164,6 +181,12 @@ sources:
   date: 28.12.2026
   accessed: 29 December 2026
   url: https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html
+- author: NewsNation
+  title: UN Security Council to meet on US strikes in Cuba as allies split
+  publisher: WFLA
+  date: 29.12.2026
+  accessed: 29 December 2026
+  url: https://www.wfla.com/news/national/un-security-council-to-meet-on-us-strikes-in-cuba-as-allies-split/
 ---
 
 Leonardo Israel Paíberes is 47 and lives on the street near Havana’s port. When the bombs fell everything shook and his friends ran. Once the panic had passed, he told AFP, he went back to sleep [\[1\]](#fonte-1).
@@ -198,13 +221,13 @@ On 28 December there was a rally in Havana as well, with thousands of people on 
 
 ## The left takes to the streets, and what its statements leave out
 
-The protesters’ argument is clear: a state cannot bomb another because it disapproves of its government. UN Secretary-General António Guterres takes the same view, saying the attack violates international law [\[15\]](#fonte-15).
+The protesters’ argument is clear: a state cannot bomb another because it disapproves of its government. UN Secretary-General António Guterres takes the same view, saying the attack violates international law [\[15\]](#fonte-15). He repeated it on 29 December as he opened the Security Council’s emergency meeting: the differences between Cuba and the United States are real, he said, but weapons will not resolve them [\[4\]](#fonte-4).
 
-Condemnation reaches beyond the left. Emmanuel Macron spoke of a violation of international law, and the Italian government asked the United States to stop [\[16\]](#fonte-16). In the United States, a YouGov poll taken the same day found 52% disapproving and 26% approving [\[17\]](#fonte-17). On the other side, Argentina’s Javier Milei and Colombia’s Abelardo de la Espriella applauded [\[18\]](#fonte-18).
+Condemnation reaches beyond the left. Emmanuel Macron spoke of a violation of international law, and the Italian government asked the United States to stop [\[16\]](#fonte-16). British Foreign Secretary Ed Miliband said London cannot support the strike, because it has not seen evidence that would justify it in international law [\[17\]](#fonte-17). In the United States, a YouGov poll taken the same day found 52% disapproving and 26% approving [\[18\]](#fonte-18). On the other side, Argentina’s Javier Milei and Colombia’s Abelardo de la Espriella applauded [\[19\]](#fonte-19).
 
-There is a gap, though. The statements by Italian leaders Elly Schlein, Giuseppe Conte, Nicola Fratoianni and Angelo Bonelli collected by Adnkronos on 28 December speak of sovereignty, the embargo and aid. **Cuba’s political system and its political prisoners do not appear** [\[19\]](#fonte-19). Human rights organisations count more than 1,300 of them [\[6\]](#fonte-6). Italy’s foreign minister Antonio Tajani did mention them, in the same interview in which he called for an end to the attacks [\[20\]](#fonte-20).
+There is a gap, though. The statements by Italian leaders Elly Schlein, Giuseppe Conte, Nicola Fratoianni and Angelo Bonelli collected by Adnkronos on 28 December speak of sovereignty, the embargo and aid. **Cuba’s political system and its political prisoners do not appear** [\[20\]](#fonte-20). Human rights organisations count more than 1,300 of them [\[6\]](#fonte-6). Italy’s foreign minister Antonio Tajani did mention them, in the same interview in which he called for an end to the attacks [\[21\]](#fonte-21).
 
-In Cuba some people have long held the two criticisms together. In May the historian Alina Bárbara López Hernández, who protests every month in Matanzas, described a country trapped between an incompetent government and an American president who disdains international law. She was calling for an amnesty for political prisoners [\[21\]](#fonte-21).
+In Cuba some people have long held the two criticisms together. In May the historian Alina Bárbara López Hernández, who protests every month in Matanzas, described a country trapped between an incompetent government and an American president who disdains international law. She was calling for an amnesty for political prisoners [\[22\]](#fonte-22).
 
 ## Three questions under the same bomb
 
@@ -216,15 +239,15 @@ In Cuba some people have long held the two criticisms together. In May the histo
 
 *S-COMODO’s reading, based on the accounts and data cited.*
 
-This is where the paradox comes from. Those who celebrate and those who protest argue as if they were answering the same question. It is possible to want the end of one-party rule and to consider a bombing illegal. It is possible to condemn the bombing and demand the release of dissidents. These positions are compatible. European Council President António Costa called both for respect for international law and for the release of all Cuban political prisoners [\[22\]](#fonte-22). In the reports from the streets consulted for this analysis, on either side, that double demand does not appear.
+This is where the paradox comes from. Those who celebrate and those who protest argue as if they were answering the same question. It is possible to want the end of one-party rule and to consider a bombing illegal. It is possible to condemn the bombing and demand the release of dissidents. These positions are compatible. European Council President António Costa called both for respect for international law and for the release of all Cuban political prisoners [\[23\]](#fonte-23). The two demands also appear together in the statement backed by 26 of the European Union’s 27 countries, without Slovakia. The text, however, does not openly condemn the strike [\[24\]](#fonte-24). In the reports from the streets consulted for this analysis, on either side, that double demand does not appear.
 
 ## The man who held them together
 
-Manuel Cuesta Morúa is a historian from Havana who turns 64 on 31 December, and an opposition figure of social-democratic leanings. He chairs the Council for the Democratic Transition in Cuba. For years he has argued for peaceful change decided by Cubans, and has rejected foreign armed intervention [\[23\]](#fonte-23).
+Manuel Cuesta Morúa is a historian from Havana who turns 64 on 31 December, and an opposition figure of social-democratic leanings. He chairs the Council for the Democratic Transition in Cuba. For years he has argued for peaceful change decided by Cubans, and has rejected foreign armed intervention [\[25\]](#fonte-25).
 
-He told the Wall Street Journal that the bombs would push a democratic transition further away [\[4\]](#fonte-4). At about five in the morning, some two hours after the strike, State Security agents took him from his home in Alamar. According to his organisation, the authorities gave neither charges nor reasons [\[24\]](#fonte-24). CubaNet counted at least four arrests that same day [\[25\]](#fonte-25).
+He told the Wall Street Journal that the bombs would push a democratic transition further away [\[4\]](#fonte-4). At about five in the morning, some two hours after the strike, State Security agents took him from his home in Alamar. According to his organisation, the authorities gave neither charges nor reasons [\[26\]](#fonte-26). CubaNet counted at least four arrests that same day [\[27\]](#fonte-27).
 
-He opposed the American bombs and the government that arrested him. At 11 am on 29 December, Italian time, there was no news of his release.
+He opposed the American bombs and the government that arrested him. More than 24 hours after the arrest, his organisation still did not know where he was [\[28\]](#fonte-28). At 4:40 pm on 29 December, Italian time, there was no news of his release.
 
 ## What we know and what we do not
 
@@ -232,7 +255,7 @@ He opposed the American bombs and the government that arrested him. At 11 am on 
 - **Disputed:** the drone threat. Washington asserts it, Havana denies it and experts are divided [\[6\]](#fonte-6).
 - **To be handled with care:** surveys on the island. Vanderbilt’s reached 1,095 people who were online and had joined a panel, so it does not represent all Cubans [\[13\]](#fonte-13). Florida’s covers only Miami-Dade County [\[7\]](#fonte-7).
 - **Unknown:** how many people on the island truly approve of this strike. No survey taken after the bombs was found.
-- **Uncertain:** what follows. Trump told the Wall Street Journal he does not expect further attacks [\[26\]](#fonte-26), but he also warned: «We’re not finished» [\[27\]](#fonte-27).
+- **Uncertain:** what follows. Trump told the Wall Street Journal he does not expect further attacks [\[29\]](#fonte-29), but he also warned: «We’re not finished» [\[30\]](#fonte-30). At 4:40 pm on 29 December, Italian time, the Security Council was still meeting. A decision against Washington is unlikely: the United States has the power of veto [\[31\]](#fonte-31).
 
 ## Where to read more
 
@@ -242,4 +265,4 @@ He opposed the American bombs and the government that arrested him. At 11 am on 
 
 ## Note on method
 
-This analysis draws on news reports, surveys and documents available at 11 am on 29 December 2026, Italian time, before the UN Security Council meeting. Events are still unfolding. The accounts come from the agencies and newspapers listed: a few voices do not represent a country, and in Cuba people who speak to the press may have reasons to be careful. Phrases from Italian and Spanish sources are S-COMODO translations.
+This analysis draws on news reports, surveys and documents available at 4:40 pm on 29 December 2026, Italian time, with the UN Security Council meeting still under way. Events are still unfolding. The accounts come from the agencies and newspapers listed: a few voices do not represent a country, and in Cuba people who speak to the press may have reasons to be careful. Phrases from Italian and Spanish sources are S-COMODO translations.

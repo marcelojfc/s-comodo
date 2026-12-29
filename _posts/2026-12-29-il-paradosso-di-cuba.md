@@ -12,11 +12,12 @@ topic_id: democrazia-diritti
 formato: contesto
 format: Analisi documentale
 date: 2026-12-29 00:00:00 +0100
+last_modified_at: 2026-12-29 16:40:00 +0100
 reading_minutes: 8
 editorial_status: pubblicato
 reviewed: true
 ai_assisted: true
-ai_disclosure: Tema scelto da Marcelo Fernandez. Ricerca delle fonti, scrittura e illustrazione realizzate con il supporto dell’intelligenza artificiale, con revisione e approvazione umana prima della pubblicazione. Informazioni aggiornate alle 11 del 29 dicembre 2026, ora italiana.
+ai_disclosure: Tema scelto da Marcelo Fernandez. Ricerca delle fonti, scrittura e illustrazione realizzate con il supporto dell’intelligenza artificiale, con revisione e approvazione umana prima della pubblicazione. Informazioni aggiornate alle 16:40 del 29 dicembre 2026, ora italiana.
 cover_image: /assets/images/covers/sc-cuba-paradosso-2026.webp
 cover_image_alt: 'Tre finestre sulla stessa parete: una con una bandiera rossa, una con un megafono, una con le persiane chiuse'
 cover_image_caption: 'Illustrazione originale S-COMODO: tre modi di affacciarsi sullo stesso fatto. Non è una fotografia documentaria.'
@@ -108,6 +109,11 @@ sources:
   date: 28.12.2026
   accessed: 29 dicembre 2026
   url: https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know
+- author: HuffPost UK
+  title: Ed Miliband Says UK Cannot Support Trump Military Action Against Cuba
+  date: 29.12.2026
+  accessed: 29 dicembre 2026
+  url: https://www.huffingtonpost.co.uk/entry/ed-miliband-trump-cuba-military_uk_6b336fe1e4b08ac84096416d
 - author: Yahoo News
   title: 'Majority of Americans Disapprove of Cuba Strikes: Poll'
   date: 28.12.2026
@@ -138,6 +144,11 @@ sources:
   date: 28.12.2026
   accessed: 29 dicembre 2026
   url: https://www.democrata.es/it/internazionale/cuba-arresta-uno-dei-suoi-principali-oppositori-dopo-aver-messo-in-discussione-che-l-attacco-di-trump-porti-la-democrazia/
+- author: Eunews
+  title: Kallas does not condemn the US attack on Cuba and “urges all parties to exercise maximum restraint, avoid further military action”
+  date: 29.12.2026
+  accessed: 29 dicembre 2026
+  url: https://www.eunews.it/en/2026/12/29/kallas-does-not-condemn-the-us-attack-on-cuba-and-urges-all-parties-to-exercise-maximum-restraint-avoid-further-military-action/
 - author: La Silla Rota
   title: Opositor cubano Manuel Cuesta Morúa, detenido tras operativo militar de EU
   date: 28.12.2026
@@ -153,6 +164,12 @@ sources:
   date: 28.12.2026
   accessed: 29 dicembre 2026
   url: https://www.cubanet.org/cuba-al-menos-cuatro-detenidos-el-dia-del-ataque-de-ee-uu-a-una-instalacion-militar/
+- author: AFP
+  title: 'Cuba: Detenido el dirigente opositor Manuel Cuesta Morúa'
+  publisher: Yahoo Noticias
+  date: 29.12.2026
+  accessed: 29 dicembre 2026
+  url: https://es-us.noticias.yahoo.com/cuba-detenido-dirigente-opositor-manuel-121149240.html
 - author: The Times of Israel
   title: Trump says no more attacks on Cuba planned
   publisher: Liveblog
@@ -164,6 +181,12 @@ sources:
   date: 28.12.2026
   accessed: 29 dicembre 2026
   url: https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html
+- author: NewsNation
+  title: UN Security Council to meet on US strikes in Cuba as allies split
+  publisher: WFLA
+  date: 29.12.2026
+  accessed: 29 dicembre 2026
+  url: https://www.wfla.com/news/national/un-security-council-to-meet-on-us-strikes-in-cuba-as-allies-split/
 ---
 
 Leonardo Israel Paíberes ha 47 anni e vive per strada vicino al porto dell’Avana. Quando sono cadute le bombe tutto ha tremato e i suoi amici sono scappati. Passato il panico, ha raccontato all’AFP, si è rimesso a dormire [\[1\]](#fonte-1).
@@ -198,13 +221,13 @@ Il 28 dicembre c’è stata anche una piazza all’Avana, con migliaia di person
 
 ## La sinistra in piazza, e che cosa manca nei comunicati
 
-L’argomento di chi protesta è chiaro: uno Stato non può bombardarne un altro perché ne disapprova il governo. Lo sostiene anche il segretario generale dell’ONU António Guterres, secondo cui l’attacco viola il diritto internazionale [\[15\]](#fonte-15).
+L’argomento di chi protesta è chiaro: uno Stato non può bombardarne un altro perché ne disapprova il governo. Lo sostiene anche il segretario generale dell’ONU António Guterres, secondo cui l’attacco viola il diritto internazionale [\[15\]](#fonte-15). Lo ha ripetuto il 29 dicembre, aprendo la riunione d’urgenza del Consiglio di sicurezza: tra Cuba e Stati Uniti le divergenze sono reali, ha detto, ma non si risolvono con le armi [\[4\]](#fonte-4).
 
-La condanna va oltre la sinistra. Emmanuel Macron ha parlato di violazione del diritto internazionale e il governo italiano ha chiesto agli Stati Uniti di fermarsi [\[16\]](#fonte-16). Negli Stati Uniti, secondo un sondaggio YouGov fatto il giorno stesso, il 52 % disapprova e il 26 % approva [\[17\]](#fonte-17). Dall’altra parte, l’argentino Javier Milei e il colombiano Abelardo de la Espriella hanno applaudito [\[18\]](#fonte-18).
+La condanna va oltre la sinistra. Emmanuel Macron ha parlato di violazione del diritto internazionale e il governo italiano ha chiesto agli Stati Uniti di fermarsi [\[16\]](#fonte-16). Il ministro degli Esteri britannico Ed Miliband ha detto che Londra non può sostenere l’attacco, perché non ha visto prove che lo giustifichino nel diritto internazionale [\[17\]](#fonte-17). Negli Stati Uniti, secondo un sondaggio YouGov fatto il giorno stesso, il 52 % disapprova e il 26 % approva [\[18\]](#fonte-18). Dall’altra parte, l’argentino Javier Milei e il colombiano Abelardo de la Espriella hanno applaudito [\[19\]](#fonte-19).
 
-C’è però un vuoto. Nelle dichiarazioni di Elly Schlein, Giuseppe Conte, Nicola Fratoianni e Angelo Bonelli raccolte dall’Adnkronos il 28 dicembre si parla di sovranità, embargo e aiuti. **Il sistema politico cubano e i prigionieri politici non compaiono** [\[19\]](#fonte-19). Le organizzazioni per i diritti umani ne contano più di 1.300 [\[6\]](#fonte-6). Li ha citati invece il ministro degli Esteri Antonio Tajani, nella stessa intervista in cui chiedeva di fermare gli attacchi [\[20\]](#fonte-20).
+C’è però un vuoto. Nelle dichiarazioni di Elly Schlein, Giuseppe Conte, Nicola Fratoianni e Angelo Bonelli raccolte dall’Adnkronos il 28 dicembre si parla di sovranità, embargo e aiuti. **Il sistema politico cubano e i prigionieri politici non compaiono** [\[20\]](#fonte-20). Le organizzazioni per i diritti umani ne contano più di 1.300 [\[6\]](#fonte-6). Li ha citati invece il ministro degli Esteri Antonio Tajani, nella stessa intervista in cui chiedeva di fermare gli attacchi [\[21\]](#fonte-21).
 
-A Cuba c’è chi tiene insieme le due critiche da tempo. La storica Alina Bárbara López Hernández, che protesta ogni mese a Matanzas, a maggio descriveva il Paese stretto tra un governo incapace e un presidente americano che disprezza il diritto internazionale. Chiedeva un’amnistia per i prigionieri politici [\[21\]](#fonte-21).
+A Cuba c’è chi tiene insieme le due critiche da tempo. La storica Alina Bárbara López Hernández, che protesta ogni mese a Matanzas, a maggio descriveva il Paese stretto tra un governo incapace e un presidente americano che disprezza il diritto internazionale. Chiedeva un’amnistia per i prigionieri politici [\[22\]](#fonte-22).
 
 ## Tre domande sotto la stessa bomba
 
@@ -216,15 +239,15 @@ A Cuba c’è chi tiene insieme le due critiche da tempo. La storica Alina Bárb
 
 *Lettura di S-COMODO, basata sulle testimonianze e sui dati citati.*
 
-Il paradosso nasce qui. Chi esulta e chi protesta litiga come se rispondesse alla stessa domanda. Si può volere la fine di un partito unico e giudicare illegale un bombardamento. Si può condannare il bombardamento e chiedere la scarcerazione dei dissidenti. Sono posizioni compatibili. Il presidente del Consiglio europeo António Costa ha chiesto sia il rispetto del diritto internazionale sia la liberazione di tutti i prigionieri politici cubani [\[22\]](#fonte-22). Nelle cronache delle piazze consultate per questa analisi, da una parte e dall’altra, quella doppia richiesta non compare.
+Il paradosso nasce qui. Chi esulta e chi protesta litiga come se rispondesse alla stessa domanda. Si può volere la fine di un partito unico e giudicare illegale un bombardamento. Si può condannare il bombardamento e chiedere la scarcerazione dei dissidenti. Sono posizioni compatibili. Il presidente del Consiglio europeo António Costa ha chiesto sia il rispetto del diritto internazionale sia la liberazione di tutti i prigionieri politici cubani [\[23\]](#fonte-23). Le due richieste compaiono insieme anche nella dichiarazione firmata da 26 Paesi dell’Unione europea su 27, senza la Slovacchia. Il testo, però, non condanna apertamente l’attacco [\[24\]](#fonte-24). Nelle cronache delle piazze consultate per questa analisi, da una parte e dall’altra, quella doppia richiesta non compare.
 
 ## L’uomo che le teneva insieme
 
-Manuel Cuesta Morúa è uno storico dell’Avana, compie 64 anni il 31 dicembre ed è un oppositore di orientamento socialdemocratico. Presiede il Consiglio per la transizione democratica a Cuba. Da anni sostiene un cambiamento pacifico, deciso dai cubani, e rifiuta l’intervento armato straniero [\[23\]](#fonte-23).
+Manuel Cuesta Morúa è uno storico dell’Avana, compie 64 anni il 31 dicembre ed è un oppositore di orientamento socialdemocratico. Presiede il Consiglio per la transizione democratica a Cuba. Da anni sostiene un cambiamento pacifico, deciso dai cubani, e rifiuta l’intervento armato straniero [\[25\]](#fonte-25).
 
-Al Wall Street Journal ha detto che le bombe avrebbero allontanato la transizione democratica [\[4\]](#fonte-4). Verso le cinque del mattino, circa due ore dopo l’attacco, gli agenti della Sicurezza dello Stato lo hanno portato via da casa sua, ad Alamar. Secondo la sua organizzazione, le autorità non hanno comunicato né accuse né motivi [\[24\]](#fonte-24). CubaNet ha contato almeno quattro arresti nella stessa giornata [\[25\]](#fonte-25).
+Al Wall Street Journal ha detto che le bombe avrebbero allontanato la transizione democratica [\[4\]](#fonte-4). Verso le cinque del mattino, circa due ore dopo l’attacco, gli agenti della Sicurezza dello Stato lo hanno portato via da casa sua, ad Alamar. Secondo la sua organizzazione, le autorità non hanno comunicato né accuse né motivi [\[26\]](#fonte-26). CubaNet ha contato almeno quattro arresti nella stessa giornata [\[27\]](#fonte-27).
 
-Era contrario alle bombe americane e al governo che lo ha arrestato. Alle 11 del 29 dicembre, ora italiana, non risultano notizie di un suo rilascio.
+Era contrario alle bombe americane e al governo che lo ha arrestato. A più di 24 ore dall’arresto la sua organizzazione non sapeva ancora dove si trovasse [\[28\]](#fonte-28). Alle 16:40 del 29 dicembre, ora italiana, non risultano notizie di un suo rilascio.
 
 ## Che cosa sappiamo e che cosa no
 
@@ -232,7 +255,7 @@ Era contrario alle bombe americane e al governo che lo ha arrestato. Alle 11 del
 - **Contestato:** la minaccia dei droni. Washington la afferma, L’Avana la nega e gli esperti sono divisi [\[6\]](#fonte-6).
 - **Da prendere con cautela:** i sondaggi sull’isola. Quello di Vanderbilt ha raggiunto 1.095 persone connesse a internet e iscritte a un panel, quindi non rappresenta tutti i cubani [\[13\]](#fonte-13). Quello della Florida riguarda soltanto la contea di Miami-Dade [\[7\]](#fonte-7).
 - **Sconosciuto:** quanti, sull’isola, approvino davvero questo attacco. Nessuna rilevazione successiva alle bombe è stata trovata.
-- **Incerto:** il seguito. Trump ha detto al Wall Street Journal di non prevedere altri attacchi [\[26\]](#fonte-26), ma ha anche avvertito: «Non abbiamo finito» [\[27\]](#fonte-27).
+- **Incerto:** il seguito. Trump ha detto al Wall Street Journal di non prevedere altri attacchi [\[29\]](#fonte-29), ma ha anche avvertito: «Non abbiamo finito» [\[30\]](#fonte-30). Alle 16:40 del 29 dicembre il Consiglio di sicurezza era ancora riunito. Una decisione contro Washington è improbabile: gli Stati Uniti hanno diritto di veto [\[31\]](#fonte-31).
 
 ## Dove approfondire
 
@@ -242,4 +265,4 @@ Era contrario alle bombe americane e al governo che lo ha arrestato. Alle 11 del
 
 ## Nota di metodo
 
-Analisi basata su cronache, sondaggi e documenti disponibili alle 11 del 29 dicembre 2026, ora italiana, prima della riunione del Consiglio di sicurezza dell’ONU. I fatti sono in evoluzione. Le testimonianze vengono dalle agenzie e dai giornali indicati: poche voci non rappresentano un Paese, e a Cuba chi parla con la stampa può avere ragioni per essere prudente. Le frasi in spagnolo e in inglese sono tradotte da S-COMODO.
+Analisi basata su cronache, sondaggi e documenti disponibili alle 16:40 del 29 dicembre 2026, ora italiana, con la riunione del Consiglio di sicurezza dell’ONU ancora in corso. I fatti sono in evoluzione. Le testimonianze vengono dalle agenzie e dai giornali indicati: poche voci non rappresentano un Paese, e a Cuba chi parla con la stampa può avere ragioni per essere prudente. Le frasi in spagnolo e in inglese sono tradotte da S-COMODO.

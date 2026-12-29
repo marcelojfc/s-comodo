@@ -12,11 +12,12 @@ topic_id: democrazia-diritti
 formato: contesto
 format: Análisis documental
 date: 2026-12-29 00:00:00 +0100
-reading_minutes: 8
+last_modified_at: 2026-12-29 16:40:00 +0100
+reading_minutes: 9
 editorial_status: pubblicato
 reviewed: true
 ai_assisted: true
-ai_disclosure: Tema elegido por Marcelo Fernandez. Búsqueda de fuentes, redacción, ilustración y traducción realizadas con apoyo de inteligencia artificial, con revisión y aprobación humana antes de la publicación. Información actualizada a las 11 del 29 de diciembre de 2026, hora italiana.
+ai_disclosure: Tema elegido por Marcelo Fernandez. Búsqueda de fuentes, redacción, ilustración y traducción realizadas con apoyo de inteligencia artificial, con revisión y aprobación humana antes de la publicación. Información actualizada a las 16:40 del 29 de diciembre de 2026, hora italiana.
 cover_image: /assets/images/covers/sc-cuba-paradosso-2026.webp
 cover_image_alt: 'Tres ventanas en la misma pared: una con una bandera roja, una con un megáfono, una con las persianas cerradas'
 cover_image_caption: 'Ilustración original de S-COMODO: tres maneras de asomarse al mismo hecho. No es una fotografía documental.'
@@ -108,6 +109,11 @@ sources:
   date: 28.12.2026
   accessed: 29 de diciembre de 2026
   url: https://www.aljazeera.com/news/2026/12/28/us-launches-strike-on-cuba-what-we-know
+- author: HuffPost UK
+  title: Ed Miliband Says UK Cannot Support Trump Military Action Against Cuba
+  date: 29.12.2026
+  accessed: 29 de diciembre de 2026
+  url: https://www.huffingtonpost.co.uk/entry/ed-miliband-trump-cuba-military_uk_6b336fe1e4b08ac84096416d
 - author: Yahoo News
   title: 'Majority of Americans Disapprove of Cuba Strikes: Poll'
   date: 28.12.2026
@@ -138,6 +144,11 @@ sources:
   date: 28.12.2026
   accessed: 29 de diciembre de 2026
   url: https://www.democrata.es/it/internazionale/cuba-arresta-uno-dei-suoi-principali-oppositori-dopo-aver-messo-in-discussione-che-l-attacco-di-trump-porti-la-democrazia/
+- author: Eunews
+  title: Kallas does not condemn the US attack on Cuba and “urges all parties to exercise maximum restraint, avoid further military action”
+  date: 29.12.2026
+  accessed: 29 de diciembre de 2026
+  url: https://www.eunews.it/en/2026/12/29/kallas-does-not-condemn-the-us-attack-on-cuba-and-urges-all-parties-to-exercise-maximum-restraint-avoid-further-military-action/
 - author: La Silla Rota
   title: Opositor cubano Manuel Cuesta Morúa, detenido tras operativo militar de EU
   date: 28.12.2026
@@ -153,6 +164,12 @@ sources:
   date: 28.12.2026
   accessed: 29 de diciembre de 2026
   url: https://www.cubanet.org/cuba-al-menos-cuatro-detenidos-el-dia-del-ataque-de-ee-uu-a-una-instalacion-militar/
+- author: AFP
+  title: 'Cuba: Detenido el dirigente opositor Manuel Cuesta Morúa'
+  publisher: Yahoo Noticias
+  date: 29.12.2026
+  accessed: 29 de diciembre de 2026
+  url: https://es-us.noticias.yahoo.com/cuba-detenido-dirigente-opositor-manuel-121149240.html
 - author: The Times of Israel
   title: Trump says no more attacks on Cuba planned
   publisher: Liveblog
@@ -164,6 +181,12 @@ sources:
   date: 28.12.2026
   accessed: 29 de diciembre de 2026
   url: https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html
+- author: NewsNation
+  title: UN Security Council to meet on US strikes in Cuba as allies split
+  publisher: WFLA
+  date: 29.12.2026
+  accessed: 29 de diciembre de 2026
+  url: https://www.wfla.com/news/national/un-security-council-to-meet-on-us-strikes-in-cuba-as-allies-split/
 ---
 
 Leonardo Israel Paíberes tiene 47 años y vive en la calle, cerca del puerto de La Habana. Cuando cayeron las bombas todo tembló y sus amigos salieron corriendo. Pasado el pánico, contó a la AFP, volvió a dormirse [\[1\]](#fonte-1).
@@ -198,13 +221,13 @@ El 28 de diciembre hubo también una plaza en La Habana, con miles de personas e
 
 ## La izquierda en la calle, y qué falta en sus comunicados
 
-El argumento de quienes protestan es claro: un Estado no puede bombardear a otro porque desaprueba a su gobierno. Lo sostiene también el secretario general de la ONU, António Guterres, para quien el ataque viola el derecho internacional [\[15\]](#fonte-15).
+El argumento de quienes protestan es claro: un Estado no puede bombardear a otro porque desaprueba a su gobierno. Lo sostiene también el secretario general de la ONU, António Guterres, para quien el ataque viola el derecho internacional [\[15\]](#fonte-15). Lo repitió el 29 de diciembre, al abrir la reunión de urgencia del Consejo de Seguridad: entre Cuba y Estados Unidos las divergencias son reales, dijo, pero no se resuelven con las armas [\[4\]](#fonte-4).
 
-La condena va más allá de la izquierda. Emmanuel Macron habló de violación del derecho internacional y el Gobierno italiano pidió a Estados Unidos que se detenga [\[16\]](#fonte-16). En Estados Unidos, según una encuesta de YouGov hecha el mismo día, el 52 % lo desaprueba y el 26 % lo aprueba [\[17\]](#fonte-17). En el otro lado, el argentino Javier Milei y el colombiano Abelardo de la Espriella aplaudieron [\[18\]](#fonte-18).
+La condena va más allá de la izquierda. Emmanuel Macron habló de violación del derecho internacional y el Gobierno italiano pidió a Estados Unidos que se detenga [\[16\]](#fonte-16). El ministro de Exteriores británico, Ed Miliband, dijo que Londres no puede apoyar el ataque, porque no ha visto pruebas que lo justifiquen en el derecho internacional [\[17\]](#fonte-17). En Estados Unidos, según una encuesta de YouGov hecha el mismo día, el 52 % lo desaprueba y el 26 % lo aprueba [\[18\]](#fonte-18). En el otro lado, el argentino Javier Milei y el colombiano Abelardo de la Espriella aplaudieron [\[19\]](#fonte-19).
 
-Hay, sin embargo, un vacío. En las declaraciones de los líderes italianos Elly Schlein, Giuseppe Conte, Nicola Fratoianni y Angelo Bonelli recogidas por Adnkronos el 28 de diciembre se habla de soberanía, embargo y ayuda. **El sistema político cubano y los presos políticos no aparecen** [\[19\]](#fonte-19). Las organizaciones de derechos humanos cuentan más de 1.300 [\[6\]](#fonte-6). Sí los citó el ministro de Exteriores italiano, Antonio Tajani, en la misma entrevista en que pedía frenar los ataques [\[20\]](#fonte-20).
+Hay, sin embargo, un vacío. En las declaraciones de los líderes italianos Elly Schlein, Giuseppe Conte, Nicola Fratoianni y Angelo Bonelli recogidas por Adnkronos el 28 de diciembre se habla de soberanía, embargo y ayuda. **El sistema político cubano y los presos políticos no aparecen** [\[20\]](#fonte-20). Las organizaciones de derechos humanos cuentan más de 1.300 [\[6\]](#fonte-6). Sí los citó el ministro de Exteriores italiano, Antonio Tajani, en la misma entrevista en que pedía frenar los ataques [\[21\]](#fonte-21).
 
-En Cuba hay quien une las dos críticas desde hace tiempo. La historiadora Alina Bárbara López Hernández, que protesta cada mes en Matanzas, describía en mayo un país atrapado entre un Gobierno incapaz y un presidente estadounidense que desprecia el derecho internacional. Pedía una amnistía para los presos políticos [\[21\]](#fonte-21).
+En Cuba hay quien une las dos críticas desde hace tiempo. La historiadora Alina Bárbara López Hernández, que protesta cada mes en Matanzas, describía en mayo un país atrapado entre un Gobierno incapaz y un presidente estadounidense que desprecia el derecho internacional. Pedía una amnistía para los presos políticos [\[22\]](#fonte-22).
 
 ## Tres preguntas bajo la misma bomba
 
@@ -216,15 +239,15 @@ En Cuba hay quien une las dos críticas desde hace tiempo. La historiadora Alina
 
 *Lectura de S-COMODO, basada en los testimonios y datos citados.*
 
-La paradoja nace aquí. Quien celebra y quien protesta discuten como si respondieran a la misma pregunta. Se puede querer el fin de un partido único y considerar ilegal un bombardeo. Se puede condenar el bombardeo y pedir la excarcelación de los disidentes. Son posiciones compatibles. El presidente del Consejo Europeo, António Costa, pidió tanto el respeto del derecho internacional como la liberación de todos los presos políticos cubanos [\[22\]](#fonte-22). En las crónicas de las plazas consultadas para este análisis, de un lado y del otro, esa doble petición no aparece.
+La paradoja nace aquí. Quien celebra y quien protesta discuten como si respondieran a la misma pregunta. Se puede querer el fin de un partido único y considerar ilegal un bombardeo. Se puede condenar el bombardeo y pedir la excarcelación de los disidentes. Son posiciones compatibles. El presidente del Consejo Europeo, António Costa, pidió tanto el respeto del derecho internacional como la liberación de todos los presos políticos cubanos [\[23\]](#fonte-23). Las dos peticiones aparecen juntas también en la declaración firmada por 26 de los 27 países de la Unión Europea, sin Eslovaquia. El texto, sin embargo, no condena abiertamente el ataque [\[24\]](#fonte-24). En las crónicas de las plazas consultadas para este análisis, de un lado y del otro, esa doble petición no aparece.
 
 ## El hombre que las mantenía unidas
 
-Manuel Cuesta Morúa es un historiador de La Habana, cumple 64 años el 31 de diciembre y es un opositor de orientación socialdemócrata. Preside el Consejo para la Transición Democrática en Cuba. Desde hace años defiende un cambio pacífico, decidido por los cubanos, y rechaza la intervención armada extranjera [\[23\]](#fonte-23).
+Manuel Cuesta Morúa es un historiador de La Habana, cumple 64 años el 31 de diciembre y es un opositor de orientación socialdemócrata. Preside el Consejo para la Transición Democrática en Cuba. Desde hace años defiende un cambio pacífico, decidido por los cubanos, y rechaza la intervención armada extranjera [\[25\]](#fonte-25).
 
-Al Wall Street Journal le dijo que las bombas alejarían la transición democrática [\[4\]](#fonte-4). Hacia las cinco de la madrugada, unas dos horas después del ataque, agentes de la Seguridad del Estado se lo llevaron de su casa, en Alamar. Según su organización, las autoridades no comunicaron ni cargos ni motivos [\[24\]](#fonte-24). CubaNet contó al menos cuatro detenciones en la misma jornada [\[25\]](#fonte-25).
+Al Wall Street Journal le dijo que las bombas alejarían la transición democrática [\[4\]](#fonte-4). Hacia las cinco de la madrugada, unas dos horas después del ataque, agentes de la Seguridad del Estado se lo llevaron de su casa, en Alamar. Según su organización, las autoridades no comunicaron ni cargos ni motivos [\[26\]](#fonte-26). CubaNet contó al menos cuatro detenciones en la misma jornada [\[27\]](#fonte-27).
 
-Estaba en contra de las bombas estadounidenses y del Gobierno que lo detuvo. A las 11 del 29 de diciembre, hora italiana, no constan noticias de su liberación.
+Estaba en contra de las bombas estadounidenses y del Gobierno que lo detuvo. Más de 24 horas después de la detención, su organización seguía sin saber dónde estaba [\[28\]](#fonte-28). A las 16:40 del 29 de diciembre, hora italiana, no constan noticias de su liberación.
 
 ## Qué sabemos y qué no
 
@@ -232,7 +255,7 @@ Estaba en contra de las bombas estadounidenses y del Gobierno que lo detuvo. A l
 - **Discutido:** la amenaza de los drones. Washington la afirma, La Habana la niega y los expertos están divididos [\[6\]](#fonte-6).
 - **Para tomar con cautela:** las encuestas en la isla. La de Vanderbilt llegó a 1.095 personas conectadas a internet e inscritas en un panel, de modo que no representa a todos los cubanos [\[13\]](#fonte-13). La de Florida se refiere solo al condado de Miami-Dade [\[7\]](#fonte-7).
 - **Desconocido:** cuántos, en la isla, aprueban de verdad este ataque. No se ha encontrado ninguna encuesta posterior a las bombas.
-- **Incierto:** lo que sigue. Trump dijo al Wall Street Journal que no prevé más ataques [\[26\]](#fonte-26), pero también advirtió: «No hemos terminado» [\[27\]](#fonte-27).
+- **Incierto:** lo que sigue. Trump dijo al Wall Street Journal que no prevé más ataques [\[29\]](#fonte-29), pero también advirtió: «No hemos terminado» [\[30\]](#fonte-30). A las 16:40 del 29 de diciembre el Consejo de Seguridad seguía reunido. Una decisión contra Washington es improbable: Estados Unidos tiene derecho de veto [\[31\]](#fonte-31).
 
 ## Dónde profundizar
 
@@ -242,4 +265,4 @@ Estaba en contra de las bombas estadounidenses y del Gobierno que lo detuvo. A l
 
 ## Nota de método
 
-Análisis basado en crónicas, encuestas y documentos disponibles a las 11 del 29 de diciembre de 2026, hora italiana, antes de la reunión del Consejo de Seguridad de la ONU. Los hechos siguen evolucionando. Los testimonios proceden de las agencias y los periódicos indicados: unas pocas voces no representan a un país, y en Cuba quien habla con la prensa puede tener razones para ser prudente. Las frases tomadas de fuentes en italiano y en inglés son traducciones de S-COMODO.
+Análisis basado en crónicas, encuestas y documentos disponibles a las 16:40 del 29 de diciembre de 2026, hora italiana, con la reunión del Consejo de Seguridad de la ONU todavía en curso. Los hechos siguen evolucionando. Los testimonios proceden de las agencias y los periódicos indicados: unas pocas voces no representan a un país, y en Cuba quien habla con la prensa puede tener razones para ser prudente. Las frases tomadas de fuentes en italiano y en inglés son traducciones de S-COMODO.
