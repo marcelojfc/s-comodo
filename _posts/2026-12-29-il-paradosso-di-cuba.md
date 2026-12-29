@@ -12,12 +12,12 @@ topic_id: democrazia-diritti
 formato: contesto
 format: Analisi documentale
 date: 2026-12-29 00:00:00 +0100
-last_modified_at: 2026-12-29 16:40:00 +0100
-reading_minutes: 8
+last_modified_at: 2026-12-29 17:00:00 +0100
+reading_minutes: 10
 editorial_status: pubblicato
 reviewed: true
 ai_assisted: true
-ai_disclosure: Tema scelto da Marcelo Fernandez. Ricerca delle fonti, scrittura e illustrazione realizzate con il supporto dell’intelligenza artificiale, con revisione e approvazione umana prima della pubblicazione. Informazioni aggiornate alle 16:40 del 29 dicembre 2026, ora italiana.
+ai_disclosure: Tema scelto da Marcelo Fernandez. Ricerca delle fonti, scrittura e illustrazione realizzate con il supporto dell’intelligenza artificiale, con revisione e approvazione umana prima della pubblicazione. Informazioni aggiornate alle 16:40 del 29 dicembre 2026, ora italiana. La conclusione è un’opinione firmata da Marcelo Fernandez.
 cover_image: /assets/images/covers/sc-cuba-paradosso-2026.webp
 cover_image_alt: 'Tre finestre sulla stessa parete: una con una bandiera rossa, una con un megafono, una con le persiane chiuse'
 cover_image_caption: 'Illustrazione originale S-COMODO: tre modi di affacciarsi sullo stesso fatto. Non è una fotografia documentaria.'
@@ -187,6 +187,27 @@ sources:
   date: 29.12.2026
   accessed: 29 dicembre 2026
   url: https://www.wfla.com/news/national/un-security-council-to-meet-on-us-strikes-in-cuba-as-allies-split/
+- author: Al Jazeera
+  title: How Trump’s fuel embargo is devastating healthcare in Cuba
+  date: 28.12.2026
+  accessed: 29 dicembre 2026
+  url: https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba
+- author: República de Cuba
+  title: Constitución de la República de Cuba (2019), arts. 4–5
+  publisher: Constitute Project
+  date: '2019'
+  accessed: 29 dicembre 2026
+  url: https://www.constituteproject.org/constitution/Cuba_2019?lang=es
+- author: Diario de Cuba, su dati ONEI
+  title: 'La ‘torcida prioridad’ del régimen cubano: 11 veces más inversiones para el turismo que para Educación y Salud'
+  date: 25.03.2025
+  accessed: 29 dicembre 2026
+  url: https://diariodecuba.com/economia/1742888102_60435.html
+- author: Infobae, su dati Prisoners Defenders
+  title: Cuba alcanza su mayor número de presos políticos documentados en décadas
+  date: 10.12.2026
+  accessed: 29 dicembre 2026
+  url: https://www.infobae.com/cuba/2026/12/10/cuba-alcanza-su-mayor-numero-de-presos-politicos-documentados-en-decadas-pese-a-las-exigencias-internacionales-de-liberacion/
 ---
 
 Leonardo Israel Paíberes ha 47 anni e vive per strada vicino al porto dell’Avana. Quando sono cadute le bombe tutto ha tremato e i suoi amici sono scappati. Passato il panico, ha raccontato all’AFP, si è rimesso a dormire [\[1\]](#fonte-1).
@@ -257,6 +278,28 @@ Era contrario alle bombe americane e al governo che lo ha arrestato. A più di 2
 - **Sconosciuto:** quanti, sull’isola, approvino davvero questo attacco. Nessuna rilevazione successiva alle bombe è stata trovata.
 - **Incerto:** il seguito. Trump ha detto al Wall Street Journal di non prevedere altri attacchi [\[29\]](#fonte-29), ma ha anche avvertito: «Non abbiamo finito» [\[30\]](#fonte-30). Alle 16:40 del 29 dicembre il Consiglio di sicurezza era ancora riunito. Una decisione contro Washington è improbabile: gli Stati Uniti hanno diritto di veto [\[31\]](#fonte-31).
 
+## Sessantotto anni sono troppi
+
+*Qui finisce l’analisi e comincia l’opinione.*
+
+Il 1° gennaio la rivoluzione cubana compie 68 anni. Aveva abbattuto la dittatura di Batista. Ne ha costruita un’altra, molto più lunga.
+
+Manuel Cuesta Morúa è nato nel 1962, a rivoluzione già fatta. Il 31 dicembre compie 64 anni e a Cuba non ha mai potuto scegliere tra due partiti: ne esiste uno solo, e ogni opposizione è illegale [\[28\]](#fonte-28). Chiede di cambiare da decenni. Il 28 dicembre lo hanno portato via all’alba, senza dire perché.
+
+L’embargo esiste e pesa sui cubani. Il blocco del petrolio, nel 2026, ha aggravato i blackout nelle case e negli ospedali [\[32\]](#fonte-32). Va detto.
+
+Ma non è stato l’embargo a scrivere nella Costituzione che il socialismo è irrevocabile e che un solo partito guida lo Stato [\[33\]](#fonte-33). Non è stato l’embargo a destinare alle attività legate al turismo, nel 2024, il 37 % degli investimenti pubblici, e alla sanità e all’assistenza sociale il 2 % [\[34\]](#fonte-34). E non è l’embargo a tenere in carcere 1.360 prigionieri politici [\[35\]](#fonte-35).
+
+Una rivoluzione che dopo sessantotto anni ha ancora paura di una scheda elettorale non difende più il popolo. Si difende dal popolo.
+
+Trentadue bombe, però, non fanno una scheda elettorale. A chi festeggia a Miami ricordiamo che Cuesta Morúa quelle bombe non le voleva. A chi riempie le piazze contro Washington chiediamo di gridare anche il suo nome.
+
+Cuba non ha bisogno di un padrone nuovo. Ha bisogno che il vecchio se ne vada, e che a decidere siano i cubani.
+
+Sessantotto anni sono troppi.
+
+**Marcelo Fernandez**
+
 ## Dove approfondire
 
 - Il rapporto completo della Florida International University sui cubano-americani [\[7\]](#fonte-7).
@@ -265,4 +308,4 @@ Era contrario alle bombe americane e al governo che lo ha arrestato. A più di 2
 
 ## Nota di metodo
 
-Analisi basata su cronache, sondaggi e documenti disponibili alle 16:40 del 29 dicembre 2026, ora italiana, con la riunione del Consiglio di sicurezza dell’ONU ancora in corso. I fatti sono in evoluzione. Le testimonianze vengono dalle agenzie e dai giornali indicati: poche voci non rappresentano un Paese, e a Cuba chi parla con la stampa può avere ragioni per essere prudente. Le frasi in spagnolo e in inglese sono tradotte da S-COMODO.
+Analisi basata su cronache, sondaggi e documenti disponibili alle 16:40 del 29 dicembre 2026, ora italiana, con la riunione del Consiglio di sicurezza dell’ONU ancora in corso. I fatti sono in evoluzione. Le testimonianze vengono dalle agenzie e dai giornali indicati: poche voci non rappresentano un Paese, e a Cuba chi parla con la stampa può avere ragioni per essere prudente. Le frasi in spagnolo e in inglese sono tradotte da S-COMODO. La sezione «Sessantotto anni sono troppi» è un’opinione firmata, separata dall’analisi.

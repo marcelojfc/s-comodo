@@ -12,12 +12,12 @@ topic_id: democrazia-diritti
 formato: contesto
 format: Análisis documental
 date: 2026-12-29 00:00:00 +0100
-last_modified_at: 2026-12-29 16:40:00 +0100
-reading_minutes: 9
+last_modified_at: 2026-12-29 17:00:00 +0100
+reading_minutes: 10
 editorial_status: pubblicato
 reviewed: true
 ai_assisted: true
-ai_disclosure: Tema elegido por Marcelo Fernandez. Búsqueda de fuentes, redacción, ilustración y traducción realizadas con apoyo de inteligencia artificial, con revisión y aprobación humana antes de la publicación. Información actualizada a las 16:40 del 29 de diciembre de 2026, hora italiana.
+ai_disclosure: Tema elegido por Marcelo Fernandez. Búsqueda de fuentes, redacción, ilustración y traducción realizadas con apoyo de inteligencia artificial, con revisión y aprobación humana antes de la publicación. Información actualizada a las 16:40 del 29 de diciembre de 2026, hora italiana. La conclusión es una opinión firmada por Marcelo Fernandez.
 cover_image: /assets/images/covers/sc-cuba-paradosso-2026.webp
 cover_image_alt: 'Tres ventanas en la misma pared: una con una bandera roja, una con un megáfono, una con las persianas cerradas'
 cover_image_caption: 'Ilustración original de S-COMODO: tres maneras de asomarse al mismo hecho. No es una fotografía documental.'
@@ -187,6 +187,27 @@ sources:
   date: 29.12.2026
   accessed: 29 de diciembre de 2026
   url: https://www.wfla.com/news/national/un-security-council-to-meet-on-us-strikes-in-cuba-as-allies-split/
+- author: Al Jazeera
+  title: How Trump’s fuel embargo is devastating healthcare in Cuba
+  date: 28.12.2026
+  accessed: 29 de diciembre de 2026
+  url: https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba
+- author: República de Cuba
+  title: Constitución de la República de Cuba (2019), arts. 4–5
+  publisher: Constitute Project
+  date: '2019'
+  accessed: 29 de diciembre de 2026
+  url: https://www.constituteproject.org/constitution/Cuba_2019?lang=es
+- author: Diario de Cuba, con datos de ONEI
+  title: 'La ‘torcida prioridad’ del régimen cubano: 11 veces más inversiones para el turismo que para Educación y Salud'
+  date: 25.03.2025
+  accessed: 29 de diciembre de 2026
+  url: https://diariodecuba.com/economia/1742888102_60435.html
+- author: Infobae, con datos de Prisoners Defenders
+  title: Cuba alcanza su mayor número de presos políticos documentados en décadas
+  date: 10.12.2026
+  accessed: 29 de diciembre de 2026
+  url: https://www.infobae.com/cuba/2026/12/10/cuba-alcanza-su-mayor-numero-de-presos-politicos-documentados-en-decadas-pese-a-las-exigencias-internacionales-de-liberacion/
 ---
 
 Leonardo Israel Paíberes tiene 47 años y vive en la calle, cerca del puerto de La Habana. Cuando cayeron las bombas todo tembló y sus amigos salieron corriendo. Pasado el pánico, contó a la AFP, volvió a dormirse [\[1\]](#fonte-1).
@@ -257,6 +278,28 @@ Estaba en contra de las bombas estadounidenses y del Gobierno que lo detuvo. Má
 - **Desconocido:** cuántos, en la isla, aprueban de verdad este ataque. No se ha encontrado ninguna encuesta posterior a las bombas.
 - **Incierto:** lo que sigue. Trump dijo al Wall Street Journal que no prevé más ataques [\[29\]](#fonte-29), pero también advirtió: «No hemos terminado» [\[30\]](#fonte-30). A las 16:40 del 29 de diciembre el Consejo de Seguridad seguía reunido. Una decisión contra Washington es improbable: Estados Unidos tiene derecho de veto [\[31\]](#fonte-31).
 
+## Sesenta y ocho años son demasiados
+
+*Aquí termina el análisis y empieza la opinión.*
+
+El 1 de enero la revolución cubana cumple 68 años. Había derribado la dictadura de Batista. Construyó otra, mucho más larga.
+
+Manuel Cuesta Morúa nació en 1962, con la revolución ya hecha. El 31 de diciembre cumple 64 años y en Cuba nunca ha podido elegir entre dos partidos: existe uno solo, y toda oposición es ilegal [\[28\]](#fonte-28). Lleva décadas pidiendo un cambio. El 28 de diciembre se lo llevaron de madrugada, sin decir por qué.
+
+El embargo existe y pesa sobre los cubanos. El bloqueo del petróleo, en 2026, ha agravado los apagones en las casas y en los hospitales [\[32\]](#fonte-32). Hay que decirlo.
+
+Pero no fue el embargo el que escribió en la Constitución que el socialismo es irrevocable y que un solo partido dirige el Estado [\[33\]](#fonte-33). No fue el embargo el que destinó a las actividades ligadas al turismo, en 2024, el 37 % de la inversión pública, y a la salud y la asistencia social el 2 % [\[34\]](#fonte-34). Y no es el embargo el que mantiene en la cárcel a 1.360 presos políticos [\[35\]](#fonte-35).
+
+Una revolución que después de sesenta y ocho años todavía tiene miedo de una papeleta electoral ya no defiende al pueblo. Se defiende del pueblo.
+
+Treinta y dos bombas, sin embargo, no hacen una papeleta electoral. A quienes festejan en Miami les recordamos que Cuesta Morúa no quería esas bombas. A quienes llenan las plazas contra Washington les pedimos que griten también su nombre.
+
+Cuba no necesita un amo nuevo. Necesita que el viejo se vaya, y que decidan los cubanos.
+
+Sesenta y ocho años son demasiados.
+
+**Marcelo Fernandez**
+
 ## Dónde profundizar
 
 - El informe completo de la Florida International University sobre los cubanoamericanos [\[7\]](#fonte-7).
@@ -265,4 +308,4 @@ Estaba en contra de las bombas estadounidenses y del Gobierno que lo detuvo. Má
 
 ## Nota de método
 
-Análisis basado en crónicas, encuestas y documentos disponibles a las 16:40 del 29 de diciembre de 2026, hora italiana, con la reunión del Consejo de Seguridad de la ONU todavía en curso. Los hechos siguen evolucionando. Los testimonios proceden de las agencias y los periódicos indicados: unas pocas voces no representan a un país, y en Cuba quien habla con la prensa puede tener razones para ser prudente. Las frases tomadas de fuentes en italiano y en inglés son traducciones de S-COMODO.
+Análisis basado en crónicas, encuestas y documentos disponibles a las 16:40 del 29 de diciembre de 2026, hora italiana, con la reunión del Consejo de Seguridad de la ONU todavía en curso. Los hechos siguen evolucionando. Los testimonios proceden de las agencias y los periódicos indicados: unas pocas voces no representan a un país, y en Cuba quien habla con la prensa puede tener razones para ser prudente. Las frases tomadas de fuentes en italiano y en inglés son traducciones de S-COMODO. La sección «Sesenta y ocho años son demasiados» es una opinión firmada, separada del análisis.

@@ -12,12 +12,12 @@ topic_id: democrazia-diritti
 formato: contesto
 format: Documentary analysis
 date: 2026-12-29 00:00:00 +0100
-last_modified_at: 2026-12-29 16:40:00 +0100
-reading_minutes: 8
+last_modified_at: 2026-12-29 17:00:00 +0100
+reading_minutes: 10
 editorial_status: pubblicato
 reviewed: true
 ai_assisted: true
-ai_disclosure: Topic chosen by Marcelo Fernandez. Source research, writing, illustration and translation produced with the support of artificial intelligence, with human review and approval before publication. Information current as of 4:40 pm on 29 December 2026, Italian time.
+ai_disclosure: Topic chosen by Marcelo Fernandez. Source research, writing, illustration and translation produced with the support of artificial intelligence, with human review and approval before publication. Information current as of 4:40 pm on 29 December 2026, Italian time. The conclusion is an opinion signed by Marcelo Fernandez.
 cover_image: /assets/images/covers/sc-cuba-paradosso-2026.webp
 cover_image_alt: 'Three windows on the same wall: one with a red flag, one with a megaphone, one with its shutters closed'
 cover_image_caption: 'Original S-COMODO illustration: three ways of looking out on the same event. It is not a documentary photograph.'
@@ -187,6 +187,27 @@ sources:
   date: 29.12.2026
   accessed: 29 December 2026
   url: https://www.wfla.com/news/national/un-security-council-to-meet-on-us-strikes-in-cuba-as-allies-split/
+- author: Al Jazeera
+  title: How Trump’s fuel embargo is devastating healthcare in Cuba
+  date: 28.12.2026
+  accessed: 29 December 2026
+  url: https://www.aljazeera.com/news/2026/12/28/how-trumps-fuel-embargo-is-devastating-healthcare-in-cuba
+- author: República de Cuba
+  title: Constitución de la República de Cuba (2019), arts. 4–5
+  publisher: Constitute Project
+  date: '2019'
+  accessed: 29 December 2026
+  url: https://www.constituteproject.org/constitution/Cuba_2019?lang=es
+- author: Diario de Cuba, based on data from ONEI
+  title: 'La ‘torcida prioridad’ del régimen cubano: 11 veces más inversiones para el turismo que para Educación y Salud'
+  date: 25.03.2025
+  accessed: 29 December 2026
+  url: https://diariodecuba.com/economia/1742888102_60435.html
+- author: Infobae, based on data from Prisoners Defenders
+  title: Cuba alcanza su mayor número de presos políticos documentados en décadas
+  date: 10.12.2026
+  accessed: 29 December 2026
+  url: https://www.infobae.com/cuba/2026/12/10/cuba-alcanza-su-mayor-numero-de-presos-politicos-documentados-en-decadas-pese-a-las-exigencias-internacionales-de-liberacion/
 ---
 
 Leonardo Israel Paíberes is 47 and lives on the street near Havana’s port. When the bombs fell everything shook and his friends ran. Once the panic had passed, he told AFP, he went back to sleep [\[1\]](#fonte-1).
@@ -257,6 +278,28 @@ He opposed the American bombs and the government that arrested him. More than 24
 - **Unknown:** how many people on the island truly approve of this strike. No survey taken after the bombs was found.
 - **Uncertain:** what follows. Trump told the Wall Street Journal he does not expect further attacks [\[29\]](#fonte-29), but he also warned: «We’re not finished» [\[30\]](#fonte-30). At 4:40 pm on 29 December, Italian time, the Security Council was still meeting. A decision against Washington is unlikely: the United States has the power of veto [\[31\]](#fonte-31).
 
+## Sixty-eight years is too long
+
+*This is where the analysis ends and opinion begins.*
+
+On 1 January the Cuban revolution turns 68. It had brought down Batista’s dictatorship. It built another, a far longer one.
+
+Manuel Cuesta Morúa was born in 1962, when the revolution was already in power. On 31 December he turns 64, and in Cuba he has never been able to choose between two parties: only one exists, and all opposition is illegal [\[28\]](#fonte-28). He has been asking for change for decades. On 28 December they took him away before dawn, without saying why.
+
+The embargo exists and weighs on Cubans. In 2026 the oil blockade has made the blackouts worse in homes and hospitals [\[32\]](#fonte-32). That has to be said.
+
+But it was not the embargo that wrote into the Constitution that socialism is irrevocable and that a single party leads the state [\[33\]](#fonte-33). It was not the embargo that in 2024 gave tourism-related activities 37% of public investment, and health and social assistance 2% [\[34\]](#fonte-34). And it is not the embargo that keeps 1,360 political prisoners in jail [\[35\]](#fonte-35).
+
+A revolution that after sixty-eight years is still afraid of a ballot paper no longer defends the people. It defends itself from the people.
+
+Thirty-two bombs, however, do not make a ballot paper. To those celebrating in Miami, we recall that Cuesta Morúa did not want those bombs. Those filling the streets against Washington, we ask to shout his name too.
+
+Cuba does not need a new master. It needs the old one to go, and Cubans to decide.
+
+Sixty-eight years is too long.
+
+**Marcelo Fernandez**
+
 ## Where to read more
 
 - The full Florida International University report on Cuban Americans [\[7\]](#fonte-7).
@@ -265,4 +308,4 @@ He opposed the American bombs and the government that arrested him. More than 24
 
 ## Note on method
 
-This analysis draws on news reports, surveys and documents available at 4:40 pm on 29 December 2026, Italian time, with the UN Security Council meeting still under way. Events are still unfolding. The accounts come from the agencies and newspapers listed: a few voices do not represent a country, and in Cuba people who speak to the press may have reasons to be careful. Phrases from Italian and Spanish sources are S-COMODO translations.
+This analysis draws on news reports, surveys and documents available at 4:40 pm on 29 December 2026, Italian time, with the UN Security Council meeting still under way. Events are still unfolding. The accounts come from the agencies and newspapers listed: a few voices do not represent a country, and in Cuba people who speak to the press may have reasons to be careful. Phrases from Italian and Spanish sources are S-COMODO translations. The section “Sixty-eight years is too long” is a signed opinion, separate from the analysis.
