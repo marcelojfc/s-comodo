@@ -12,12 +12,12 @@ topic_id: democrazia-diritti
 formato: contesto
 format: Documentary analysis
 date: 2026-12-29 00:00:00 +0100
-last_modified_at: 2026-12-29 17:00:00 +0100
+last_modified_at: 2026-12-29 19:30:00 +0100
 reading_minutes: 10
 editorial_status: pubblicato
 reviewed: true
 ai_assisted: true
-ai_disclosure: Topic chosen by Marcelo Fernandez. Source research, writing, illustration and translation produced with the support of artificial intelligence, with human review and approval before publication. Information current as of 4:40 pm on 29 December 2026, Italian time. The conclusion is an opinion signed by Marcelo Fernandez.
+ai_disclosure: Topic chosen by Marcelo Fernandez. Source research, writing, illustration and translation produced with the support of artificial intelligence, with human review and approval before publication. Information current as of 7:30 pm on 29 December 2026, Italian time. The conclusion is an opinion signed by Marcelo Fernandez.
 cover_image: /assets/images/covers/sc-cuba-paradosso-2026.webp
 cover_image_alt: 'Three windows on the same wall: one with a red flag, one with a megaphone, one with its shutters closed'
 cover_image_caption: 'Original S-COMODO illustration: three ways of looking out on the same event. It is not a documentary photograph.'
@@ -164,6 +164,17 @@ sources:
   date: 28.12.2026
   accessed: 29 December 2026
   url: https://www.cubanet.org/cuba-al-menos-cuatro-detenidos-el-dia-del-ataque-de-ee-uu-a-una-instalacion-militar/
+- author: Yahoo News, The Telegraph
+  title: Cubans hail ‘beginning of the end of tyranny’
+  date: 28.12.2026
+  accessed: 29 December 2026
+  url: https://www.yahoo.com/news/us/articles/cubans-hail-beginning-end-tyranny-113655134.html
+- author: EFE
+  title: El disidente José Daniel Ferrer respalda ante la ONU las «medidas» de EE. UU. contra Cuba
+  publisher: Infobae
+  date: 29.12.2026
+  accessed: 29 December 2026
+  url: https://infobae.com/america/agencias/2026/12/29/el-disidente-jose-daniel-ferrer-respalda-ante-la-onu-las-medidas-de-eeuu-contra-cuba
 - author: AFP
   title: 'Cuba: Detenido el dirigente opositor Manuel Cuesta Morúa'
   publisher: Yahoo Noticias
@@ -181,6 +192,11 @@ sources:
   date: 28.12.2026
   accessed: 29 December 2026
   url: https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html
+- author: Actualidad 24
+  title: Guterres, Rusia y China condenan en el Consejo de Seguridad el ataque de EE. UU. a Cuba, que Washington defiende
+  date: 29.12.2026
+  accessed: 29 December 2026
+  url: https://www.a24.es/2026/12/29/guterres-rusia-y-china-condenan-en-el-consejo-de-seguridad-el-ataque-de-ee-uu-a-cuba-que-washington-defiende/
 - author: NewsNation
   title: UN Security Council to meet on US strikes in Cuba as allies split
   publisher: WFLA
@@ -268,7 +284,9 @@ Manuel Cuesta Morúa is a historian from Havana who turns 64 on 31 December, and
 
 He told the Wall Street Journal that the bombs would push a democratic transition further away [\[4\]](#fonte-4). At about five in the morning, some two hours after the strike, State Security agents took him from his home in Alamar. According to his organisation, the authorities gave neither charges nor reasons [\[26\]](#fonte-26). CubaNet counted at least four arrests that same day [\[27\]](#fonte-27).
 
-He opposed the American bombs and the government that arrested him. More than 24 hours after the arrest, his organisation still did not know where he was [\[28\]](#fonte-28). At 4:40 pm on 29 December, Italian time, there was no news of his release.
+Some dissidents take the opposite view. José Daniel Ferrer, jailed for years in Cuba and now in exile in Miami [\[28\]](#fonte-28), addressed the Security Council by video link on 29 December and backed the American measures [\[29\]](#fonte-29).
+
+Cuesta Morúa opposed the American bombs and the government that arrested him. More than 24 hours after the arrest, his organisation still did not know where he was [\[30\]](#fonte-30). At 7:30 pm on 29 December, Italian time, there was no news of his release.
 
 ## What we know and what we do not
 
@@ -276,7 +294,7 @@ He opposed the American bombs and the government that arrested him. More than 24
 - **Disputed:** the drone threat. Washington asserts it, Havana denies it and experts are divided [\[6\]](#fonte-6).
 - **To be handled with care:** surveys on the island. Vanderbilt’s reached 1,095 people who were online and had joined a panel, so it does not represent all Cubans [\[13\]](#fonte-13). Florida’s covers only Miami-Dade County [\[7\]](#fonte-7).
 - **Unknown:** how many people on the island truly approve of this strike. No survey taken after the bombs was found.
-- **Uncertain:** what follows. Trump told the Wall Street Journal he does not expect further attacks [\[29\]](#fonte-29), but he also warned: «We’re not finished» [\[30\]](#fonte-30). At 4:40 pm on 29 December, Italian time, the Security Council was still meeting. A decision against Washington is unlikely: the United States has the power of veto [\[31\]](#fonte-31).
+- **Uncertain:** what follows. Trump told the Wall Street Journal he does not expect further attacks [\[31\]](#fonte-31), but he also warned: «We’re not finished» [\[32\]](#fonte-32). At 7:30 pm on 29 December, Italian time, no Security Council vote had been reported [\[33\]](#fonte-33). A resolution against Washington is unlikely: the United States has the power of veto [\[34\]](#fonte-34).
 
 ## Sixty-eight years is too long
 
@@ -284,11 +302,11 @@ He opposed the American bombs and the government that arrested him. More than 24
 
 On 1 January the Cuban revolution turns 68. It had brought down Batista’s dictatorship. It built another, a far longer one.
 
-Manuel Cuesta Morúa was born in 1962, when the revolution was already in power. On 31 December he turns 64, and in Cuba he has never been able to choose between two parties: only one exists, and all opposition is illegal [\[28\]](#fonte-28). He has been asking for change for decades. On 28 December they took him away before dawn, without saying why.
+Manuel Cuesta Morúa was born in 1962, when the revolution was already in power. On 31 December he turns 64, and in Cuba he has never been able to choose between two parties: only one exists, and all opposition is illegal [\[30\]](#fonte-30). He has been asking for change for decades. On 28 December they took him away before dawn, without saying why.
 
-The embargo exists and weighs on Cubans. In 2026 the oil blockade has made the blackouts worse in homes and hospitals [\[32\]](#fonte-32). That has to be said.
+The embargo exists and weighs on Cubans. In 2026 the oil blockade has made the blackouts worse in homes and hospitals [\[35\]](#fonte-35). That has to be said.
 
-But it was not the embargo that wrote into the Constitution that socialism is irrevocable and that a single party leads the state [\[33\]](#fonte-33). It was not the embargo that in 2024 gave tourism-related activities 37% of public investment, and health and social assistance 2% [\[34\]](#fonte-34). And it is not the embargo that keeps 1,360 political prisoners in jail [\[35\]](#fonte-35).
+But it was not the embargo that wrote into the Constitution that socialism is irrevocable and that a single party leads the state [\[36\]](#fonte-36). It was not the embargo that in 2024 gave tourism-related activities 37% of public investment, and health and social assistance 2% [\[37\]](#fonte-37). And it is not the embargo that keeps 1,360 political prisoners in jail [\[38\]](#fonte-38).
 
 A revolution that after sixty-eight years is still afraid of a ballot paper no longer defends the people. It defends itself from the people.
 
@@ -308,4 +326,4 @@ Sixty-eight years is too long.
 
 ## Note on method
 
-This analysis draws on news reports, surveys and documents available at 4:40 pm on 29 December 2026, Italian time, with the UN Security Council meeting still under way. Events are still unfolding. The accounts come from the agencies and newspapers listed: a few voices do not represent a country, and in Cuba people who speak to the press may have reasons to be careful. Phrases from Italian and Spanish sources are S-COMODO translations. The section “Sixty-eight years is too long” is a signed opinion, separate from the analysis.
+This analysis draws on news reports, surveys and documents available at 7:30 pm on 29 December 2026, Italian time. Events are still unfolding. The accounts come from the agencies and newspapers listed: a few voices do not represent a country, and in Cuba people who speak to the press may have reasons to be careful. Phrases from Italian and Spanish sources are S-COMODO translations. The section “Sixty-eight years is too long” is a signed opinion, separate from the analysis.

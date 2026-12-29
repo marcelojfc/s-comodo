@@ -12,12 +12,12 @@ topic_id: democrazia-diritti
 formato: contesto
 format: Analisi documentale
 date: 2026-12-29 00:00:00 +0100
-last_modified_at: 2026-12-29 17:00:00 +0100
+last_modified_at: 2026-12-29 19:30:00 +0100
 reading_minutes: 10
 editorial_status: pubblicato
 reviewed: true
 ai_assisted: true
-ai_disclosure: Tema scelto da Marcelo Fernandez. Ricerca delle fonti, scrittura e illustrazione realizzate con il supporto dell’intelligenza artificiale, con revisione e approvazione umana prima della pubblicazione. Informazioni aggiornate alle 16:40 del 29 dicembre 2026, ora italiana. La conclusione è un’opinione firmata da Marcelo Fernandez.
+ai_disclosure: Tema scelto da Marcelo Fernandez. Ricerca delle fonti, scrittura e illustrazione realizzate con il supporto dell’intelligenza artificiale, con revisione e approvazione umana prima della pubblicazione. Informazioni aggiornate alle 19:30 del 29 dicembre 2026, ora italiana. La conclusione è un’opinione firmata da Marcelo Fernandez.
 cover_image: /assets/images/covers/sc-cuba-paradosso-2026.webp
 cover_image_alt: 'Tre finestre sulla stessa parete: una con una bandiera rossa, una con un megafono, una con le persiane chiuse'
 cover_image_caption: 'Illustrazione originale S-COMODO: tre modi di affacciarsi sullo stesso fatto. Non è una fotografia documentaria.'
@@ -164,6 +164,17 @@ sources:
   date: 28.12.2026
   accessed: 29 dicembre 2026
   url: https://www.cubanet.org/cuba-al-menos-cuatro-detenidos-el-dia-del-ataque-de-ee-uu-a-una-instalacion-militar/
+- author: Yahoo News, The Telegraph
+  title: Cubans hail ‘beginning of the end of tyranny’
+  date: 28.12.2026
+  accessed: 29 dicembre 2026
+  url: https://www.yahoo.com/news/us/articles/cubans-hail-beginning-end-tyranny-113655134.html
+- author: EFE
+  title: El disidente José Daniel Ferrer respalda ante la ONU las «medidas» de EE. UU. contra Cuba
+  publisher: Infobae
+  date: 29.12.2026
+  accessed: 29 dicembre 2026
+  url: https://infobae.com/america/agencias/2026/12/29/el-disidente-jose-daniel-ferrer-respalda-ante-la-onu-las-medidas-de-eeuu-contra-cuba
 - author: AFP
   title: 'Cuba: Detenido el dirigente opositor Manuel Cuesta Morúa'
   publisher: Yahoo Noticias
@@ -181,6 +192,11 @@ sources:
   date: 28.12.2026
   accessed: 29 dicembre 2026
   url: https://au.news.yahoo.com/us-cuba-strikes-latest-trump-072256677.html
+- author: Actualidad 24
+  title: Guterres, Rusia y China condenan en el Consejo de Seguridad el ataque de EE. UU. a Cuba, que Washington defiende
+  date: 29.12.2026
+  accessed: 29 dicembre 2026
+  url: https://www.a24.es/2026/12/29/guterres-rusia-y-china-condenan-en-el-consejo-de-seguridad-el-ataque-de-ee-uu-a-cuba-que-washington-defiende/
 - author: NewsNation
   title: UN Security Council to meet on US strikes in Cuba as allies split
   publisher: WFLA
@@ -268,7 +284,9 @@ Manuel Cuesta Morúa è uno storico dell’Avana, compie 64 anni il 31 dicembre 
 
 Al Wall Street Journal ha detto che le bombe avrebbero allontanato la transizione democratica [\[4\]](#fonte-4). Verso le cinque del mattino, circa due ore dopo l’attacco, gli agenti della Sicurezza dello Stato lo hanno portato via da casa sua, ad Alamar. Secondo la sua organizzazione, le autorità non hanno comunicato né accuse né motivi [\[26\]](#fonte-26). CubaNet ha contato almeno quattro arresti nella stessa giornata [\[27\]](#fonte-27).
 
-Era contrario alle bombe americane e al governo che lo ha arrestato. A più di 24 ore dall’arresto la sua organizzazione non sapeva ancora dove si trovasse [\[28\]](#fonte-28). Alle 16:40 del 29 dicembre, ora italiana, non risultano notizie di un suo rilascio.
+Tra i dissidenti c’è chi la pensa in modo opposto. José Daniel Ferrer, per anni in carcere a Cuba e oggi in esilio a Miami [\[28\]](#fonte-28), il 29 dicembre ha parlato in videoconferenza al Consiglio di sicurezza e ha appoggiato le misure americane [\[29\]](#fonte-29).
+
+Cuesta Morúa era contrario alle bombe americane e al governo che lo ha arrestato. A più di 24 ore dall’arresto la sua organizzazione non sapeva ancora dove si trovasse [\[30\]](#fonte-30). Alle 19:30 del 29 dicembre, ora italiana, non risultano notizie di un suo rilascio.
 
 ## Che cosa sappiamo e che cosa no
 
@@ -276,7 +294,7 @@ Era contrario alle bombe americane e al governo che lo ha arrestato. A più di 2
 - **Contestato:** la minaccia dei droni. Washington la afferma, L’Avana la nega e gli esperti sono divisi [\[6\]](#fonte-6).
 - **Da prendere con cautela:** i sondaggi sull’isola. Quello di Vanderbilt ha raggiunto 1.095 persone connesse a internet e iscritte a un panel, quindi non rappresenta tutti i cubani [\[13\]](#fonte-13). Quello della Florida riguarda soltanto la contea di Miami-Dade [\[7\]](#fonte-7).
 - **Sconosciuto:** quanti, sull’isola, approvino davvero questo attacco. Nessuna rilevazione successiva alle bombe è stata trovata.
-- **Incerto:** il seguito. Trump ha detto al Wall Street Journal di non prevedere altri attacchi [\[29\]](#fonte-29), ma ha anche avvertito: «Non abbiamo finito» [\[30\]](#fonte-30). Alle 16:40 del 29 dicembre il Consiglio di sicurezza era ancora riunito. Una decisione contro Washington è improbabile: gli Stati Uniti hanno diritto di veto [\[31\]](#fonte-31).
+- **Incerto:** il seguito. Trump ha detto al Wall Street Journal di non prevedere altri attacchi [\[31\]](#fonte-31), ma ha anche avvertito: «Non abbiamo finito» [\[32\]](#fonte-32). Alle 19:30 del 29 dicembre non risultava alcun voto del Consiglio di sicurezza [\[33\]](#fonte-33). Una risoluzione contro Washington è improbabile: gli Stati Uniti hanno diritto di veto [\[34\]](#fonte-34).
 
 ## Sessantotto anni sono troppi
 
@@ -284,11 +302,11 @@ Era contrario alle bombe americane e al governo che lo ha arrestato. A più di 2
 
 Il 1° gennaio la rivoluzione cubana compie 68 anni. Aveva abbattuto la dittatura di Batista. Ne ha costruita un’altra, molto più lunga.
 
-Manuel Cuesta Morúa è nato nel 1962, a rivoluzione già fatta. Il 31 dicembre compie 64 anni e a Cuba non ha mai potuto scegliere tra due partiti: ne esiste uno solo, e ogni opposizione è illegale [\[28\]](#fonte-28). Chiede di cambiare da decenni. Il 28 dicembre lo hanno portato via all’alba, senza dire perché.
+Manuel Cuesta Morúa è nato nel 1962, a rivoluzione già fatta. Il 31 dicembre compie 64 anni e a Cuba non ha mai potuto scegliere tra due partiti: ne esiste uno solo, e ogni opposizione è illegale [\[30\]](#fonte-30). Chiede di cambiare da decenni. Il 28 dicembre lo hanno portato via all’alba, senza dire perché.
 
-L’embargo esiste e pesa sui cubani. Il blocco del petrolio, nel 2026, ha aggravato i blackout nelle case e negli ospedali [\[32\]](#fonte-32). Va detto.
+L’embargo esiste e pesa sui cubani. Il blocco del petrolio, nel 2026, ha aggravato i blackout nelle case e negli ospedali [\[35\]](#fonte-35). Va detto.
 
-Ma non è stato l’embargo a scrivere nella Costituzione che il socialismo è irrevocabile e che un solo partito guida lo Stato [\[33\]](#fonte-33). Non è stato l’embargo a destinare alle attività legate al turismo, nel 2024, il 37 % degli investimenti pubblici, e alla sanità e all’assistenza sociale il 2 % [\[34\]](#fonte-34). E non è l’embargo a tenere in carcere 1.360 prigionieri politici [\[35\]](#fonte-35).
+Ma non è stato l’embargo a scrivere nella Costituzione che il socialismo è irrevocabile e che un solo partito guida lo Stato [\[36\]](#fonte-36). Non è stato l’embargo a destinare alle attività legate al turismo, nel 2024, il 37 % degli investimenti pubblici, e alla sanità e all’assistenza sociale il 2 % [\[37\]](#fonte-37). E non è l’embargo a tenere in carcere 1.360 prigionieri politici [\[38\]](#fonte-38).
 
 Una rivoluzione che dopo sessantotto anni ha ancora paura di una scheda elettorale non difende più il popolo. Si difende dal popolo.
 
@@ -308,4 +326,4 @@ Sessantotto anni sono troppi.
 
 ## Nota di metodo
 
-Analisi basata su cronache, sondaggi e documenti disponibili alle 16:40 del 29 dicembre 2026, ora italiana, con la riunione del Consiglio di sicurezza dell’ONU ancora in corso. I fatti sono in evoluzione. Le testimonianze vengono dalle agenzie e dai giornali indicati: poche voci non rappresentano un Paese, e a Cuba chi parla con la stampa può avere ragioni per essere prudente. Le frasi in spagnolo e in inglese sono tradotte da S-COMODO. La sezione «Sessantotto anni sono troppi» è un’opinione firmata, separata dall’analisi.
+Analisi basata su cronache, sondaggi e documenti disponibili alle 19:30 del 29 dicembre 2026, ora italiana. I fatti sono in evoluzione. Le testimonianze vengono dalle agenzie e dai giornali indicati: poche voci non rappresentano un Paese, e a Cuba chi parla con la stampa può avere ragioni per essere prudente. Le frasi in spagnolo e in inglese sono tradotte da S-COMODO. La sezione «Sessantotto anni sono troppi» è un’opinione firmata, separata dall’analisi.
